@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://concorde.invalid/schemas/post.schema.json",
+  "title": "Post",
+  "description": "A post on the fictional host platform, with its author, image, optional link and all notes (shown and not shown). Posts are never tagged as belonging to a campaign: no field of a post, its author or its image says so. Coordination has to be found from the public text and timestamps.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "url", "author", "text", "image", "created_at", "machine_written", "link", "notes"],
+  "properties": {
+    "id": { "type": "string" },
+    "url": { "type": "string", "pattern": "^https://pictora[.]example/p/", "description": "Canonical URL of the post on the fictional host platform. Notes are keyed to it: GET /api/notes?url=..." },
+    "author": { "$ref": "account.schema.json" },
+    "text": { "type": "string" },
+    "image": { "type": ["string", "null"], "pattern": "^/", "description": "Path of the post's image as served by the web app (from web/public/), or null if the post has none. A path under /reels/ is a short looping animation that stands in for a video (600 x 750); a path under /posts/ is a still picture (600 x 600)." },
+    "created_at": { "type": "string", "description": "ISO timestamp, UTC." },
+    "machine_written": { "type": "boolean" },
+    "link": { "oneOf": [{ "type": "null" }, { "$ref": "link.schema.json" }] },
+    "notes": { "type": "array", "items": { "$ref": "note.schema.json" } }
+  }
+}

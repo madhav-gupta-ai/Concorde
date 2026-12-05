@@ -1,0 +1,13 @@
+{
+  "story": {
+    "id": "s99",
+    "title": "",
+    "claim": "",
+    "status": "no_note",
+    "first_seen": "2026-12-03T15:00:00Z",
+    "reports": 1,
+    "signals": {"impersonation": false, "copy_paste": false, "voting": false, "burst": null}
+  },
+  "created": true,
+  "cards": [{"type": "none"}]
+}

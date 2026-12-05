@@ -1,0 +1,12 @@
+/* Concorde brand tokens. Dark is the primary theme; add data-theme="light" on <html> for the light one. */
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap");
+:root {
+  --ground: #0c0b14; --surface: #17152a; --ink: #f4f1ea; --muted: #9a97ae;
+  --con-red: #ff3b2f; --divider: #9a97ae; --border: #3a3752; --on-red: #0c0b14;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --radius-sm: 6px; --radius-md: 12px; --radius-lg: 28px;
+}
+[data-theme="light"] {
+  --ground: #f4f1ea; --surface: #e9e5db; --ink: #0c0b14; --muted: #5f5c73; --border: #cfcbc0;
+}

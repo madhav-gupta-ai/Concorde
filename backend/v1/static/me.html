@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your progress · Concorde</title><link rel="icon" href="/brand/favicon.svg"><link rel="stylesheet" href="/static/site.css"><script src="/static/concorde.js"></script></head>
+<body>
+<main>
+<h1>Your progress</h1>
+<p class="lead">Points for rating, writing and checking, and a streak for coming back. Kept in this browser only: Concorde's servers are never told.</p>
+<div id="you-box"></div>
+<div class="tiles" id="counts"></div>
+<h2>Medals</h2>
+<div class="medals" id="medals"></div>
+</main>
+<script>
+function draw() {
+  const g = game();
+  document.getElementById("you-box").replaceChildren(el("div", { class: "card mine" }, [...youPanel().children].slice(1)));
+  document.getElementById("counts").replaceChildren(...[[g.ratings, "notes rated"], [g.notes, "notes written"], [g.checks, "posts checked"], [streak(g), "days in a row"]].map(([v, l]) => el("div", { class: "tile" }, el("b", {}, v.toLocaleString("en")), el("span", {}, l))));
+  document.getElementById("medals").replaceChildren(...BADGES.map(b => el("div", { class: g.badges.includes(b.id) ? "medal got" : "medal" }, el("span", { class: "disc" }, ico(b.icon, "1.5")), el("b", {}, b.name), el("span", {}, b.text))));
+}
+chrome("/me"); draw(); document.addEventListener("concorde-game", draw);
+</script>
+</body></html>

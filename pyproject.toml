@@ -1,0 +1,9 @@
+# Read by Vercel only (vercel_app.py says how to deploy). The laptop server installs requirements.txt as before.
+[project]
+name = "concorde"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["fastapi", "httpx"]
+
+[tool.vercel]
+entrypoint = "vercel_app:app"

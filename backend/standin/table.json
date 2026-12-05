@@ -1,0 +1,37 @@
+[
+  {
+    "note_id": "c01",
+    "post_text": "STAND-IN: calibration post 1",
+    "note_text": "STAND-IN: calibration note 1",
+    "polarity": -2,
+    "intercept": 0.3
+  },
+  {
+    "note_id": "c02",
+    "post_text": "STAND-IN: calibration post 2",
+    "note_text": "STAND-IN: calibration note 2",
+    "polarity": -1,
+    "intercept": 0.5
+  },
+  {
+    "note_id": "c03",
+    "post_text": "STAND-IN: calibration post 3",
+    "note_text": "STAND-IN: calibration note 3",
+    "polarity": 0,
+    "intercept": 0.8
+  },
+  {
+    "note_id": "c04",
+    "post_text": "STAND-IN: calibration post 4",
+    "note_text": "STAND-IN: calibration note 4",
+    "polarity": 1,
+    "intercept": 0.5
+  },
+  {
+    "note_id": "c05",
+    "post_text": "STAND-IN: calibration post 5",
+    "note_text": "STAND-IN: calibration note 5",
+    "polarity": 2,
+    "intercept": 0.3
+  }
+]

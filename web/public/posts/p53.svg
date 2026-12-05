@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#002b14"/><stop offset="0.55" stop-color="#00a34a"/><stop offset="1" stop-color="#d4ff3d"/></linearGradient><radialGradient id="sun"><stop offset="0" stop-color="#ffffff"/><stop offset="0.25" stop-color="#fffbe0"/><stop offset="1" stop-color="#fffbe0" stop-opacity="0"/></radialGradient><radialGradient id="vig" cx="0.5" cy="0.45" r="0.75"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.6"/></radialGradient><filter id="paint" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="2" seed="359" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="34" xChannelSelector="R" yChannelSelector="G"/><feColorMatrix type="saturate" values="1.7"/></filter><filter id="clouds" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.006 0.017" numOctaves="4" seed="366"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 2.2 -0.95"/></filter><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="6"/><feComponentTransfer><feFuncA type="linear" slope="0.45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g filter="url(#paint)">
+<rect x="-40" y="-40" width="680" height="680" fill="url(#sky)"/>
+<rect width="600" height="408" filter="url(#clouds)" opacity="0.6"/>
+<polygon points="362,205 1354,82 1361,238" fill="#ffffff" opacity="0.10"/>
+<polygon points="362,205 1328,463 1302,545" fill="#ffffff" opacity="0.11"/>
+<polygon points="362,205 1051,930 1002,973" fill="#ffffff" opacity="0.13"/>
+<polygon points="362,205 871,1066 793,1108" fill="#ffffff" opacity="0.11"/>
+<polygon points="362,205 309,1204 233,1197" fill="#ffffff" opacity="0.11"/>
+<polygon points="362,205 12,1142 -81,1102" fill="#ffffff" opacity="0.06"/>
+<polygon points="362,205 -367,890 -417,832" fill="#ffffff" opacity="0.05"/>
+<polygon points="362,205 -568,572 -613,428" fill="#ffffff" opacity="0.08"/>
+<polygon points="362,205 -636,275 -638,179" fill="#ffffff" opacity="0.14"/>
+<polygon points="362,205 -574,-147 -548,-211" fill="#ffffff" opacity="0.10"/>
+<polygon points="362,205 -441,-391 -360,-487" fill="#ffffff" opacity="0.12"/>
+<polygon points="362,205 -128,-667 -5,-725" fill="#ffffff" opacity="0.15"/>
+<polygon points="362,205 292,-793 438,-792" fill="#ffffff" opacity="0.10"/>
+<polygon points="362,205 711,-732 776,-705" fill="#ffffff" opacity="0.07"/>
+<polygon points="362,205 982,-580 1047,-524" fill="#ffffff" opacity="0.07"/>
+<polygon points="362,205 1272,-210 1313,-104" fill="#ffffff" opacity="0.07"/>
+<circle cx="362" cy="205" r="230" fill="url(#sun)" opacity="0.9"/>
+<circle cx="362" cy="205" r="55" fill="#ffffff" opacity="0.95"/>
+<polygon points="-40,640 -40,407 40,428 120,423 200,431 280,378 360,432 440,420 520,433 600,431 680,422 640,640" fill="#0b6b34" opacity="0.85"/>
+<polygon points="-40,640 -40,476 40,481 120,477 200,476 280,464 360,470 440,492 520,444 600,466 680,484 640,640" fill="#001a0c" opacity="1"/>
+<ellipse cx="362" cy="498" rx="150" ry="26" fill="#fffbe0" opacity="0.35"/>
+<circle cx="197" cy="581" r="12" fill="#d4ff3d" opacity="0.23"/>
+<circle cx="560" cy="179" r="13" fill="#ffffff" opacity="0.26"/>
+<circle cx="467" cy="170" r="16" fill="#ffffff" opacity="0.08"/>
+<circle cx="502" cy="507" r="8" fill="#ffffff" opacity="0.23"/>
+<circle cx="528" cy="552" r="6" fill="#d4ff3d" opacity="0.25"/>
+<circle cx="133" cy="240" r="30" fill="#d4ff3d" opacity="0.20"/>
+<circle cx="523" cy="552" r="20" fill="#ffffff" opacity="0.10"/>
+<circle cx="574" cy="347" r="19" fill="#ffffff" opacity="0.20"/>
+<circle cx="80" cy="92" r="10" fill="#d4ff3d" opacity="0.24"/>
+<circle cx="68" cy="520" r="28" fill="#ffffff" opacity="0.14"/>
+<circle cx="403" cy="488" r="12" fill="#ffffff" opacity="0.20"/>
+<circle cx="432" cy="193" r="26" fill="#ffffff" opacity="0.21"/>
+<circle cx="299" cy="194" r="8" fill="#ffffff" opacity="0.26"/>
+<circle cx="167" cy="427" r="18" fill="#ffffff" opacity="0.15"/>
+<circle cx="579" cy="555" r="29" fill="#ffffff" opacity="0.13"/>
+<circle cx="36" cy="85" r="19" fill="#d4ff3d" opacity="0.23"/>
+<circle cx="600" cy="547" r="7" fill="#d4ff3d" opacity="0.22"/>
+<circle cx="238" cy="319" r="14" fill="#fffbe0" opacity="0.08"/>
+<circle cx="273" cy="346" r="12" fill="#ffffff" opacity="0.15"/>
+<circle cx="256" cy="214" r="8" fill="#ffffff" opacity="0.16"/>
+<circle cx="589" cy="199" r="14" fill="#ffffff" opacity="0.27"/>
+<circle cx="276" cy="113" r="18" fill="#fffbe0" opacity="0.15"/>
+</g>
+<path d="M176,522 Q176,529 183,529 Q176,529 176,536 Q176,529 169,529 Q176,529 176,522Z" fill="#ffffff" opacity="0.95"/>
+<path d="M218,414 Q218,431 235,431 Q218,431 218,448 Q218,431 201,431 Q218,431 218,414Z" fill="#ffffff" opacity="0.74"/>
+<path d="M419,199 Q419,208 428,208 Q419,208 419,217 Q419,208 410,208 Q419,208 419,199Z" fill="#ffffff" opacity="0.75"/>
+<path d="M164,279 Q164,293 178,293 Q164,293 164,307 Q164,293 150,293 Q164,293 164,279Z" fill="#ffffff" opacity="0.82"/>
+<path d="M244,84 Q244,100 260,100 Q244,100 244,116 Q244,100 228,100 Q244,100 244,84Z" fill="#ffffff" opacity="0.87"/>
+<path d="M200,298 Q200,315 217,315 Q200,315 200,332 Q200,315 183,315 Q200,315 200,298Z" fill="#ffffff" opacity="0.94"/>
+<path d="M495,17 Q495,31 509,31 Q495,31 495,45 Q495,31 481,31 Q495,31 495,17Z" fill="#ffffff" opacity="1.00"/>
+<path d="M105,120 Q105,130 115,130 Q105,130 105,140 Q105,130 95,130 Q105,130 105,120Z" fill="#ffffff" opacity="0.65"/>
+<path d="M178,280 Q178,289 187,289 Q178,289 178,298 Q178,289 169,289 Q178,289 178,280Z" fill="#ffffff" opacity="0.63"/>
+<path d="M534,218 Q534,230 546,230 Q534,230 534,242 Q534,230 522,230 Q534,230 534,218Z" fill="#ffffff" opacity="0.62"/>
+<path d="M569,329 Q569,338 578,338 Q569,338 569,347 Q569,338 560,338 Q569,338 569,329Z" fill="#ffffff" opacity="0.97"/>
+<rect width="600" height="600" fill="url(#vig)"/>
+<text x="300" y="395" font-size="230" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" filter="url(#glow)">🪙</text>
+<g transform="rotate(-9 95 300)"><text x="95" y="300" font-size="62" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" filter="url(#shadow)">🚀</text></g>
+<g transform="rotate(11 505 290)"><text x="505" y="290" font-size="58" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" filter="url(#shadow)">💰</text></g>
+<g transform="rotate(17 120 470)"><text x="120" y="470" font-size="76" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" filter="url(#shadow)">📈</text></g>
+<g transform="rotate(-18 480 475)"><text x="480" y="475" font-size="76" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" filter="url(#shadow)">🤑</text></g>
+<text text-anchor="middle" font-size="62" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Black', sans-serif" fill="#fff200" stroke="#000000" stroke-width="9" paint-order="stroke" stroke-linejoin="round"><tspan x="300" y="88">CENTRAL BANK</tspan><tspan x="300" y="157">APPROVED ✅</tspan></text>
+<text text-anchor="middle" font-size="56" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Black', sans-serif" fill="#ffffff" stroke="#000000" stroke-width="8" paint-order="stroke" stroke-linejoin="round"><tspan x="300" y="507">SEND 1 → GET 2 BACK</tspan><tspan x="300" y="570">🚀</tspan></text>
+<g transform="rotate(-14 104 240)"><circle cx="104" cy="240" r="66" fill="#e10600" stroke="#fff200" stroke-width="6"/><text text-anchor="middle" font-size="24" font-family="'Arial Black', 'Segoe UI Black', Impact, sans-serif" fill="#ffffff"><tspan x="104" y="236">ONLY</tspan><tspan x="104" y="264">500 SPOTS</tspan></text></g>
+</svg>

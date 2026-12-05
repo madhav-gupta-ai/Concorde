@@ -1,0 +1,12 @@
+{
+  "notes": [
+    {
+      "note_id": "n00",
+      "story_title": "Placeholder story (offline demo data)",
+      "post_text": "Placeholder post text.",
+      "note_text": "Placeholder note. The real notes are written by the team and will replace this text.",
+      "sources": [{"title": "Example source (placeholder)", "url": "https://example.org/source"}],
+      "requested": true
+    }
+  ]
+}

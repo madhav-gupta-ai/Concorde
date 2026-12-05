@@ -1,0 +1,205 @@
+{
+ "name": "Concorde",
+ "version": 1,
+ "color": {
+  "themes": [
+   {
+    "id": "dark",
+    "name": "Dark"
+   },
+   {
+    "id": "light",
+    "name": "Light"
+   }
+  ],
+  "tokens": [
+   {
+    "name": "ground",
+    "value": {
+     "dark": "#0c0b14",
+     "light": "#f4f1ea"
+    },
+    "usage": "Page background. Dark (Ink) is the primary theme; light (Paper) is the alternative."
+   },
+   {
+    "name": "surface",
+    "value": {
+     "dark": "#17152a",
+     "light": "#e9e5db"
+    },
+    "usage": "Cards and panels on ground."
+   },
+   {
+    "name": "ink",
+    "value": {
+     "dark": "#f4f1ea",
+     "light": "#0c0b14"
+    },
+    "usage": "Text and the second c of the symbol, on ground and surface."
+   },
+   {
+    "name": "muted",
+    "value": {
+     "dark": "#9a97ae",
+     "light": "#5f5c73"
+    },
+    "usage": "Secondary text and labels on ground and surface."
+   },
+   {
+    "name": "con-red",
+    "value": "#ff3b2f",
+    "usage": "The one accent: the first c of the symbol, key highlights, primary buttons with dark text. On the light ground use it for shapes and text of 24px or larger only."
+   },
+   {
+    "name": "divider",
+    "value": "#9a97ae",
+    "usage": "The vertical line of the symbol. Never takes the colour of either c."
+   },
+   {
+    "name": "border",
+    "value": {
+     "dark": "#3a3752",
+     "light": "#cfcbc0"
+    },
+    "usage": "Hairlines and outlines of cards and inputs."
+   },
+   {
+    "name": "on-red",
+    "value": "#0c0b14",
+    "usage": "Text on con-red."
+   }
+  ]
+ },
+ "type": {
+  "fonts": [],
+  "families": {
+   "display": "\"Space Grotesk\", system-ui, sans-serif",
+   "body": "\"Inter\", system-ui, sans-serif"
+  },
+  "groups": [
+   {
+    "name": "Display",
+    "family": "display",
+    "styles": [
+     {
+      "name": "display",
+      "fontSize": "72px",
+      "lineHeight": 0.95,
+      "fontWeight": 700,
+      "letterSpacing": "-0.04em",
+      "usage": "Cover and pitch titles."
+     },
+     {
+      "name": "h1",
+      "fontSize": "44px",
+      "lineHeight": 1.05,
+      "fontWeight": 700,
+      "letterSpacing": "-0.03em",
+      "usage": "Page titles."
+     },
+     {
+      "name": "h2",
+      "fontSize": "28px",
+      "lineHeight": 1.15,
+      "fontWeight": 700,
+      "letterSpacing": "-0.02em",
+      "usage": "Section titles."
+     },
+     {
+      "name": "h3",
+      "fontSize": "20px",
+      "lineHeight": 1.25,
+      "fontWeight": 700,
+      "usage": "Card titles."
+     }
+    ]
+   },
+   {
+    "name": "Text",
+    "family": "body",
+    "styles": [
+     {
+      "name": "body",
+      "fontSize": "17px",
+      "lineHeight": 1.5,
+      "fontWeight": 400,
+      "usage": "Running text."
+     },
+     {
+      "name": "small",
+      "fontSize": "14px",
+      "lineHeight": 1.45,
+      "fontWeight": 400,
+      "usage": "Captions and secondary text."
+     },
+     {
+      "name": "label",
+      "fontSize": "14px",
+      "lineHeight": 1.2,
+      "fontWeight": 500,
+      "letterSpacing": "0.08em",
+      "usage": "Uppercase labels."
+     }
+    ]
+   }
+  ]
+ },
+ "spacing": {
+  "tokens": [
+   {
+    "name": "space-1",
+    "value": "4px",
+    "usage": "Hairline gaps."
+   },
+   {
+    "name": "space-2",
+    "value": "8px",
+    "usage": "Tight gaps inside a control."
+   },
+   {
+    "name": "space-3",
+    "value": "12px",
+    "usage": "Between a tile and its caption."
+   },
+   {
+    "name": "space-4",
+    "value": "16px",
+    "usage": "Card padding, small."
+   },
+   {
+    "name": "space-6",
+    "value": "24px",
+    "usage": "Gaps between cards."
+   },
+   {
+    "name": "space-8",
+    "value": "32px",
+    "usage": "Between sections of a screen."
+   },
+   {
+    "name": "space-14",
+    "value": "56px",
+    "usage": "Page margins on slides and boards."
+   }
+  ]
+ },
+ "radius": {
+  "tokens": [
+   {
+    "name": "radius-sm",
+    "value": "6px",
+    "usage": "Inputs, tags."
+   },
+   {
+    "name": "radius-md",
+    "value": "12px",
+    "usage": "Cards and tiles."
+   },
+   {
+    "name": "radius-lg",
+    "value": "28px",
+    "usage": "App icon."
+   }
+  ]
+ }
+}

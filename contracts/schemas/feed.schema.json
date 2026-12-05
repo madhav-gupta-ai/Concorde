@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://concorde.invalid/schemas/feed.schema.json",
+  "title": "Feed response",
+  "description": "Response of GET /api/feed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["meta", "alerts", "posts"],
+  "properties": {
+    "meta": { "$ref": "meta.schema.json" },
+    "alerts": { "type": "array", "items": { "$ref": "alert.schema.json" } },
+    "posts": { "type": "array", "items": { "$ref": "post.schema.json" } }
+  }
+}

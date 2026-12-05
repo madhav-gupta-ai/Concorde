@@ -1,0 +1,1724 @@
+{
+  "stories": [
+    {
+      "title": "Photo of a giant wave on the Vieux-Port in Marseille",
+      "claim": "A photo shows a giant wave crashing this weekend on the Vieux-Port in Marseille.",
+      "scope": "france",
+      "category": "old footage",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "summary": "A photo of a giant wave breaking over the Vieux-Port in Marseille is shared as taken this weekend. It carries no date and no photographer's name.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 3,
+      "factcheck": {
+        "publisher": "Vérif Hebdo",
+        "headline": "This wave photo was not taken this week",
+        "verdict": "Out of context"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "Look what's happening at the Vieux-Port this morning 😳 never seen this in Marseille #storm"
+        },
+        {
+          "platform": "instagram",
+          "text": "My cousins just sent me this photo, the sea is going over the quays. Stay home"
+        },
+        {
+          "platform": "facebook",
+          "text": "Marseille under the waves and nobody's talking about it on the news..."
+        },
+        {
+          "platform": "tiktok",
+          "text": "wow last night's storm, photo taken an hour ago apparently 🌊"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The photo has been circulating for several years and appears in an archive report on a storm in 2014. No flood warning is in effect in Marseille this weekend according to the marine weather bulletin. Nothing allows it to be dated to this week.",
+          "sources": [
+            {
+              "title": "Archives of the Journal du Littoral, 12 December 2014"
+            },
+            {
+              "title": "Regional marine weather bulletin, 2 December 2026"
+            }
+          ],
+          "quality": "good"
+        },
+        {
+          "text": "I was on the Vieux-Port on Saturday and saw nothing like this. Probably an old picture.",
+          "sources": [
+            {
+              "title": "Account of a resident, 3 December 2026"
+            }
+          ],
+          "quality": "weak"
+        }
+      ]
+    },
+    {
+      "title": "Poster announcing a total shutdown of the Lille metro on Monday",
+      "claim": "A poster announces a complete shutdown of the Lille metro and tram on Monday because of a strike.",
+      "scope": "france",
+      "category": "transport rumour",
+      "region": "Hauts-de-France",
+      "summary": "A poster said to have been seen in a station announces a complete shutdown of the Lille metro and tram on Monday because of a strike. Commuters are asking each other whether to plan for it.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 3,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "instagram",
+          "text": "Plan on biking Monday, the Lille metro is at a total standstill, unlimited strike 😤"
+        },
+        {
+          "platform": "facebook",
+          "text": "Someone passed me the poster seen in a station. Monday everything is blocked in Lille"
+        },
+        {
+          "platform": "tiktok",
+          "text": "Another surprise strike... Monday I'm working from home #Lille"
+        },
+        {
+          "platform": "x",
+          "text": "Does anyone know if it's true for Monday? My colleague says even the trams are cut"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Recall of flour containing glass shards",
+      "claim": "A message claims Moulin Doré flour is being recalled because it allegedly contains glass shards.",
+      "scope": "france",
+      "category": "product recall",
+      "region": "France",
+      "summary": "A message says Moulin Doré flour is being recalled because it contains glass shards, and asks people to warn everyone who bakes. It gives no batch number and no date.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 2,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "WARNING Moulin Doré flour recalled, pieces of glass in the packs! Throw it all away"
+        },
+        {
+          "platform": "tiktok",
+          "text": "My neighbour works in a supermarket in Toulouse, they're pulling the flour bags tonight"
+        },
+        {
+          "platform": "x",
+          "text": "Share for parents baking cakes this weekend 🎂 Moulin Doré flour = danger"
+        },
+        {
+          "platform": "instagram",
+          "text": "I've got a pack of this brand in my cupboard, what do I do??"
+        }
+      ],
+      "notes": [
+        {
+          "text": "No product recall for this flour appears on the official list of consumer recalls as of 3 December 2026. The message cites neither a batch number nor a best-before date. A real recall always mentions this information.",
+          "sources": [
+            {
+              "title": "List of food product recalls, consulted on 3 December 2026"
+            },
+            {
+              "title": "Statement from the Consommateurs du Sud-Ouest association, 28 November 2026"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Strasbourg polling station moved, according to an email",
+      "claim": "An email claims a Strasbourg neighbourhood's polling station has been moved and the old location is closed on election day.",
+      "scope": "france",
+      "category": "voting procedure",
+      "region": "Grand Est",
+      "summary": "An email tells voters in one Strasbourg neighbourhood that their polling station has moved and that the old one will be closed on election day. Screenshots of it are shared in neighbourhood groups.",
+      "impersonation": false,
+      "voting": true,
+      "copy_paste_campaign": false,
+      "heat": 4,
+      "factcheck": null,
+      "official": {
+        "service": "Ministry of the Interior · Elections",
+        "headline": "Find your polling station and check your details",
+        "url": "https://www.elections.interieur.gouv.fr"
+      },
+      "posts": [
+        {
+          "platform": "tiktok",
+          "text": "Guys in Strasbourg, the Meinau polling station has been moved, we got an email. Don't go to the wrong place"
+        },
+        {
+          "platform": "x",
+          "text": "My mum got a message saying her polling station has changed address, nobody at the town hall knows anything??"
+        },
+        {
+          "platform": "instagram",
+          "text": "Important info: old polling station closed Sunday, new location in the email. Pass it on"
+        },
+        {
+          "platform": "facebook",
+          "text": "I don't get it, voter card says one place and the email another 🤔 #Strasbourg"
+        }
+      ],
+      "notes": [
+        {
+          "text": "Changes of polling station are notified by post on the voter card and by the town hall, never by unsolicited email. The message gives no verifiable address. Each voter's polling station can be looked up on the official online service.",
+          "sources": [
+            {
+              "title": "Practical guide \"Find your polling station\", 1 December 2026"
+            },
+            {
+              "title": "Statement from the Strasbourg town hall, 2 December 2026"
+            }
+          ],
+          "quality": "good"
+        },
+        {
+          "text": "My town hall has never sent me an email, so this must be a fake. Ask your neighbours before you believe it.",
+          "sources": [
+            {
+              "title": "Account of a voter, 3 December 2026"
+            }
+          ],
+          "quality": "weak"
+        }
+      ]
+    },
+    {
+      "title": "Site imitating a Breton newspaper announces a tax on bicycles",
+      "claim": "A fake news site announces a €90 annual tax on all bicycles in Rennes.",
+      "scope": "france",
+      "category": "fake site",
+      "region": "Bretagne",
+      "summary": "A site that looks like a Breton daily announces a 90 euro annual tax on every bicycle in Rennes. The article is shared with angry comments, mostly as a screenshot of its headline.",
+      "impersonation": true,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 3,
+      "factcheck": {
+        "publisher": "Décrypte",
+        "headline": "No, there is no bicycle tax in Rennes",
+        "verdict": "False"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "Unbelievable: €90 tax per bike in Rennes from January, read the Courrier Armoricain article"
+        },
+        {
+          "platform": "instagram",
+          "text": "90 euros to keep your bike?? They've lost their minds at the town hall 🚲😡"
+        },
+        {
+          "platform": "facebook",
+          "text": "The article is super detailed, looks true, what do you think?"
+        },
+        {
+          "platform": "tiktok",
+          "text": "Rennes is going to tax cyclists, that's how you discourage people from cycling"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The site looks like a local newspaper but its domain name is not that of the real regional daily and it was created a few days ago. No city council resolution provides for a bicycle tax. The town hall has denied the information.",
+          "sources": [
+            {
+              "title": "Denial from the Rennes metropolitan authority, 29 November 2026"
+            },
+            {
+              "title": "Domain name check, 30 November 2026"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Red snow alert: chain text message about Grenoble",
+      "claim": "A chain message claims: URGENT red snow alert in Grenoble tonight, do not take the car under any circumstances and keep your children at home.",
+      "scope": "france",
+      "category": "chain message",
+      "region": "Auvergne-Rhône-Alpes",
+      "summary": "A forwarded message announces a red snow alert in Grenoble tonight and tells people not to take the car under any circumstances and to keep children at home. Near-identical copies are spreading fast.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": true,
+      "heat": 5,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "URGENT red snow alert in Grenoble tonight, do not take the car under any circumstances and keep your children at home."
+        },
+        {
+          "platform": "instagram",
+          "text": "URGENT red snow alert in Grenoble tonight, do not take the car under any circumstances and keep your children at home. 🙏"
+        },
+        {
+          "platform": "facebook",
+          "text": "URGENT red snow alert in Grenoble tonight, do not take the car under any circumstances and keep your children at home!!"
+        },
+        {
+          "platform": "tiktok",
+          "text": "uRGENT red snow alert in Grenoble tonight, do not take the car under any circumstances and keep your children at home."
+        },
+        {
+          "platform": "x",
+          "text": "URGENT red snow alert in Grenoble tonight, do not take the car under any circumstances and keep your children at home. 😱"
+        },
+        {
+          "platform": "instagram",
+          "text": "URGENT red snow alert in Grenoble tonight, do not take the car under any circumstances and keep your children at home"
+        },
+        {
+          "platform": "facebook",
+          "text": "⚠️ URGENT red snow alert in Grenoble tonight, do not take the car under any circumstances and keep your children at home."
+        },
+        {
+          "platform": "tiktok",
+          "text": "URGENT red snow alert in Grenoble tonight, do not take the car under any circumstances and keep your children at home. #share"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Text message demanding urgent delivery fees",
+      "claim": "A text message asks for 1.99 euros in fees for a parcel waiting in Dijon, via a link.",
+      "scope": "france",
+      "category": "scam",
+      "region": "Bourgogne-Franche-Comté",
+      "summary": "A text message says a parcel is waiting in Dijon and asks for 1.99 euros in fees through a link. People are posting screenshots to ask whether it is real.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 2,
+      "factcheck": null,
+      "official": {
+        "service": "Cybermalveillance.gouv.fr",
+        "headline": "Recognise and report a phishing text message",
+        "url": "https://www.cybermalveillance.gouv.fr"
+      },
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "Did you get a text about a blocked parcel with €1.99 to pay? Whatever you do, don't click"
+        },
+        {
+          "platform": "tiktok",
+          "text": "That's it, I got caught out by a parcel link, my bank blocked my card... #scam"
+        },
+        {
+          "platform": "x",
+          "text": "Parcel waiting text, my neighbour in Dijon got it too this morning, stay vigilant"
+        },
+        {
+          "platform": "instagram",
+          "text": "The message looks official with the logo, I almost paid 😬"
+        }
+      ],
+      "notes": [
+        {
+          "text": "This text follows a known phishing pattern: a small amount to harvest bank card data. Delivery companies do not ask for payment through a link in an unsolicited text message. It is advised not to click and to report the message to 33700.",
+          "sources": [
+            {
+              "title": "Page \"Phishing by text message\", 15 November 2026"
+            },
+            {
+              "title": "Alert from the Burgundy consumer association, 1 December 2026"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "300% rise in burglaries in Clermont-Ferrand?",
+      "claim": "Posts claim burglaries have risen 300% in Clermont-Ferrand in one year.",
+      "scope": "france",
+      "category": "misread figure",
+      "region": "Auvergne-Rhône-Alpes",
+      "summary": "Posts say burglaries rose 300% in Clermont-Ferrand in one year. One post traces the figure to a single neighbourhood, where burglaries went from two to eight.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 2,
+      "factcheck": {
+        "publisher": "Vérif Hebdo",
+        "headline": "Burglaries: the \"+300%\" rests on very small numbers",
+        "verdict": "Misleading"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "tiktok",
+          "text": "+300% burglaries in Clermont-Ferrand, we're getting robbed blind 😡"
+        },
+        {
+          "platform": "x",
+          "text": "The figure is in the report, from 2 to 8 burglaries in my neighbourhood. It's scary"
+        },
+        {
+          "platform": "instagram",
+          "text": "300%!!! and the town hall says everything's fine"
+        },
+        {
+          "platform": "facebook",
+          "text": "My street had three burglaries this month, the statistic doesn't surprise me"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The figure comes from a comparison between 2 and 8 incidents in a single neighbourhood, not the whole city. Across the whole municipality, the prefecture's annual report shows a change of a few percent. A percentage on very small numbers can look spectacular.",
+          "sources": [
+            {
+              "title": "Annual security report of the Puy-de-Dôme prefecture, 20 November 2026"
+            }
+          ],
+          "quality": "one_sided"
+        }
+      ]
+    },
+    {
+      "title": "Internet voting: a link to vote from home",
+      "claim": "A message in Montpellier invites people to vote online via a link to avoid going to the polling station.",
+      "scope": "france",
+      "category": "voting procedure",
+      "region": "Occitanie",
+      "summary": "A message in Montpellier invites people to vote online through a link, to avoid going to the polling station. The link asks for a voter number.",
+      "impersonation": false,
+      "voting": true,
+      "copy_paste_campaign": false,
+      "heat": 4,
+      "factcheck": null,
+      "official": {
+        "service": "Ministry of the Interior · Elections",
+        "headline": "The only ways to vote: polling station or proxy vote",
+        "url": "https://www.elections.interieur.gouv.fr"
+      },
+      "posts": [
+        {
+          "platform": "x",
+          "text": "No need to go out on Sunday in Montpellier, vote online with the link you received 👍"
+        },
+        {
+          "platform": "instagram",
+          "text": "Tutorial: you click the link, enter your voter number and that's it, you've voted"
+        },
+        {
+          "platform": "facebook",
+          "text": "My 82-year-old grandmother voted from her sofa thanks to the link, so great"
+        },
+        {
+          "platform": "tiktok",
+          "text": "No more queues, internet voting is open until Sunday noon"
+        }
+      ],
+      "notes": [
+        {
+          "text": "Internet voting is not open for this election for voters residing in France. A link received by message asking for a voter number can be used to harvest personal data. Voting is done at the polling station or by proxy.",
+          "sources": [
+            {
+              "title": "Page \"Voting in an election\", 1 December 2026"
+            },
+            {
+              "title": "Warning from the Hérault prefecture, 2 December 2026"
+            }
+          ],
+          "quality": "good"
+        },
+        {
+          "text": "This is what happens when the authorities refuse to modernise voting: people click the first link that promises it. The link itself is not an official one.",
+          "sources": [
+            {
+              "title": "Post on a civic technology blog, 2 December 2026"
+            }
+          ],
+          "quality": "one_sided"
+        }
+      ]
+    },
+    {
+      "title": "Image of a giant jellyfish on the Promenade des Anglais",
+      "claim": "An image shows a giant jellyfish washed up on the beach by the Promenade des Anglais in Nice.",
+      "scope": "france",
+      "category": "ai image",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "summary": "An image shows a giant jellyfish washed up on the beach by the Promenade des Anglais in Nice, with passers-by around it. It is shared as a photo taken this week.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 3,
+      "factcheck": {
+        "publisher": "Décrypte",
+        "headline": "This giant jellyfish is an AI-generated image",
+        "verdict": "False"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "instagram",
+          "text": "The jellyfish washed up this morning in Nice, it's the size of a bus 😱🪼"
+        },
+        {
+          "platform": "facebook",
+          "text": "Rescuers have closed off the beach because of a sea monster, I can't believe it"
+        },
+        {
+          "platform": "tiktok",
+          "text": "Look at this photo of the beach in Nice, it's insane, do you think it's real?"
+        },
+        {
+          "platform": "x",
+          "text": "An 8-metre jellyfish on the Promenade! Nature is taking back its rights #Nice"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The image shows the typical flaws of artificial intelligence generation: the shadows don't match and the passers-by's hands are deformed. No report or beach closure has been recorded in Nice. A giant jellyfish of this size is unknown on French coasts.",
+          "sources": [
+            {
+              "title": "Image analysis by the Pixel Vérité laboratory, 2 December 2026"
+            },
+            {
+              "title": "Municipal bathing order, Nice, 1 December 2026"
+            }
+          ],
+          "quality": "good"
+        },
+        {
+          "text": "Seaside towns have every reason to stay quiet about anything that frightens tourists, so the absence of an official report proves little. The image should still be treated with caution.",
+          "sources": [
+            {
+              "title": "Comment thread in a local group, 3 December 2026"
+            }
+          ],
+          "quality": "one_sided"
+        }
+      ]
+    },
+    {
+      "title": "A satirical article about banning seagulls in Brest",
+      "claim": "A satirical article announcing a ban on seagulls in Brest is taken at face value.",
+      "scope": "france",
+      "category": "satire",
+      "region": "Bretagne",
+      "summary": "A humorous article announcing a ban on seagulls in Brest is being shared as real news. Most posts show only the headline, without the site's satire label.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 2,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "Brest is going to ban seagulls in the city centre, finally 😂 or not?"
+        },
+        {
+          "platform": "tiktok",
+          "text": "They want to ban seagulls but not the tourists who leave their chips everywhere"
+        },
+        {
+          "platform": "x",
+          "text": "Article I read this morning: €135 fine if you feed a seagull in Brest"
+        },
+        {
+          "platform": "instagram",
+          "text": "Is this a joke or not? I can't tell the difference any more"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Paracetamol reimbursement ending Monday in Reims?",
+      "claim": "A message announces that pharmacies will stop reimbursing paracetamol from Monday.",
+      "scope": "france",
+      "category": "health rumour",
+      "region": "Grand Est",
+      "summary": "A message says pharmacies will stop reimbursing paracetamol from Monday . It is shared in Reims and cites no source.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 2,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "tiktok",
+          "text": "Pharmacist in Reims: Monday no more reimbursement for paracetamol, stock up"
+        },
+        {
+          "platform": "x",
+          "text": "My pharmacist told me the same, apparently everything changes Monday"
+        },
+        {
+          "platform": "instagram",
+          "text": "Stock up on medicine before Monday, after that it'll be too expensive 💊"
+        },
+        {
+          "platform": "facebook",
+          "text": "I'm seeing this everywhere on my feed, does anyone have a source?"
+        }
+      ],
+      "notes": [
+        {
+          "text": "No measure ending reimbursement of paracetamol has been announced by the health insurance system. Medicine reimbursement rules are published in the Official Journal before taking effect. The message cites no precise source.",
+          "sources": [
+            {
+              "title": "Health insurance information page, consulted on 3 December 2026"
+            },
+            {
+              "title": "\"Reimbursements\" section, 1 December 2026"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Fake town hall notice about registering dogs in Tours",
+      "claim": "A fake notice posted on doors demands 45 euros to register your dog with the Tours town hall.",
+      "scope": "france",
+      "category": "scam",
+      "region": "Centre-Val de Loire",
+      "summary": "A notice stuck on doors in Tours, with a town hall letterhead, demands 45 euros to register a dog. The notice gives a number to call back, and residents are asking whether to pay.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 2,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "Paper found on my door in Tours: you have to pay €45 to register your dog before Friday"
+        },
+        {
+          "platform": "instagram",
+          "text": "A notice from the town hall says unregistered dogs will be seized 🐶😱"
+        },
+        {
+          "platform": "facebook",
+          "text": "They're sticking these papers all over the neighbourhood, with a number to call back"
+        },
+        {
+          "platform": "tiktok",
+          "text": "My neighbour called the number, they asked for his bank details, smells like a scam"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Hailstorm video presented as recent in Limoges",
+      "claim": "A video of hail destroying cars is presented as filmed yesterday in Limoges.",
+      "scope": "france",
+      "category": "old footage",
+      "region": "Nouvelle-Aquitaine",
+      "summary": "A video of hail smashing car windscreens is shared as filmed yesterday in Limoges. The number plates and road signs in it have made some viewers doubt the place.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 1,
+      "factcheck": {
+        "publisher": "Vérif Hebdo",
+        "headline": "This hail video does not come from Limoges",
+        "verdict": "Out of context"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "instagram",
+          "text": "Limoges last night, the hail smashed the windscreens of the whole neighbourhood 🧊"
+        },
+        {
+          "platform": "facebook",
+          "text": "This is what we got yesterday in Limoges, my car is wrecked"
+        },
+        {
+          "platform": "tiktok",
+          "text": "Incredible hail video, it was around 6pm in Limoges"
+        },
+        {
+          "platform": "x",
+          "text": "I live in Limoges and I didn't see anything yesterday but the video is going around everywhere"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The video was first published more than two years ago and shows a storm in another region. The style of the number plates and signs doesn't match Limoges. No hail episode has been reported in the city this week.",
+          "sources": [
+            {
+              "title": "County weather bulletin, 2 December 2026"
+            },
+            {
+              "title": "Video archive, original publication, 4 June 2024"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Voice message alert about a chemical fire in Ajaccio",
+      "claim": "A chain message claims: ALERT Ajaccio: fire at a chemical plant, stay indoors and close all your windows.",
+      "scope": "france",
+      "category": "chain message",
+      "region": "Corse",
+      "summary": "A voice message, transcribed and forwarded as text, announces a fire at a chemical plant in Ajaccio and tells people to stay indoors and close all windows.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": true,
+      "heat": 5,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "ALERT Ajaccio: fire at a chemical plant, stay indoors and close all your windows."
+        },
+        {
+          "platform": "instagram",
+          "text": "ALERT Ajaccio: fire at a chemical plant, stay indoors and close all your windows. 🙏"
+        },
+        {
+          "platform": "facebook",
+          "text": "ALERT Ajaccio: fire at a chemical plant, stay indoors and close all your windows!!"
+        },
+        {
+          "platform": "tiktok",
+          "text": "aLERT Ajaccio: fire at a chemical plant, stay indoors and close all your windows."
+        },
+        {
+          "platform": "x",
+          "text": "ALERT Ajaccio: fire at a chemical plant, stay indoors and close all your windows. 😱"
+        },
+        {
+          "platform": "instagram",
+          "text": "ALERT Ajaccio: fire at a chemical plant, stay indoors and close all your windows"
+        },
+        {
+          "platform": "facebook",
+          "text": "⚠️ ALERT Ajaccio: fire at a chemical plant, stay indoors and close all your windows."
+        },
+        {
+          "platform": "tiktok",
+          "text": "ALERT Ajaccio: fire at a chemical plant, stay indoors and close all your windows. #share"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Proxy votes cancelled unless a new online request is made",
+      "claim": "A message claims all proxy votes in Paris are cancelled without a new online request.",
+      "scope": "france",
+      "category": "voting procedure",
+      "region": "Île-de-France",
+      "summary": "A message says every proxy vote in Paris is cancelled unless a new request is made online. It links to a form.",
+      "impersonation": false,
+      "voting": true,
+      "copy_paste_campaign": false,
+      "heat": 3,
+      "factcheck": null,
+      "official": {
+        "service": "Ministry of the Interior · Elections",
+        "headline": "Check and manage a proxy vote",
+        "url": "https://www.elections.interieur.gouv.fr"
+      },
+      "posts": [
+        {
+          "platform": "tiktok",
+          "text": "If you set up a proxy vote you have to redo it online before Thursday or it's cancelled"
+        },
+        {
+          "platform": "x",
+          "text": "My sister has a proxy for Sunday: cancelled according to an email, she's panicking"
+        },
+        {
+          "platform": "instagram",
+          "text": "All proxy votes in Paris are going down the drain unless you make a new request, share 📢"
+        },
+        {
+          "platform": "facebook",
+          "text": "They told me at the 11th arrondissement town hall that everything had to be redone, but I can't find anything anywhere"
+        }
+      ],
+      "notes": [
+        {
+          "text": "A registered proxy remains valid for the election indicated and is cancelled only at the request of the person who gave it. No additional step is required. If in doubt, the proxy can be checked with the police station, gendarmerie or town hall.",
+          "sources": [
+            {
+              "title": "Page \"Voting by proxy\", 1 December 2026"
+            },
+            {
+              "title": "Clarifications from the Paris prefecture, 2 December 2026"
+            }
+          ],
+          "quality": "good"
+        },
+        {
+          "text": "Proxy rules change so often that this confusion is the administration's own doing. Nothing shows that this particular cancellation is real.",
+          "sources": [
+            {
+              "title": "Post by a voters' collective, 2 December 2026"
+            }
+          ],
+          "quality": "one_sided"
+        }
+      ]
+    },
+    {
+      "title": "Screenshot of a water cut alert in Perpignan from a fake site",
+      "claim": "A fake news site announces a 72-hour water cut in Perpignan from tonight.",
+      "scope": "france",
+      "category": "fake site",
+      "region": "Occitanie",
+      "summary": "A screenshot of a news site nobody recognises announces a 72-hour water cut in Perpignan from tonight. The site's address is not visible in most shares.",
+      "impersonation": true,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 3,
+      "factcheck": {
+        "publisher": "Décrypte",
+        "headline": "This fake site announces a water cut that doesn't exist",
+        "verdict": "False"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "Water cut for 3 days in Perpignan starting tonight, fill your bathtubs!"
+        },
+        {
+          "platform": "instagram",
+          "text": "Screenshot from Info Direct Sud: no water until Saturday, it's official"
+        },
+        {
+          "platform": "facebook",
+          "text": "I'm going to buy packs of water right now, you too?"
+        },
+        {
+          "platform": "tiktok",
+          "text": "Everyone's rushing to the supermarket, not a single bottle of water left on the shelves 😅"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The site quoted is not linked to any known media outlet and its address was registered recently. The city's water service has announced no prolonged cut. Scheduled interruptions are published on the operator's website.",
+          "sources": [
+            {
+              "title": "Statement from the Perpignan water service, 3 December 2026"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Fake Family Benefits Fund site: exceptional bonus",
+      "claim": "A site imitating a benefits fund invents an exceptional 450 euro bonus in Metz.",
+      "scope": "france",
+      "category": "scam",
+      "region": "Grand Est",
+      "summary": "A site that copies a family benefits fund announces an exceptional bonus of 450 euros in Metz, to be claimed through a form. The form asks for bank details and a social security number.",
+      "impersonation": true,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 3,
+      "factcheck": null,
+      "official": {
+        "service": "Cybermalveillance.gouv.fr",
+        "headline": "What to do about a fake bonus or fake benefits site",
+        "url": "https://www.cybermalveillance.gouv.fr"
+      },
+      "posts": [
+        {
+          "platform": "instagram",
+          "text": "Exceptional €450 bonus for families in Metz, fill in the form"
+        },
+        {
+          "platform": "facebook",
+          "text": "Everyone's entitled to it, just enter your social security number and your IBAN 💶"
+        },
+        {
+          "platform": "tiktok",
+          "text": "I got it by text, the site looks serious with the Fund's logo"
+        },
+        {
+          "platform": "x",
+          "text": "Has anyone already received this bonus? It seems a bit too good to be true"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The institution cited does not exist in the official lists of benefit bodies. The form asks for bank details and the social security number, typical of a phishing attempt. Official benefits are never offered by text message with a data entry link.",
+          "sources": [
+            {
+              "title": "Report from the anti-scam platform, 30 November 2026"
+            },
+            {
+              "title": "Page \"Phishing\", 20 November 2026"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "All trains cancelled on Friday in Nancy",
+      "claim": "A chain message claims: Surprise strike on Friday: all trains are cancelled in Nancy, don't go to the station.",
+      "scope": "france",
+      "category": "transport rumour",
+      "region": "Grand Est",
+      "summary": "A chain message announces a surprise strike on Friday with every train cancelled in Nancy, and tells people not to go to the station. It names no union and no operator notice.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": true,
+      "heat": 4,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "Surprise strike on Friday: all trains are cancelled in Nancy, don't go to the station."
+        },
+        {
+          "platform": "instagram",
+          "text": "Surprise strike on Friday: all trains are cancelled in Nancy, don't go to the station. 🙏"
+        },
+        {
+          "platform": "facebook",
+          "text": "Surprise strike on Friday: all trains are cancelled in Nancy, don't go to the station!!"
+        },
+        {
+          "platform": "tiktok",
+          "text": "surprise strike on Friday: all trains are cancelled in Nancy, don't go to the station."
+        },
+        {
+          "platform": "x",
+          "text": "Surprise strike on Friday: all trains are cancelled in Nancy, don't go to the station. 😱"
+        },
+        {
+          "platform": "instagram",
+          "text": "Surprise strike on Friday: all trains are cancelled in Nancy, don't go to the station"
+        },
+        {
+          "platform": "facebook",
+          "text": "⚠️ Surprise strike on Friday: all trains are cancelled in Nancy, don't go to the station."
+        },
+        {
+          "platform": "tiktok",
+          "text": "Surprise strike on Friday: all trains are cancelled in Nancy, don't go to the station. #share"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Caen dam flood: old video presented as current",
+      "claim": "A video of a dam giving way is presented as happening tonight near Caen.",
+      "scope": "france",
+      "category": "old footage",
+      "region": "Normandie",
+      "summary": "A video of a dam giving way is shared as happening tonight near Caen. It spreads with calls to leave low-lying streets.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 5,
+      "factcheck": {
+        "publisher": "Vérif Hebdo",
+        "headline": "No dam has given way near Caen",
+        "verdict": "False"
+      },
+      "official": {
+        "service": "Vigicrues",
+        "headline": "Check live flood alerts",
+        "url": "https://www.vigicrues.gouv.fr"
+      },
+      "posts": [
+        {
+          "platform": "tiktok",
+          "text": "The dam just burst near Caen, evacuation under way 😨"
+        },
+        {
+          "platform": "x",
+          "text": "Video just received, water is pouring through the streets. Share to warn people"
+        },
+        {
+          "platform": "instagram",
+          "text": "My family is near the river, does anyone have info on the floods??"
+        },
+        {
+          "platform": "facebook",
+          "text": "I don't see any of this on the local news, but the video is going around everywhere"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The video shows the collapse of a hydraulic structure that happened abroad several years ago. No dam serves the area described near Caen. The situation of rivers on alert can be checked live on the official flood site.",
+          "sources": [
+            {
+              "title": "Video archive of the Presse Delta agency, 14 September 2021"
+            },
+            {
+              "title": "Flood alert bulletin, 3 December 2026"
+            }
+          ],
+          "quality": "good"
+        },
+        {
+          "text": "As far as I know there is no dam there. Someone who lives nearby should confirm.",
+          "sources": [
+            {
+              "title": "Comment in a regional group, 3 December 2026"
+            }
+          ],
+          "quality": "weak"
+        }
+      ]
+    },
+    {
+      "title": "Recall of Tendrelune baby food jars",
+      "claim": "A message claims Tendrelune baby food jars are being recalled because they are contaminated.",
+      "scope": "france",
+      "category": "product recall",
+      "region": "France",
+      "summary": "A message says Tendrelune baby food jars are being recalled because they are contaminated. It names the brand and the danger, and nothing else.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 4,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "Urgent recall on Tendrelune jars, don't give them to your babies 🍼"
+        },
+        {
+          "platform": "instagram",
+          "text": "My paediatrician in Angers warned me this morning, take the jars out of the cupboard"
+        },
+        {
+          "platform": "facebook",
+          "text": "Contaminated?! I gave some to my daughter yesterday, what do I do..."
+        },
+        {
+          "platform": "tiktok",
+          "text": "Sharing just in case, it looks serious, several mums are talking about it"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The message cites a brand and a danger without giving a batch, a date or a link to an official notice. It copies the form of chain messages about fake food recalls. No matching recall notice was published on 3 December 2026.",
+          "sources": [
+            {
+              "title": "Product recall list, consulted on 3 December 2026"
+            }
+          ],
+          "quality": "one_sided"
+        }
+      ]
+    },
+    {
+      "title": "Image of a bear in a village street near Pau",
+      "claim": "An image shows a brown bear crossing a street in a village near Pau.",
+      "scope": "france",
+      "category": "ai image",
+      "region": "Nouvelle-Aquitaine",
+      "summary": "An image shows a brown bear crossing a street in a village near Pau, in daylight. It is shared in local groups as a photo taken by a resident.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 2,
+      "factcheck": {
+        "publisher": "Décrypte",
+        "headline": "No bear in this street: the image is AI-generated",
+        "verdict": "False"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "instagram",
+          "text": "A bear in our village near Pau! Photo taken last night by a neighbour 🐻"
+        },
+        {
+          "platform": "facebook",
+          "text": "A bear in the middle of the street, my kids won't dare go out any more"
+        },
+        {
+          "platform": "tiktok",
+          "text": "The craziest part: it stops in front of the bakery, look at its eyes!"
+        },
+        {
+          "platform": "x",
+          "text": "I think it's fake but it's scary anyway"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The image is AI-generated: the street signs contain unreadable letters and the animal's paw is deformed. The prefecture's services have received no report of a bear in this area. The photo has no identifiable original source.",
+          "sources": [
+            {
+              "title": "Image analysis by the Image Claire collective, 1 December 2026"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Unemployment up 40% in Saint-Étienne: a misread figure",
+      "claim": "Posts claim unemployment rose 40% in Saint-Étienne in one year.",
+      "scope": "france",
+      "category": "misread figure",
+      "region": "Auvergne-Rhône-Alpes",
+      "summary": "Posts say unemployment rose 40% in Saint-Étienne in one year. It is attributed to employment agency figures, without a link.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 1,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "Unemployment has jumped 40% in Saint-Étienne, it's a disaster 😔"
+        },
+        {
+          "platform": "tiktok",
+          "text": "40% in a year, we're devastated!"
+        },
+        {
+          "platform": "x",
+          "text": "Figures from the employment agency, 40% more unemployed here"
+        },
+        {
+          "platform": "instagram",
+          "text": "You can see the shop closures, it fits with the 40%"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The 40% figure corresponds to the rise in registrations in a single category over one month, not the annual unemployment rate. The area's unemployment rate changed by less than one point over the year. The percentage was confused with the rate.",
+          "sources": [
+            {
+              "title": "Economic outlook note from the Loire employment observatory, 25 November 2026"
+            }
+          ],
+          "quality": "weak"
+        }
+      ]
+    },
+    {
+      "title": "Fake quote from a \"senior official\" about the driving licence",
+      "claim": "A post attributes to an anonymous senior official the idea of mandatory annual driving licence renewal.",
+      "scope": "france",
+      "category": "fabricated quote",
+      "region": "France",
+      "summary": "A post attributes to “a senior official” a plan to make drivers renew their licence every year. No name, institution or document is given.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 1,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "tiktok",
+          "text": "According to a senior ministry official, the driving licence will have to be renewed every year from 2027 🚗"
+        },
+        {
+          "platform": "x",
+          "text": "Someone close to an adviser says the lifetime licence is over. Every year you'll have to go back for a check-up"
+        },
+        {
+          "platform": "instagram",
+          "text": "They take us for cash cows, an annual licence renewal?"
+        },
+        {
+          "platform": "facebook",
+          "text": "Anonymous source but apparently reliable, the annual licence is coming to Orléans too"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The quote is not attributed to any identifiable person or document. The validity rules for the driving licence are published on the official portal for administrative procedures. No text under discussion provides for annual renewal.",
+          "sources": [
+            {
+              "title": "Page \"Driving licence: period of validity\", 1 December 2026"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Old subway flooding video shared as current",
+      "claim": "A video of a flooded metro station is shared as footage from this week's storm in a European capital.",
+      "scope": "world",
+      "category": "old footage",
+      "region": "Worldwide",
+      "summary": "A video of water pouring down the stairs of a metro station is shared as footage from this week's storm in a European capital. The station signs are hard to read at the shared resolution.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 3,
+      "factcheck": {
+        "publisher": "The Proof Desk",
+        "headline": "This metro flood video is several years old",
+        "verdict": "Out of context"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "Metro station completely underwater tonight, this storm is insane 🌧️"
+        },
+        {
+          "platform": "instagram",
+          "text": "Just got this from my cousin, the whole station is gone. Stay home everyone"
+        },
+        {
+          "platform": "facebook",
+          "text": "Wild footage of the flood in the city centre right now"
+        },
+        {
+          "platform": "tiktok",
+          "text": "Is this real? Seeing it everywhere but nothing on local news"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The footage first appeared online several years ago and was filmed in a different country. The station signage does not match the capital named in the posts. Local transport authorities report normal service this week.",
+          "sources": [
+            {
+              "title": "Archive of the Harbor Wire agency, 9 July 2020"
+            },
+            {
+              "title": "Transit authority service status, 2 December 2026"
+            }
+          ],
+          "quality": "good"
+        },
+        {
+          "text": "The trains ran normally for me all week, so the video is probably from somewhere else.",
+          "sources": [
+            {
+              "title": "Account of a commuter, 3 December 2026"
+            }
+          ],
+          "quality": "weak"
+        }
+      ]
+    },
+    {
+      "title": "AI image of a volcano erupting over a city skyline",
+      "claim": "An image shows a volcano erupting behind a large city skyline and is shared as real breaking news.",
+      "scope": "world",
+      "category": "ai image",
+      "region": "Worldwide",
+      "summary": "An image of a volcano erupting behind a large city skyline is shared as breaking news. It has no caption, no agency credit and no location.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 4,
+      "factcheck": {
+        "publisher": "The Proof Desk",
+        "headline": "No volcano is erupting over a city: the image is AI-made",
+        "verdict": "False"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "instagram",
+          "text": "A volcano just erupted right behind the city?? This is unreal 🌋"
+        },
+        {
+          "platform": "facebook",
+          "text": "Photo from my friend's balcony, ash everywhere. Pray for them"
+        },
+        {
+          "platform": "tiktok",
+          "text": "Breaking: massive eruption near the capital, no one's talking about it"
+        },
+        {
+          "platform": "x",
+          "text": "This looks too perfect honestly but the sky is terrifying"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The image shows typical signs of AI generation, including repeated building patterns and inconsistent shadows. No volcanic monitoring service has reported an eruption near any major city. The picture has no verifiable original source.",
+          "sources": [
+            {
+              "title": "Monitoring bulletin, Global Volcano Watch, 2 December 2026"
+            },
+            {
+              "title": "Image analysis note, The Proof Desk, 2 December 2026"
+            }
+          ],
+          "quality": "good"
+        },
+        {
+          "text": "Large outlets ignore events like this until they can no longer be hidden, so look at independent channels first. No monitoring service has confirmed an eruption so far.",
+          "sources": [
+            {
+              "title": "Post on an independent news forum, 3 December 2026"
+            }
+          ],
+          "quality": "one_sided"
+        }
+      ]
+    },
+    {
+      "title": "Cloned news site claims an airline is grounding all flights",
+      "claim": "A site imitating a news outlet says a national airline is grounding all flights for a week.",
+      "scope": "world",
+      "category": "fake site",
+      "region": "Worldwide",
+      "summary": "A site with the layout of a news outlet says a national airline is grounding all flights for a week. Travellers are sharing the link to ask about their bookings.",
+      "impersonation": true,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 3,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "All flights grounded for a week! Check the Global Daybreak Post article 😡"
+        },
+        {
+          "platform": "tiktok",
+          "text": "My sister is at the airport and nothing is moving. This article explains why"
+        },
+        {
+          "platform": "x",
+          "text": "The airline just confirmed it, link in the article, share before you travel"
+        },
+        {
+          "platform": "instagram",
+          "text": "Looks legit but my flight shows on time. Weird."
+        }
+      ],
+      "notes": [
+        {
+          "text": "The site copies the layout of a news outlet but uses a different domain registered days ago. The airline's own status page shows scheduled operations. No official statement about a grounding exists.",
+          "sources": [
+            {
+              "title": "Airline operations status, 3 December 2026"
+            },
+            {
+              "title": "Domain registration check, 3 December 2026"
+            }
+          ],
+          "quality": "one_sided"
+        }
+      ]
+    },
+    {
+      "title": "Satirical article on banning Mondays shared as policy news",
+      "claim": "A humour article about a country banning Mondays is shared as if it were real government policy.",
+      "scope": "world",
+      "category": "satire",
+      "region": "Worldwide",
+      "summary": "A humour article about a country banning Mondays is shared as if it were government policy. The joke lost its label somewhere between the site and the screenshot.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 1,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "tiktok",
+          "text": "Finally, a country is banning Mondays 😂 who's moving there?"
+        },
+        {
+          "platform": "x",
+          "text": "They are really cancelling Mondays by law?? I need to read this twice"
+        },
+        {
+          "platform": "instagram",
+          "text": "Mondays banned from January, my boss better not hear about this"
+        },
+        {
+          "platform": "facebook",
+          "text": "Honestly can't tell if this is real or a joke anymore"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The article comes from a humour site that labels its pieces as satire, and no government has announced such a ban. The joke was shared without its original context. Real policy changes are published in official gazettes.",
+          "sources": [
+            {
+              "title": "About page of The Weekly Wobble, 2 December 2026"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Tsunami warning chain message",
+      "claim": "A chain message claims: TSUNAMI WARNING for the whole coast tonight, move inland now and tell everyone you know.",
+      "scope": "world",
+      "category": "chain message",
+      "region": "Worldwide",
+      "summary": "A chain message announces a tsunami warning for the whole coast tonight and tells people to move inland and warn everyone they know. It names no agency and no time.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": true,
+      "heat": 5,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "TSUNAMI WARNING for the whole coast tonight, move inland now and tell everyone you know."
+        },
+        {
+          "platform": "instagram",
+          "text": "TSUNAMI WARNING for the whole coast tonight, move inland now and tell everyone you know. 🙏"
+        },
+        {
+          "platform": "facebook",
+          "text": "TSUNAMI WARNING for the whole coast tonight, move inland now and tell everyone you know!!"
+        },
+        {
+          "platform": "tiktok",
+          "text": "tSUNAMI WARNING for the whole coast tonight, move inland now and tell everyone you know."
+        },
+        {
+          "platform": "x",
+          "text": "TSUNAMI WARNING for the whole coast tonight, move inland now and tell everyone you know. 😱"
+        },
+        {
+          "platform": "instagram",
+          "text": "TSUNAMI WARNING for the whole coast tonight, move inland now and tell everyone you know"
+        },
+        {
+          "platform": "facebook",
+          "text": "⚠️ TSUNAMI WARNING for the whole coast tonight, move inland now and tell everyone you know."
+        },
+        {
+          "platform": "tiktok",
+          "text": "TSUNAMI WARNING for the whole coast tonight, move inland now and tell everyone you know. #partage"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Rumour that imported bananas spread a new virus",
+      "claim": "Posts claim that a new virus is spreading through imported bananas sold in supermarkets.",
+      "scope": "world",
+      "category": "health rumour",
+      "region": "Worldwide",
+      "summary": "Posts say a new virus is spreading through imported bananas sold in supermarkets. Some add that supermarkets are quietly removing the fruit.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 2,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "instagram",
+          "text": "New virus found on imported bananas, don't buy them 🍌😷"
+        },
+        {
+          "platform": "facebook",
+          "text": "My doctor friend says avoid bananas for now"
+        },
+        {
+          "platform": "tiktok",
+          "text": "Supermarkets are hiding it, the bananas are being quietly removed"
+        },
+        {
+          "platform": "x",
+          "text": "Is it safe to eat bananas? Nobody's saying anything"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Fake recall of Pip-Pop toy for choking hazards",
+      "claim": "A message claims a toy called Pip-Pop is recalled worldwide due to a choking hazard.",
+      "scope": "world",
+      "category": "product recall",
+      "region": "Worldwide",
+      "summary": "A message says a toy called Pip-Pop is recalled worldwide for a choking hazard, and asks parents to share. It carries no notice number and no manufacturer statement.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 2,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "URGENT: Pip-Pop toys recalled everywhere, check your kids' toy box 🧸"
+        },
+        {
+          "platform": "tiktok",
+          "text": "Mother here, shop confirmed they're pulling Pip-Pop off the shelves"
+        },
+        {
+          "platform": "x",
+          "text": "Please share: choking hazard in Pip-Pop, throw them away"
+        },
+        {
+          "platform": "instagram",
+          "text": "Can anyone confirm the recall? I can't find it anywhere"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Half of the country's bees disappeared in a year: a misread statistic",
+      "claim": "Posts claim that half of a country's bees died in just one year.",
+      "scope": "world",
+      "category": "misread figure",
+      "region": "Worldwide",
+      "summary": "Posts say half of a country's bees died in a single year. It is attributed to a new study, with no link to it.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 1,
+      "factcheck": {
+        "publisher": "The Proof Desk",
+        "headline": "Bee losses were far smaller than the viral claim",
+        "verdict": "Misleading"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "tiktok",
+          "text": "50% of our bees gone in a year, we are doomed 🐝"
+        },
+        {
+          "platform": "x",
+          "text": "Half the bees dead?! Just one year!"
+        },
+        {
+          "platform": "instagram",
+          "text": "A new study shows bees have halved in 12 months"
+        },
+        {
+          "platform": "facebook",
+          "text": "This is why we need to act NOW, half of all bees gone"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The 50 percent figure refers to winter losses in a small share of managed hives, not to all bees nationally. Wild bee populations were not measured in the study. Overall, managed colony counts changed by a few percent over the year.",
+          "sources": [
+            {
+              "title": "Annual hive survey, Beekeepers Union, 12 November 2026"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Fabricated quote from an unnamed airport official on liquids",
+      "claim": "A post cites an unnamed airport official saying all liquids will be banned from hand luggage next month.",
+      "scope": "world",
+      "category": "fabricated quote",
+      "region": "Worldwide",
+      "summary": "A post cites an unnamed airport official saying every liquid will be banned from hand luggage next month. It is shared in travel groups ahead of the holidays.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 1,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "An airport insider says all liquids banned in hand luggage next month ✈️"
+        },
+        {
+          "platform": "instagram",
+          "text": "Security officer told my friend: no liquids at all from January"
+        },
+        {
+          "platform": "facebook",
+          "text": "'Total ban' on liquids coming, according to a senior source"
+        },
+        {
+          "platform": "tiktok",
+          "text": "Anyone else heard about this? Flying next week"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The quote is attributed to no named person or document. Current hand-luggage rules are published by the aviation authority and have not been changed. No consultation or announcement about a total liquid ban has been issued.",
+          "sources": [
+            {
+              "title": "Aviation authority passenger guidance, updated 1 December 2026"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Lottery winnings text from a fake prize board",
+      "claim": "A chain message claims: Congratulations, you won 50,000 in the Continental Prize Board draw, reply with your bank details to claim.",
+      "scope": "world",
+      "category": "scam",
+      "region": "Worldwide",
+      "summary": "A chain message congratulates the reader on winning 50,000 in a “Continental Prize Board” draw and asks for bank details to claim. It arrives by text and by private message.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": true,
+      "heat": 4,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "Congratulations, you won 50,000 in the Continental Prize Board draw, reply with your bank details to claim."
+        },
+        {
+          "platform": "instagram",
+          "text": "Congratulations, you won 50,000 in the Continental Prize Board draw, reply with your bank details to claim. 🙏"
+        },
+        {
+          "platform": "facebook",
+          "text": "Congratulations, you won 50,000 in the Continental Prize Board draw, reply with your bank details to claim!!"
+        },
+        {
+          "platform": "tiktok",
+          "text": "congratulations, you won 50,000 in the Continental Prize Board draw, reply with your bank details to claim."
+        },
+        {
+          "platform": "x",
+          "text": "Congratulations, you won 50,000 in the Continental Prize Board draw, reply with your bank details to claim. 😱"
+        },
+        {
+          "platform": "instagram",
+          "text": "Congratulations, you won 50,000 in the Continental Prize Board draw, reply with your bank details to claim"
+        },
+        {
+          "platform": "facebook",
+          "text": "⚠️ Congratulations, you won 50,000 in the Continental Prize Board draw, reply with your bank details to claim."
+        },
+        {
+          "platform": "tiktok",
+          "text": "Congratulations, you won 50,000 in the Continental Prize Board draw, reply with your bank details to claim. #partage"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Old protest crowd photo shared as this week's march",
+      "claim": "An old photo of a large crowd is shared as a march that happened this week.",
+      "scope": "world",
+      "category": "old footage",
+      "region": "Worldwide",
+      "summary": "A photo of a very large crowd is shared as a march that took place this week. One reader points out that the cars in it look old.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 1,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "Look at the crowds in the capital today! Thousands marching 🔥"
+        },
+        {
+          "platform": "tiktok",
+          "text": "Huge protest this week and no coverage at all, shocking"
+        },
+        {
+          "platform": "x",
+          "text": "This photo from today proves people are fed up"
+        },
+        {
+          "platform": "instagram",
+          "text": "Not sure it's from today though, the cars look old"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The photo was published in a news archive several years ago and shows a different event. The vehicles and street signs date it to an earlier period. No march of that size has been reported this week.",
+          "sources": [
+            {
+              "title": "Archive of the Harbor Wire agency, 21 March 2019"
+            }
+          ],
+          "quality": "weak"
+        }
+      ]
+    },
+    {
+      "title": "AI image of a sinkhole swallowing a bus",
+      "claim": "An image shows a huge sinkhole swallowing a city bus and is shared as a real accident.",
+      "scope": "world",
+      "category": "ai image",
+      "region": "Worldwide",
+      "summary": "An image of a huge sinkhole swallowing a city bus is shared as a real accident. It circulates without a place, a date or a source.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 3,
+      "factcheck": {
+        "publisher": "The Proof Desk",
+        "headline": "The sinkhole bus image is AI-generated",
+        "verdict": "False"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "tiktok",
+          "text": "A sinkhole just ate a bus, rescue teams on site 😱"
+        },
+        {
+          "platform": "x",
+          "text": "Photo from this morning's commute, the whole street collapsed"
+        },
+        {
+          "platform": "instagram",
+          "text": "I can't believe this, a bus in a giant hole"
+        },
+        {
+          "platform": "facebook",
+          "text": "The passengers' shadows look odd, is it fake?"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The image shows features typical of AI generation, such as warped text on the bus and uneven lighting. No emergency service has reported such an accident. The picture has no identifiable original source.",
+          "sources": [
+            {
+              "title": "Image analysis note, The Proof Desk, 1 December 2026"
+            },
+            {
+              "title": "Emergency services daily log, 1 December 2026"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    }
+  ]
+}

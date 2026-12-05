@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events · Concorde</title><link rel="icon" href="/brand/favicon.svg"><link rel="stylesheet" href="/static/site.css"><script src="/static/concorde.js"></script></head>
+<body>
+<main>
+<h1>Meet in person</h1>
+<p class="lead">Concorde circles meet to rate together, write notes on the week's stories and talk through one people did not agree on.</p>
+<div class="filters"><div class="seg" id="when" role="group" aria-label="When"></div><select id="city" aria-label="City"></select><select id="kind" aria-label="Kind of event"></select></div>
+<div id="list"></div>
+</main>
+<script>
+let all = [], when = "next", city = "", kind = "";
+const day = d => new Date(d);
+function seg() { document.getElementById("when").replaceChildren(...[["next", "Coming up"], ["past", "Past"]].map(([k, label]) => el("button", { class: k === when ? "on" : "", "aria-pressed": String(k === when), onclick: () => { when = k; seg(); draw(); } }, label))); }
+function seats(e) {
+  if (!e.seats || day(e.starts) < Date.now()) return null;
+  const left = e.seats - (e.going || 0);
+  return el("span", { class: "chip " + (left > 0 ? "signal" : "") }, left > 0 ? count(left, "seat") + " left" : "Full");
+}
+function card(e) {
+  const d = day(e.starts), r = e.recap;
+  return el("article", { class: "card event" },
+    el("div", { class: "day" }, el("span", {}, d.toLocaleString("en-GB", { month: "short" })), el("b", {}, d.getDate()), el("span", {}, d.toLocaleString("en-GB", { weekday: "short" }))),
+    el("div", {},
+      el("h2", {}, e.title),
+      el("div", { class: "meta" }, e.kind && el("span", {}, cap(e.kind)), el("span", {}, d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })), el("span", {}, e.city), e.circle && el("span", {}, e.circle)),
+      el("p", { class: "claim" }, e.description),
+      el("div", { class: "chips" }, seats(e), e.open_to === "members" ? el("span", { class: "chip wait" }, "Members only") : null, e.example ? el("span", { class: "chip" }, "Example, not scheduled") : null, (e.topics || []).map(t => el("span", { class: "chip" }, cap(t)))),
+      r ? el("p", { class: "small", style: "margin:12px 0 0" }, [r.attended && count(r.attended, "person", "people") + " came", r.online && r.online.toLocaleString("en") + " watched online", r.notes_rated && count(r.notes_rated, "note") + " rated", r.notes_written && count(r.notes_written, "note") + " written"].filter(Boolean).join(" · "),
+        r.discussed ? [". Talked through: ", r.story_id ? el("a", { href: "/story?id=" + r.story_id }, r.discussed) : r.discussed, "."] : null) : null,
+      el("details", { style: "margin-top:12px" }, el("summary", {}, "Where and what"),
+        el("div", { class: "small" }, [e.place, e.format, e.speaker && "With " + e.speaker, e.host && "Hosted by " + e.host].filter(Boolean).join(" · ")),
+        e.agenda && e.agenda.length ? el("ul", {}, e.agenda.map(a => el("li", {}, a))) : null)));
+}
+function draw() {
+  const now = Date.now();
+  const list = all.filter(e => (when === "next" ? day(e.ends || e.starts) >= now : day(e.ends || e.starts) < now) && (!city || e.city === city) && (!kind || e.kind === kind));
+  if (when === "past") list.reverse();
+  document.getElementById("list").replaceChildren(...(list.length ? list.map(card) : [emptyState("No event matches.", "Try another city or kind.")]));
+}
+function options(id, label, values) { const s = document.getElementById(id); s.replaceChildren(el("option", { value: "" }, label), ...values.map(v => el("option", { value: v }, cap(v)))); s.onchange = () => { id === "city" ? city = s.value : kind = s.value; draw(); }; }
+chrome("/events");
+fetch("/v1/events").then(r => r.json()).then(list => { all = list; const uniq = k => [...new Set(list.map(e => e[k]).filter(Boolean))].sort(); options("city", "Any city", uniq("city")); options("kind", "Any kind", uniq("kind")); seg(); draw(); });
+</script>
+</body></html>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="6"/><feComponentTransfer><feFuncA type="linear" slope="0.45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="600" height="600" fill="#c9ccd6"/>
+<g transform="rotate(2 300 300)">
+<rect x="44" y="30" width="512" height="560" rx="10" fill="#ffffff" filter="url(#shadow)"/>
+<rect x="64" y="46" width="472" height="34" rx="17" fill="#eceef2"/>
+<text x="84" y="69" font-size="14" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" >🔒</text>
+<text text-anchor="start" font-size="16" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#555b66"><tspan x="102" y="69">verdane-courrier.example</tspan></text>
+<text text-anchor="middle" font-size="34" font-family="Georgia, 'Times New Roman', serif" font-weight="700" fill="#111111"><tspan x="300" y="128">The Verdane Courrier</tspan></text>
+<rect x="64" y="144" width="472" height="3" fill="#111111"/><rect x="64" y="150" width="472" height="1" fill="#111111"/>
+<text text-anchor="start" font-size="14" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" fill="#b00020" letter-spacing="1.5"><tspan x="64" y="178">ECONOMY  ·  EXCLUSIVE</tspan></text>
+<text text-anchor="start" font-size="42" font-family="Georgia, 'Times New Roman', serif" font-weight="700" fill="#111111"><tspan x="64" y="232">Banks to freeze</tspan><tspan x="64" y="282">withdrawals over</tspan><tspan x="64" y="332">500 crowns from</tspan><tspan x="64" y="382">Monday</tspan></text>
+<text text-anchor="start" font-size="15" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#7a808c"><tspan x="64" y="424">By our staff reporter  ·  2 h ago</tspan></text>
+<rect x="64" y="444" width="328" height="10" rx="5" fill="#dfe2e8"/>
+<rect x="64" y="466" width="356" height="10" rx="5" fill="#dfe2e8"/>
+<rect x="64" y="488" width="377" height="10" rx="5" fill="#dfe2e8"/>
+<rect x="64" y="510" width="420" height="10" rx="5" fill="#dfe2e8"/>
+<rect x="64" y="532" width="469" height="10" rx="5" fill="#dfe2e8"/>
+<ellipse cx="296" cy="298" rx="262" ry="126" fill="none" stroke="#e10600" stroke-width="7" stroke-linecap="round" stroke-dasharray="1500 60" transform="rotate(-3 296 298)"/>
+<path d="M500,510 Q470,474 430,438 l34,6 M430,438 l10,32" fill="none" stroke="#e10600" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="rotate(14 500 540)"><text x="500" y="540" font-size="110" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" filter="url(#shadow)">😱</text></g>
+</svg>

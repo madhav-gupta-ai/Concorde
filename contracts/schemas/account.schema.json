@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://concorde.invalid/schemas/account.schema.json",
+  "title": "Account",
+  "description": "Public view of an account. Must never carry a viewpoint factor (f_u), leniency (i_u), camp or individual ratings.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "handle", "display_name", "created_at", "signals"],
+  "properties": {
+    "id": { "type": "string" },
+    "handle": { "type": "string", "pattern": "^@" },
+    "display_name": { "type": "string" },
+    "created_at": { "type": "string", "description": "ISO date." },
+    "signals": { "type": "array", "items": { "$ref": "credibility_signal.schema.json" } }
+  }
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lets Android suggest Concorde in the first row of the share menu (ConcordeApp publishes the shortcut). -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <share-target android:targetClass="app.concorde.CardActivity">
+        <data android:mimeType="text/plain" />
+        <category android:name="app.concorde.category.CHECK" />
+    </share-target>
+</shortcuts>

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "s01",
+    "title": "FIXTURE: flood photo said to be from this week",
+    "claim": "FIXTURE: a photo shared as this week's flood was taken in 2016.",
+    "status": "noted",
+    "first_seen": "2026-12-01T09:12:00Z",
+    "reports": 42,
+    "signals": {
+      "impersonation": false,
+      "copy_paste": true,
+      "voting": false,
+      "burst": 3.4
+    }
+  },
+  {
+    "id": "s02",
+    "title": "FIXTURE: message about a changed voting date",
+    "claim": "FIXTURE: a message says the voting date has moved.",
+    "status": "under_review",
+    "first_seen": "2026-12-02T18:40:00Z",
+    "reports": 17,
+    "signals": {
+      "impersonation": false,
+      "copy_paste": false,
+      "voting": true,
+      "burst": 1.2
+    }
+  },
+  {
+    "id": "s04",
+    "title": "FIXTURE: disputed crowd-size figure",
+    "claim": "FIXTURE: a post gives a crowd size for a march.",
+    "status": "no_agreement",
+    "first_seen": "2026-12-03T07:05:00Z",
+    "reports": 23,
+    "signals": {
+      "impersonation": false,
+      "copy_paste": false,
+      "voting": false,
+      "burst": 0.3
+    }
+  },
+  {
+    "id": "s03",
+    "title": "FIXTURE: article on a look-alike news site",
+    "claim": "FIXTURE: an article on a site imitating a newspaper announces a new tax.",
+    "status": "no_note",
+    "first_seen": "2026-12-03T07:05:00Z",
+    "reports": 6,
+    "signals": {
+      "impersonation": true,
+      "copy_paste": false,
+      "voting": false,
+      "burst": 0.8
+    }
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://concorde.invalid/schemas/credibility_signal.schema.json",
+  "title": "Credibility signal",
+  "description": "One explained, appealable signal about an account or a linked source. Built from public behavioural data only. Never a single score that ranks people.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "label", "tone", "explanation", "basis", "appealable"],
+  "properties": {
+    "id": { "type": "string" },
+    "kind": { "type": "string", "description": "Machine name of the rule, e.g. account_age." },
+    "label": { "type": "string", "description": "Short text on the chip." },
+    "tone": { "enum": ["positive", "neutral", "caution"] },
+    "explanation": { "type": "string", "description": "Plain-language reason shown when the chip is opened." },
+    "basis": { "type": "string", "description": "Which public data the signal is computed from." },
+    "appealable": { "const": true }
+  }
+}

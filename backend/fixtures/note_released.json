@@ -1,0 +1,15 @@
+{
+  "status": "agreed",
+  "released": {
+    "cells": {
+      "A_yes": 31,
+      "A_no": 4,
+      "B_yes": 22,
+      "B_no": 6,
+      "N_yes": 9,
+      "N_no": 1
+    },
+    "epsilon": 2.6,
+    "n": 73
+  }
+}

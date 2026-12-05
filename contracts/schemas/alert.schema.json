@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://concorde.invalid/schemas/alert.schema.json",
+  "title": "Campaign alert",
+  "description": "Describes a coordination pattern: which narrative, when, how large. It must never list individual accounts, so no extra fields are allowed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "narrative", "pattern", "window_start", "window_end", "account_count", "post_count", "shared_domain", "summary", "source"],
+  "properties": {
+    "id": { "type": "string" },
+    "narrative": { "type": "string" },
+    "pattern": { "enum": ["synchronized_link_sharing", "burst"] },
+    "window_start": { "type": "string" },
+    "window_end": { "type": "string" },
+    "account_count": { "type": "integer", "minimum": 0 },
+    "post_count": { "type": "integer", "minimum": 0 },
+    "shared_domain": { "type": ["string", "null"] },
+    "summary": { "type": "string" },
+    "source": { "enum": ["mock", "detector"] }
+  }
+}

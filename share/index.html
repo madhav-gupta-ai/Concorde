@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Concorde</title>
+<link rel="icon" href="../brand/favicon.svg">
+<!--
+  The page a phone opens when a post is shared to Concorde (see README.md in this folder).
+
+  The post's address arrives after the "#", which a browser never sends to a server. The page strips
+  the sharer's identifiers from it, matches it here against the list that ships with the extension,
+  and draws the same notes panel as the extension: it loads extension/src/content.js unchanged and
+  gives it a small stand-in for the browser-extension storage. Nothing here makes a network request.
+
+  Demo only: the notes are simulated and tied by hand to posts of our own demo accounts.
+-->
+<style>
+  :root { color-scheme: light;
+    --paper: #fbfaf6; --card: #fff; --chip: #f2efe8; --ink: #0c0b14; --muted: #676570; --rule: #e9e5dc; --field: #cfcabd; --red: #ff3b2f;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { display: flex; flex-direction: column; gap: 16px; min-height: 100dvh; margin: 0 auto; max-width: 560px;
+    padding: 16px max(16px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+    background: var(--paper); color: var(--ink); font: 15px/1.45 var(--sans); -webkit-font-smoothing: antialiased; }
+  ::selection { background: #f0dfa8; color: var(--ink); }
+  p, h1 { margin: 0; }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+  /* The post that was shared: its kind and its cleaned address, nothing else is known about it. */
+  .post { display: grid; gap: 2px; padding: 12px 14px; border-radius: 14px; background: var(--chip); }
+  .tag { font-size: 13px; font-weight: 600; color: var(--muted); }
+  .address { font-size: 14px; line-height: 1.4; overflow-wrap: anywhere; }
+
+  /* content.js docks its panel in a corner of the host page. Here it is the page itself. */
+  [data-concorde-dock] { position: static !important; width: auto !important; max-width: none !important; order: 1; }
+
+  /* No link, or a link Concorde has no notes on. */
+  .empty { display: grid; gap: 12px; }
+  .name img { display: block; height: 24px; }
+  h1 { margin-top: 8px; font: 800 24px/1.2 var(--sans); letter-spacing: -.015em; text-wrap: balance; }
+  .empty p { font-size: 16px; line-height: 1.5; color: var(--muted); }
+  form { display: grid; gap: 8px; margin-top: 4px; }
+  label { font-size: 13px; font-weight: 600; }
+  input { width: 100%; min-height: 44px; padding: 9px 16px; border: 1px solid var(--field); border-radius: 999px; background: var(--card);
+    color: var(--ink); font: 16px/1.4 var(--sans); caret-color: var(--red); }
+  input::placeholder { color: var(--muted); opacity: 1; }
+  input:hover { border-color: var(--muted); }
+  input:focus-visible { border-color: var(--ink); outline-offset: 0; }
+  button { justify-self: start; min-height: 44px; padding: 8px 20px; border: 0; border-radius: 999px; background: var(--ink);
+    color: #fff; font: 600 15px/1.2 var(--sans); cursor: pointer; }
+  button:hover { background: #2b2a36; }
+
+  footer { order: 2; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 12px; line-height: 1.5; color: var(--muted); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="post" id="post" hidden>
+  <span class="tag" id="post-kind"></span>
+  <span class="address" id="post-address"></span>
+</div>
+
+<main class="empty" id="empty" hidden>
+  <div class="name">
+    <img src="../brand/concorde-logo-on-light.svg" alt="Concorde">
+  </div>
+  <h1 id="empty-title"></h1>
+  <p id="empty-text"></p>
+  <form id="paste">
+    <label for="link">Link to a post</label>
+    <input id="link" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://www.instagram.com/p/…">
+    <button>Show notes</button>
+  </form>
+</main>
+
+<footer>
+  Demo. The notes are simulated, their text is machine-written, and they are tied by hand to posts
+  of our own demo accounts. The link was matched on this device and was not sent to a server.
+</footer>
+
+<script>
+  // The shared address: the first web address after the "#", with or without URL encoding.
+  // The sharer's identifiers are removed before anything else looks at it.
+  const TRACKING = /^(igsh|igshid|si|t|s|fbclid|mibextid|rdid|share_url|utm_.+|__cft__.*|__tn__)$/
+  function sharedAddress() {
+    let raw = location.hash.slice(1)
+    try { raw = decodeURIComponent(raw) } catch {}
+    const found = raw.match(/https?:\/\/[^\s<>"]+/)
+    if (!found) return null
+    try {
+      const u = new URL(found[0])
+      for (const name of [...u.searchParams.keys()]) if (TRACKING.test(name)) u.searchParams.delete(name)
+      u.hash = ''
+      if (/(^|\.)instagram\.com$/.test(u.hostname)) {
+        // Instagram needs no parameters to name a post. A link shared from a private account also
+        // carries a 28-character access token glued to the post's code; the code is what comes before.
+        u.search = ''
+        u.pathname = u.pathname.replace(/(\/(?:p|reel|reels|tv)\/[\w-]+?)[\w-]{28}(?=\/|$)/, (all, code) =>
+          all.length - code.length === 28 && code.split('/').pop().length >= 5 ? code : all)
+      }
+      return u.href
+    } catch {
+      return null
+    }
+  }
+  const address = sharedAddress()
+  // The identifiers do not stay in the address bar or the history either.
+  if (location.hash) history.replaceState(null, '', address ? `#${address}` : location.pathname)
+  if (address) globalThis.CONCORDE_PAGE_URL = address // content.js takes this as the page it is on
+
+  // Stand-in for the extension's storage: ratings and written notes stay in this browser.
+  const STORE = 'concorde-share'
+  const stored = () => {
+    try { return JSON.parse(localStorage.getItem(STORE)) ?? {} } catch { return {} }
+  }
+  // The notes come from the Concorde server when it answers: the whole list of noted posts in one
+  // request, as the extension downloads it (it names no post). The server is the one on this page's
+  // server that serves this page (/share/), or ?server=<address>, or else the public one on Vercel. With no
+  // answer within two seconds, the list that ships with the extension is used.
+  const SERVER = (new URLSearchParams(location.search).get('server') ??
+    (location.pathname.startsWith('/share') ? location.origin : 'https://concorde-app.vercel.app')).replace(/\/+$/, '')
+  let serverList = null
+  const ready = fetch(`${SERVER}/v1/noted-posts`, { cache: 'no-store', credentials: 'omit', signal: AbortSignal.timeout(2000) })
+    .then((res) => (res.ok ? res.json() : null))
+    .catch(() => null)
+    .then((list) => {
+      serverList = Array.isArray(list) ? { url: SERVER, posts: list } : null
+      globalThis.concordeUseServer?.(serverList?.posts ?? null) // src/server.js: also binds the post addresses in the list
+    })
+  globalThis.chrome = {
+    storage: {
+      local: {
+        get: (defaults) => ready.then(() => ({ ...defaults, ...stored(), server: serverList })),
+        set: (patch) => {
+          try { localStorage.setItem(STORE, JSON.stringify({ ...stored(), ...patch })) } catch {}
+          return Promise.resolve()
+        },
+      },
+      onChanged: { addListener() {} },
+    },
+    runtime: { getURL: (path) => new URL(`../extension/${path}`, location.href).href },
+  }
+</script>
+<script src="../extension/data/noted-posts.js"></script>
+<script src="../extension/bindings.js"></script>
+<script src="../extension/src/urls.js"></script>
+<script src="../extension/src/server.js"></script>
+<script src="../extension/src/content.js"></script>
+<script>
+  const key = address && concordePostKey(address)
+  const $ = (id) => document.getElementById(id)
+
+  if (key) {
+    $('post').hidden = false
+    $('post-kind').textContent = `Shared from ${key.startsWith('instagram:') ? 'Instagram' : 'Facebook'}`
+    $('post-address').textContent = address.replace(/^https?:\/\/(www\.)?/, '')
+  }
+  // Once the server has answered or not: is this post in the list?
+  ready.then(() => {
+    if (key && CONCORDE_BINDINGS[key]) return
+    $('empty').hidden = false
+    const [title, text] = !address
+      ? ['Check a post', 'Share a post from Instagram or Facebook to Concorde, or paste its link here.']
+      : !key
+        ? ['This link is not a post', 'Concorde reads links to single posts on Instagram and Facebook.']
+        : ['No notes on this post yet', `Concorde knows a post only by its address, and has no notes for this one (${key}).`]
+    $('empty-title').textContent = title
+    $('empty-text').textContent = text
+  })
+  $('paste').addEventListener('submit', (e) => {
+    e.preventDefault()
+    const link = $('link').value.trim()
+    if (!link) return
+    location.hash = encodeURIComponent(link)
+    location.reload()
+  })
+  addEventListener('hashchange', () => location.reload())
+
+  // The panel was drawn for a mouse and a corner of a desktop page. On a phone it fills the page,
+  // has no shadow (it does not float), and its controls are large enough for a thumb.
+  const PHONE = `
+    :host { font-size: 15px; }
+    :host([data-concorde-dock]) .panel { box-shadow: none; }
+    :host([data-concorde-dock]) .body { max-height: none; overflow: visible; }
+    :host([data-concorde-dock]) header { cursor: auto; touch-action: auto; user-select: auto; }
+    .min, .edge { display: none; }
+    .info { height: 36px; font-size: 14px; }
+    .more { padding-block: 14px; }
+    .about { font-size: 15px; }
+    .by, .dim, .status, .profile dt { font-size: 13px; }
+    .text { font-size: 17px; }
+    .link, .more, .sources, .sources a, .sources .link, .error { font-size: 15px; }
+    .link { padding: 8px 0; margin-top: 4px; }
+    .sources li { padding: 11px 0; }
+    .btn { min-height: 44px; padding: 8px 16px; font-size: 15px; }
+    .rate .dim { flex: 1 1 100%; }
+    .rate .btn { flex: 1; justify-content: center; }
+    textarea { font-size: 17px; min-height: 88px; }
+  `
+  let phone = null
+  try {
+    phone = new CSSStyleSheet()
+    phone.replaceSync(PHONE)
+  } catch {}
+  function fit(el) {
+    const root = el.shadowRoot
+    if (phone && root && !root.adoptedStyleSheets.includes(phone)) root.adoptedStyleSheets = [...root.adoptedStyleSheets, phone]
+  }
+  new MutationObserver(() => document.querySelectorAll('[data-concorde-dock]').forEach(fit)).observe(document.body, { childList: true })
+  document.querySelectorAll('[data-concorde-dock]').forEach(fit)
+</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Story · Concorde</title><link rel="icon" href="/brand/favicon.svg"><link rel="stylesheet" href="/static/site.css"><script src="/static/concorde.js"></script></head>
+<body>
+<main>
+<p><a class="btn quiet" id="back" href="/"></a></p>
+<div id="out"></div>
+</main>
+<script>
+// One story. Everyone sees the claim, the notes and what the raters decided. Partners (?view=partners) also
+// see how it spreads: where the reports came from, the near-copies, and the totals released for each note.
+const q = new URLSearchParams(location.search), id = q.get("id"), partner = q.get("view") === "partners";
+const back = document.getElementById("back");
+back.href = partner ? "/partners" : "/"; back.append(ico("back"), partner ? "Partner view" : "Stories");
+async function load(force) {
+  const out = document.getElementById("out");
+  if (!force && out.querySelector(".noteform:not([hidden])")) return;
+  const d = await api("/v1/stories/" + id + "?view=" + (partner ? "partners" : "public")), s = d.story, x = d.extra || {};
+  const place = x.region || (d.scope === "world" ? "Worldwide" : "France"), public_counts = partner || s.status === "noted" || s.status === "under_review";
+  document.title = s.title + " · Concorde";
+  const o = x.origin, first = !out.firstChild;
+  const told = [s.signals.copy_paste && "Many of the posts are almost word for word the same. That is a fact about the text, not an accusation.",
+    s.signals.impersonation && "The link imitates a real media or institutional site.", s.signals.voting && "The story is about how, when or where to vote."].filter(Boolean);
+  out.replaceChildren(...[
+    el("div", { class: "card" },
+      el("h1", {}, s.title),
+      el("div", { class: "meta" }, x.category && el("span", {}, cap(x.category)), el("span", {}, place), el("span", {}, "first seen " + ago(s.first_seen))),
+      o && !o.text && !x.summary ? null : el("p", { class: "claim" }, x.summary || s.claim),
+      o ? el("div", { class: "post", id: "post" },
+        el("div", { class: "origin" }, ico(o.image ? "image" : "comment", "1.5"), el("b", {}, o.poster), el("span", {}, "on " + platformOf(o)), el("span", {}, "· " + ago(s.first_seen)),
+          o.url ? el("a", { href: o.url, target: "_blank", rel: "noopener" }, "Open on " + platformOf(o), ico("out", "1.6")) : null),
+        el("p", {}, o.text || s.claim),
+        o.image ? el("img", { src: o.image, alt: "The picture in the post", style: "aspect-ratio:" + ratioOf(o.image) }) : null) : null,
+      chips(s, public_counts),
+      told.map(t => el("p", { class: "small", style: "margin:10px 0 0" }, t)),
+      extraCards(d.cards)),
+    el("h2", {}, d.notes.length ? count(d.notes.length, "note") : "No note yet"),
+    d.notes.length ? null : el("p", { class: "small" }, "Know something about this story? Write the first note."),
+    d.notes.map(n => { const c = n.released && n.released.cells, card = d.cards.find(k => k.note_id === n.note_id);
+      const block = noteBlock(n, card, true);
+      block.append(...[partner ? el("p", { class: "small", style: "margin:10px 0 0" }, `${count(n.ballots, "rating")}` + (c ? ` · released totals: side A ${c.A_yes} helpful / ${c.A_no} not, side B ${c.B_yes} / ${c.B_no}, no profile ${c.N_yes} / ${c.N_no}` : " · totals are released once, when the note closes")) : null].filter(Boolean));
+      return block; }),
+    el("div", { class: "actions" }, noteForm(s.id, () => load(true))),
+    public_counts ? el("h2", {}, "How it spread this week") : null,
+    public_counts ? el("div", { class: "card" }, spark(d.timeline, 640, 90),
+      el("p", { class: "small", style: "margin:10px 0 0" }, "Reports per six hours over the last week. The red bar is now." +
+        (partner ? ` First seen ${s.first_seen.replace("T", " ").slice(0, 16)} UTC · burst ${s.signals.burst.toFixed(1)} · ` + Object.entries(d.platforms).map(([k, v]) => `${k}: ${v}`).join(" · ") : ""))) : null,
+    partner ? el("h2", {}, "For partners") : null,
+    partner ? el("div", { class: "card" },
+      el("p", { class: "small" }, `${count(d.posts.n_posts, "distinct post")} carry this story; ${d.posts.n_near_copies} of them are near-identical to another one.`),
+      d.post_urls.length ? el("details", {}, el("summary", {}, `Public links to the posts (${d.post_urls.length}), given for impersonation and copy-paste stories only`), d.post_urls.map(u => el("div", { class: "small" }, u))) : null) : null,
+  ].flat().filter(Boolean));
+  if (first && location.hash === "#post" && o) document.getElementById("post").scrollIntoView({ block: "center" });
+}
+chrome(""); every(20, load);
+</script>
+</body></html>

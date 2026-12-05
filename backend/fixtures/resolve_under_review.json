@@ -1,0 +1,32 @@
+{
+  "story": {
+    "id": "s02",
+    "title": "FIXTURE: message about a changed voting date",
+    "claim": "FIXTURE: a message says the voting date has moved.",
+    "status": "under_review",
+    "first_seen": "2026-12-02T18:40:00Z",
+    "reports": 17,
+    "signals": {
+      "impersonation": false,
+      "copy_paste": false,
+      "voting": true,
+      "burst": 1.2
+    }
+  },
+  "match": {
+    "method": "text",
+    "score": 0.71
+  },
+  "cards": [
+    {
+      "type": "under_review",
+      "count": 3
+    },
+    {
+      "type": "official",
+      "service": "FIXTURE public service",
+      "headline": "FIXTURE: official voting information",
+      "url": "https://example.org/fixture/official"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check a post · Concorde</title><link rel="icon" href="/brand/favicon.svg"><link rel="stylesheet" href="/static/site.css"><script src="/static/concorde.js"></script></head>
+<body>
+<main>
+<h1>Check a post</h1>
+<p class="lead">Seen something you doubt? Paste its link or its text and see what others found out.</p>
+<div class="paste"><input id="q" aria-label="Link or text of a post" placeholder="Paste a link or the text of a post"><button class="btn primary" onclick="check()">Check</button></div>
+<p class="small" style="margin-top:10px">On a phone, "Share → Concorde" from the post does the same.</p>
+<div id="out" style="margin-top:16px"></div>
+</main>
+<script>
+// The web version of "Share → Concorde". It also opens directly as /card?url=… or /card?text=…
+const out = document.getElementById("out"), q = document.getElementById("q");
+let shared = {};
+function render(r) {
+  const cards = r.cards, kids = [];
+  if (r.story) kids.push(el("h2", {}, el("a", { href: "/story?id=" + r.story.id }, r.story.title)), r.story.claim !== r.story.title ? el("p", { class: "claim" }, r.story.claim) : null, chips(r.story));
+  for (const c of cards) {
+    if (c.type === "note") kids.push(noteBlock({ status: "agreed", text: c.text, sources: c.sources, note_id: c.note_id }, c, false));
+    if (c.type === "under_review") kids.push(el("div", { class: "note open" }, el("div", { class: "label" }, el("span", { class: "chip wait" }, `${count(c.count, "note")} proposed, not yet agreed`)), el("div", { class: "row" }, el("a", { class: "btn", href: "/rate" }, "Help decide", ico("arrow")))));
+    if (c.type === "none" && !r.story) {
+      const claim = el("input", { "aria-label": "What the post claims", placeholder: "What does it claim? One line." });
+      kids.push(el("h2", {}, "Nobody has checked this one yet."), el("p", { class: "claim" }, "Say in one line what it claims, and others can add context."),
+        el("div", { class: "paste", style: "margin-top:12px" }, claim, el("button", { class: "btn primary", onclick: async () => render(await api("/v1/stories", { claim: claim.value, url: shared.url || null, platform: null })) }, "Ask for context")));
+    }
+    if (c.type === "none" && r.story) kids.push(el("p", { class: "small", style: "margin:12px 0 0" }, "No context yet. Your request was counted."));
+  }
+  kids.push(extraCards(cards));
+  if (r.story) kids.push(el("div", { class: "actions" }, noteForm(r.story.id, check)));
+  out.replaceChildren(el("div", { class: "card" }, kids));
+}
+async function check() {
+  const v = q.value.trim(); if (!v) return;
+  shared = /^https?:\/\/\S+$/.test(v) ? { url: v, text: null } : { url: null, text: v };
+  try { render(await api("/v1/resolve", { ...shared, platform: null, report: true })); award("check", document.querySelector(".paste .btn")); } catch (e) { out.replaceChildren(emptyState("That did not work.", e.message)); }
+}
+chrome("/card");
+const given = new URLSearchParams(location.search); if (given.get("url") || given.get("text")) { q.value = given.get("url") || given.get("text"); check(); }
+q.addEventListener("keydown", e => e.key === "Enter" && check());
+</script>
+</body></html>

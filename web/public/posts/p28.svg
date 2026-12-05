@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ecae6"/><stop offset="1" stop-color="#fefae0"/></linearGradient></defs><rect width="600" height="600" fill="url(#g)"/>
+<circle cx="271" cy="226" r="40" fill="#fff8e1" opacity="0.9"/>
+<polygon points="0,600 0,308 75,313 150,292 225,342 300,293 375,317 450,370 525,312 600,301 600,600" fill="#84a98c"/>
+<polygon points="0,600 0,423 75,380 150,360 225,426 300,377 375,394 450,409 525,399 600,391 600,600" fill="#52796f"/>
+<polygon points="0,600 0,467 75,435 150,485 225,450 300,502 375,465 450,465 525,481 600,463 600,600" fill="#354f52"/>
+<text x="586" y="586" text-anchor="end" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" stroke="#000000" stroke-width="3" paint-order="stroke" opacity="0.7">placeholder image</text>
+</svg>

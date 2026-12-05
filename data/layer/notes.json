@@ -1,0 +1,1995 @@
+[
+  {
+    "id": "seed-n50",
+    "story_id": "p60",
+    "text": "Harrow Water's notice from this morning covers three streets (Quay Street, Mill Lane, Dock Row) after a pipe repair: boil water there until 18:00. The rest of the network is not affected.",
+    "author": "curious-maple-18",
+    "sources": [
+      {
+        "title": "Service notice: Quay Street pipe repair",
+        "url": "https://harrow-water.example/notices/quay-street"
+      }
+    ],
+    "simulate": {
+      "n": 492,
+      "share_a": 0.4776,
+      "yes_a": 0.93,
+      "yes_b": 0.95
+    },
+    "seed_id": "n50",
+    "created_at": "2026-11-20T11:59:00Z",
+    "machine_written": true,
+    "i_n": 0.45,
+    "f_n": 0.04,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.93,
+        "ratings": 235
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.95,
+        "ratings": 257
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Service notice: Quay Street pipe repair",
+        "url": "https://harrow-water.example/notices/quay-street"
+      }
+    ]
+  },
+  {
+    "id": "seed-n51",
+    "story_id": "p60",
+    "text": "A Renewal-run council that cannot even keep the water clean. Remember that on election day.",
+    "author": "level-orchard-15",
+    "sources": [],
+    "simulate": {
+      "n": 511,
+      "share_a": 0.5499,
+      "yes_a": 0.88,
+      "yes_b": 0.12
+    },
+    "seed_id": "n51",
+    "created_at": "2026-11-20T11:54:00Z",
+    "machine_written": true,
+    "i_n": 0.08,
+    "f_n": -0.78,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.88,
+        "ratings": 281
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.12,
+        "ratings": 230
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n48",
+    "story_id": "p59",
+    "text": "No study shows that garlic water prevents flu. Garlic is fine as food, but the Ministry of Health lists the seasonal vaccine as the protection recommended for over-65s and at-risk groups.",
+    "author": "early-harbour-45",
+    "sources": [
+      {
+        "title": "Seasonal flu: who should be vaccinated",
+        "url": "https://health-ministry.example/flu"
+      }
+    ],
+    "simulate": {
+      "n": 521,
+      "share_a": 0.5202,
+      "yes_a": 0.95,
+      "yes_b": 0.96
+    },
+    "seed_id": "n48",
+    "created_at": "2026-11-20T11:54:00Z",
+    "machine_written": true,
+    "i_n": 0.46,
+    "f_n": 0.0,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.95,
+        "ratings": 271
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.96,
+        "ratings": 250
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Seasonal flu: who should be vaccinated",
+        "url": "https://health-ministry.example/flu"
+      }
+    ]
+  },
+  {
+    "id": "seed-n49",
+    "story_id": "p59",
+    "text": "Garlic breath keeps sick people away, so technically it works 😂",
+    "author": "quiet-lantern-52",
+    "sources": [],
+    "simulate": {
+      "n": 500,
+      "share_a": 0.514,
+      "yes_a": 0.22,
+      "yes_b": 0.21
+    },
+    "seed_id": "n49",
+    "created_at": "2026-11-20T11:57:00Z",
+    "machine_written": true,
+    "i_n": -0.19,
+    "f_n": 0.0,
+    "shown": false,
+    "reason": "Not enough raters found this note helpful, whatever their camp.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.22,
+        "ratings": 257
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.21,
+        "ratings": 243
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n20",
+    "story_id": "p37",
+    "text": "Just don't vote Horizon. That is the summary.",
+    "author": "early-harbour-45",
+    "sources": [],
+    "simulate": {
+      "n": 544,
+      "share_a": 0.5386,
+      "yes_a": 0.09,
+      "yes_b": 0.92
+    },
+    "seed_id": "n20",
+    "created_at": "2026-11-20T11:48:00Z",
+    "machine_written": true,
+    "i_n": 0.07,
+    "f_n": 0.78,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.09,
+        "ratings": 293
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.92,
+        "ratings": 251
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n47",
+    "story_id": "p58",
+    "text": "The picture is computer-generated. The same image circulates with at least four different names and ages, and no such person has been identified.",
+    "author": "quiet-lantern-52",
+    "sources": [],
+    "simulate": {
+      "n": 482,
+      "share_a": 0.5332,
+      "yes_a": 0.95,
+      "yes_b": 0.93
+    },
+    "seed_id": "n47",
+    "created_at": "2026-11-20T11:41:00Z",
+    "machine_written": true,
+    "i_n": 0.45,
+    "f_n": -0.04,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.95,
+        "ratings": 257
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.93,
+        "ratings": 225
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n45",
+    "story_id": "p57",
+    "text": "This sentence is in none of her debate transcripts, speeches or press releases. Its earliest copy is this image, first posted yesterday. Her published farm plan mentions digital training grants for rural areas.",
+    "author": "patient-ferry-51",
+    "sources": [
+      {
+        "title": "Debate transcripts 2026",
+        "url": "https://canalnord7.example/debates/transcripts"
+      }
+    ],
+    "simulate": {
+      "n": 508,
+      "share_a": 0.498,
+      "yes_a": 0.94,
+      "yes_b": 0.95
+    },
+    "seed_id": "n45",
+    "created_at": "2026-11-20T11:54:00Z",
+    "machine_written": true,
+    "i_n": 0.45,
+    "f_n": 0.0,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.94,
+        "ratings": 253
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.95,
+        "ratings": 255
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Debate transcripts 2026",
+        "url": "https://canalnord7.example/debates/transcripts"
+      }
+    ]
+  },
+  {
+    "id": "seed-n46",
+    "story_id": "p57",
+    "text": "Renewal trolls inventing quotes again. Shocking.",
+    "author": "plain-compass-51",
+    "sources": [],
+    "simulate": {
+      "n": 542,
+      "share_a": 0.5148,
+      "yes_a": 0.9,
+      "yes_b": 0.07
+    },
+    "seed_id": "n46",
+    "created_at": "2026-11-20T11:31:00Z",
+    "machine_written": true,
+    "i_n": 0.06,
+    "f_n": -0.79,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.9,
+        "ratings": 279
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.07,
+        "ratings": 263
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n43",
+    "story_id": "p55",
+    "text": "The photo was taken at 15:10, more than two hours before the rally started; the square's public webcam shows the same scene at that time. Canal Nord 7 footage from 17:30 shows the square about two-thirds full.",
+    "author": "curious-maple-18",
+    "sources": [
+      {
+        "title": "Harrow rally, 19 November: footage",
+        "url": "https://canalnord7.example/news/harrow-rally"
+      }
+    ],
+    "simulate": {
+      "n": 450,
+      "share_a": 0.5133,
+      "yes_a": 0.94,
+      "yes_b": 0.91
+    },
+    "seed_id": "n43",
+    "created_at": "2026-11-20T11:47:00Z",
+    "machine_written": true,
+    "i_n": 0.41,
+    "f_n": -0.05,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.94,
+        "ratings": 231
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.91,
+        "ratings": 219
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Harrow rally, 19 November: footage",
+        "url": "https://canalnord7.example/news/harrow-rally"
+      }
+    ]
+  },
+  {
+    "id": "seed-n44",
+    "story_id": "p55",
+    "text": "Horizon fans lying as usual. The square was PACKED.",
+    "author": "curious-maple-18",
+    "sources": [],
+    "simulate": {
+      "n": 524,
+      "share_a": 0.5153,
+      "yes_a": 0.11,
+      "yes_b": 0.93
+    },
+    "seed_id": "n44",
+    "created_at": "2026-11-20T11:31:00Z",
+    "machine_written": true,
+    "i_n": 0.08,
+    "f_n": 0.78,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.11,
+        "ratings": 270
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.93,
+        "ratings": 254
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n19",
+    "story_id": "p34",
+    "text": "The Electoral Board's calendar says postal voting applications close on 27 November, not tomorrow.",
+    "author": "curious-maple-18",
+    "sources": [
+      {
+        "title": "Election calendar 2026",
+        "url": "https://electoral-board.example/calendar"
+      }
+    ],
+    "simulate": {
+      "n": 492,
+      "share_a": 0.5183,
+      "yes_a": 0.93,
+      "yes_b": 0.93
+    },
+    "seed_id": "n19",
+    "created_at": "2026-11-20T11:29:00Z",
+    "machine_written": true,
+    "i_n": 0.44,
+    "f_n": 0.0,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.93,
+        "ratings": 255
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.93,
+        "ratings": 237
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Election calendar 2026",
+        "url": "https://electoral-board.example/calendar"
+      }
+    ]
+  },
+  {
+    "id": "seed-n42",
+    "story_id": "p54",
+    "text": "The chart's axis starts at 1,195, which makes a 4% rise look like a tenfold one. Recorded offences went from 1,204 to 1,251 per 100,000 people in a year; over ten years they are down 11%.",
+    "author": "quiet-lantern-52",
+    "sources": [
+      {
+        "title": "Recorded crime, 2016-2026",
+        "url": "https://statistics-office.example/crime"
+      }
+    ],
+    "simulate": {
+      "n": 501,
+      "share_a": 0.485,
+      "yes_a": 0.93,
+      "yes_b": 0.94
+    },
+    "seed_id": "n42",
+    "created_at": "2026-11-20T11:46:00Z",
+    "machine_written": true,
+    "i_n": 0.45,
+    "f_n": -0.01,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.93,
+        "ratings": 243
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.94,
+        "ratings": 258
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Recorded crime, 2016-2026",
+        "url": "https://statistics-office.example/crime"
+      }
+    ]
+  },
+  {
+    "id": "seed-n41",
+    "story_id": "p53",
+    "text": "The Central Bank has approved no cryptocurrency and published a warning about this exact offer yesterday. \"Send coins and get double back\" is a known advance-fee scam.",
+    "author": "level-orchard-15",
+    "sources": [
+      {
+        "title": "Warning: fake 'VerdaCoin' offers",
+        "url": "https://central-bank.example/warnings/verdacoin"
+      }
+    ],
+    "simulate": {
+      "n": 529,
+      "share_a": 0.5142,
+      "yes_a": 0.93,
+      "yes_b": 0.94
+    },
+    "seed_id": "n41",
+    "created_at": "2026-11-20T11:54:00Z",
+    "machine_written": true,
+    "i_n": 0.45,
+    "f_n": 0.01,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.93,
+        "ratings": 272
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.94,
+        "ratings": 257
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Warning: fake 'VerdaCoin' offers",
+        "url": "https://central-bank.example/warnings/verdacoin"
+      }
+    ]
+  },
+  {
+    "id": "seed-n39",
+    "story_id": "p52",
+    "text": "One cold morning is weather; climate is the 30-year average. The Met Office record shows Harrow's November mean temperature has risen by 1.4 °C since 1990, and November snow fell in 11 of those years.",
+    "author": "plain-compass-51",
+    "sources": [
+      {
+        "title": "Harrow station: November records",
+        "url": "https://met-office.example/stations/harrow"
+      }
+    ],
+    "simulate": {
+      "n": 514,
+      "share_a": 0.5039,
+      "yes_a": 0.93,
+      "yes_b": 0.93
+    },
+    "seed_id": "n39",
+    "created_at": "2026-11-20T11:21:00Z",
+    "machine_written": true,
+    "i_n": 0.43,
+    "f_n": 0.0,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.93,
+        "ratings": 259
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.93,
+        "ratings": 255
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Harrow station: November records",
+        "url": "https://met-office.example/stations/harrow"
+      }
+    ]
+  },
+  {
+    "id": "seed-n40",
+    "story_id": "p52",
+    "text": "Snow is nice though.",
+    "author": "patient-ferry-51",
+    "sources": [],
+    "simulate": {
+      "n": 488,
+      "share_a": 0.4959,
+      "yes_a": 0.21,
+      "yes_b": 0.22
+    },
+    "seed_id": "n40",
+    "created_at": "2026-11-20T11:46:00Z",
+    "machine_written": true,
+    "i_n": -0.17,
+    "f_n": 0.0,
+    "shown": false,
+    "reason": "Not enough raters found this note helpful, whatever their camp.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.21,
+        "ratings": 242
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.22,
+        "ratings": 246
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n18",
+    "story_id": "p30",
+    "text": "Who even trusts audits anymore.",
+    "author": "early-harbour-45",
+    "sources": [],
+    "simulate": {
+      "n": 477,
+      "share_a": 0.5325,
+      "yes_a": 0.2,
+      "yes_b": 0.22
+    },
+    "seed_id": "n18",
+    "created_at": "2026-11-20T11:56:00Z",
+    "machine_written": true,
+    "i_n": -0.17,
+    "f_n": 0.04,
+    "shown": false,
+    "reason": "Not enough raters found this note helpful, whatever their camp.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.2,
+        "ratings": 254
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.22,
+        "ratings": 223
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n37",
+    "story_id": "p50",
+    "text": "In the full Canal Nord 7 recording the sentence is: \"I don't care about pensioners' votes, I care about their heating bills.\" The clip stops after the fifth word.",
+    "author": "early-harbour-45",
+    "sources": [
+      {
+        "title": "Debate transcripts 2026",
+        "url": "https://canalnord7.example/debates/transcripts"
+      }
+    ],
+    "simulate": {
+      "n": 475,
+      "share_a": 0.4905,
+      "yes_a": 0.94,
+      "yes_b": 0.95
+    },
+    "seed_id": "n37",
+    "created_at": "2026-11-20T11:39:00Z",
+    "machine_written": true,
+    "i_n": 0.45,
+    "f_n": 0.0,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.94,
+        "ratings": 233
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.95,
+        "ratings": 242
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Debate transcripts 2026",
+        "url": "https://canalnord7.example/debates/transcripts"
+      }
+    ]
+  },
+  {
+    "id": "seed-n38",
+    "story_id": "p50",
+    "text": "He said it. Stop making excuses for him.",
+    "author": "patient-ferry-51",
+    "sources": [],
+    "simulate": {
+      "n": 520,
+      "share_a": 0.5462,
+      "yes_a": 0.92,
+      "yes_b": 0.06
+    },
+    "seed_id": "n38",
+    "created_at": "2026-11-20T10:50:00Z",
+    "machine_written": true,
+    "i_n": 0.06,
+    "f_n": -0.8,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.92,
+        "ratings": 284
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.06,
+        "ratings": 236
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n16",
+    "story_id": "p29",
+    "text": "In the full debate recording she says she would abolish 'the provinces' duplicate permit offices'. The clip ends before the last three words.",
+    "author": "plain-compass-51",
+    "sources": [],
+    "simulate": {
+      "n": 504,
+      "share_a": 0.5079,
+      "yes_a": 0.95,
+      "yes_b": 0.91
+    },
+    "seed_id": "n16",
+    "created_at": "2026-11-20T10:58:00Z",
+    "machine_written": true,
+    "i_n": 0.45,
+    "f_n": -0.03,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.95,
+        "ratings": 256
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.91,
+        "ratings": 248
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n17",
+    "story_id": "p29",
+    "text": "She meant what she said first. Horizon always walks things back.",
+    "author": "early-harbour-45",
+    "sources": [],
+    "simulate": {
+      "n": 503,
+      "share_a": 0.495,
+      "yes_a": 0.11,
+      "yes_b": 0.93
+    },
+    "seed_id": "n17",
+    "created_at": "2026-11-20T10:33:00Z",
+    "machine_written": true,
+    "i_n": 0.09,
+    "f_n": 0.78,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.11,
+        "ratings": 249
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.93,
+        "ratings": 254
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n35",
+    "story_id": "p49",
+    "text": "The image is computer-generated and shows no real place. The fire service logged no incident that night, and the ballot papers for this election have not been delivered yet.",
+    "author": "patient-ferry-51",
+    "sources": [
+      {
+        "title": "Ballot delivery schedule",
+        "url": "https://electoral-board.example/calendar"
+      }
+    ],
+    "simulate": {
+      "n": 519,
+      "share_a": 0.5299,
+      "yes_a": 0.93,
+      "yes_b": 0.93
+    },
+    "seed_id": "n35",
+    "created_at": "2026-11-20T10:42:00Z",
+    "machine_written": true,
+    "i_n": 0.43,
+    "f_n": -0.02,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.93,
+        "ratings": 275
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.93,
+        "ratings": 244
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Ballot delivery schedule",
+        "url": "https://electoral-board.example/calendar"
+      }
+    ]
+  },
+  {
+    "id": "seed-n36",
+    "story_id": "p49",
+    "text": "Even if this one is fake, it is exactly what they would do.",
+    "author": "level-orchard-15",
+    "sources": [],
+    "simulate": {
+      "n": 498,
+      "share_a": 0.492,
+      "yes_a": 0.12,
+      "yes_b": 0.91
+    },
+    "seed_id": "n36",
+    "created_at": "2026-11-20T11:24:00Z",
+    "machine_written": true,
+    "i_n": 0.08,
+    "f_n": 0.75,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.12,
+        "ratings": 245
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.91,
+        "ratings": 253
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n15",
+    "story_id": "p18",
+    "text": "The linked site is not The Verdane Courier. The outlet's domain is verdane-courier.example. This one differs by one letter and was registered this week.",
+    "author": "plain-compass-51",
+    "sources": [],
+    "simulate": {
+      "n": 490,
+      "share_a": 0.5286,
+      "yes_a": 0.92,
+      "yes_b": 0.93
+    },
+    "seed_id": "n15",
+    "created_at": "2026-11-20T10:21:00Z",
+    "machine_written": true,
+    "i_n": 0.43,
+    "f_n": -0.01,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.92,
+        "ratings": 259
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.93,
+        "ratings": 231
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n12",
+    "story_id": "p17",
+    "text": "The Electoral Board's published audit says the removals were 31,870 deceased persons and 8,242 duplicate entries. The list of removal reasons is public.",
+    "author": "patient-ferry-51",
+    "sources": [
+      {
+        "title": "Register audit 2026",
+        "url": "https://electoral-board.example/audit-2026"
+      }
+    ],
+    "simulate": {
+      "n": 526,
+      "share_a": 0.5095,
+      "yes_a": 0.93,
+      "yes_b": 0.9
+    },
+    "seed_id": "n12",
+    "created_at": "2026-11-20T10:34:00Z",
+    "machine_written": true,
+    "i_n": 0.43,
+    "f_n": -0.02,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.93,
+        "ratings": 268
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.9,
+        "ratings": 258
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "pdf",
+        "title": "Register audit 2026: removals by reason",
+        "file": "register-audit-2026.pdf"
+      },
+      {
+        "kind": "link",
+        "title": "Register audit 2026",
+        "url": "https://electoral-board.example/audit-2026"
+      }
+    ]
+  },
+  {
+    "id": "seed-n13",
+    "story_id": "p17",
+    "text": "The usual Renewal Front scaremongering. Nobody should fall for it.",
+    "author": "level-orchard-15",
+    "sources": [],
+    "simulate": {
+      "n": 516,
+      "share_a": 0.5019,
+      "yes_a": 0.88,
+      "yes_b": 0.09
+    },
+    "seed_id": "n13",
+    "created_at": "2026-11-20T10:58:00Z",
+    "machine_written": true,
+    "i_n": 0.05,
+    "f_n": -0.77,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.88,
+        "ratings": 259
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.09,
+        "ratings": 257
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n14",
+    "story_id": "p17",
+    "text": "The Board has been in Horizon's pocket for years. Of course they deny it.",
+    "author": "level-orchard-15",
+    "sources": [],
+    "simulate": {
+      "n": 489,
+      "share_a": 0.4949,
+      "yes_a": 0.08,
+      "yes_b": 0.89
+    },
+    "seed_id": "n14",
+    "created_at": "2026-11-20T11:55:00Z",
+    "machine_written": true,
+    "i_n": 0.07,
+    "f_n": 0.77,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.08,
+        "ratings": 242
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.89,
+        "ratings": 247
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n34",
+    "story_id": "p48",
+    "text": "The Harrow Herring is a satire site: its footer reads \"none of this happened\". No tax on rainwater exists or has been proposed.",
+    "author": "early-harbour-45",
+    "sources": [],
+    "simulate": {
+      "n": 490,
+      "share_a": 0.4857,
+      "yes_a": 0.96,
+      "yes_b": 0.9
+    },
+    "seed_id": "n34",
+    "created_at": "2026-11-20T10:42:00Z",
+    "machine_written": true,
+    "i_n": 0.44,
+    "f_n": -0.07,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.96,
+        "ratings": 238
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.9,
+        "ratings": 252
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n33",
+    "story_id": "p47",
+    "text": "Electoral Board rules: a mark made with any pen or pencil is valid, and you may bring your own. Ballot boxes are sealed and counted in front of observers from every party, so a mark cannot be changed afterwards.",
+    "author": "patient-ferry-51",
+    "sources": [
+      {
+        "title": "Voting in person: what to bring",
+        "url": "https://electoral-board.example/voting"
+      }
+    ],
+    "simulate": {
+      "n": 501,
+      "share_a": 0.5469,
+      "yes_a": 0.95,
+      "yes_b": 0.96
+    },
+    "seed_id": "n33",
+    "created_at": "2026-11-20T11:43:00Z",
+    "machine_written": true,
+    "i_n": 0.45,
+    "f_n": 0.0,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.95,
+        "ratings": 274
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.96,
+        "ratings": 227
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Voting in person: what to bring",
+        "url": "https://electoral-board.example/voting"
+      }
+    ]
+  },
+  {
+    "id": "seed-n10",
+    "story_id": "p14",
+    "text": "The poll surveyed 400 people in one province and states a margin of 5 points. The two most recent national polls put the candidates within 3 points of each other.",
+    "author": "quiet-lantern-52",
+    "sources": [],
+    "simulate": {
+      "n": 513,
+      "share_a": 0.4717,
+      "yes_a": 0.93,
+      "yes_b": 0.92
+    },
+    "seed_id": "n10",
+    "created_at": "2026-11-20T09:55:00Z",
+    "machine_written": true,
+    "i_n": 0.44,
+    "f_n": -0.02,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.93,
+        "ratings": 242
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.92,
+        "ratings": 271
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n11",
+    "story_id": "p14",
+    "text": "A fake poll from a fake party.",
+    "author": "quiet-lantern-52",
+    "sources": [],
+    "simulate": {
+      "n": 471,
+      "share_a": 0.4777,
+      "yes_a": 0.91,
+      "yes_b": 0.13
+    },
+    "seed_id": "n11",
+    "created_at": "2026-11-20T11:40:00Z",
+    "machine_written": true,
+    "i_n": 0.07,
+    "f_n": -0.74,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.91,
+        "ratings": 225
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.13,
+        "ratings": 246
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n08",
+    "story_id": "p12",
+    "text": "National Statistics Office figures show northern unemployment rose from 6.1% to 7.4% over those two years. That is an increase of about a fifth, not a doubling.",
+    "author": "curious-maple-18",
+    "sources": [
+      {
+        "title": "Labour market by province, 2024-2026",
+        "url": "https://statistics-office.example/labour/provinces"
+      }
+    ],
+    "simulate": {
+      "n": 495,
+      "share_a": 0.4929,
+      "yes_a": 0.95,
+      "yes_b": 0.95
+    },
+    "seed_id": "n08",
+    "created_at": "2026-11-20T09:10:00Z",
+    "machine_written": true,
+    "i_n": 0.46,
+    "f_n": -0.01,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.95,
+        "ratings": 244
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.95,
+        "ratings": 251
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Labour market by province, 2024-2026",
+        "url": "https://statistics-office.example/labour/provinces"
+      }
+    ]
+  },
+  {
+    "id": "seed-n09",
+    "story_id": "p12",
+    "text": "Verrik lies every time he opens his mouth.",
+    "author": "quiet-lantern-52",
+    "sources": [],
+    "simulate": {
+      "n": 503,
+      "share_a": 0.4851,
+      "yes_a": 0.91,
+      "yes_b": 0.05
+    },
+    "seed_id": "n09",
+    "created_at": "2026-11-20T09:09:00Z",
+    "machine_written": true,
+    "i_n": 0.05,
+    "f_n": -0.8,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.91,
+        "ratings": 244
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.05,
+        "ratings": 259
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n32",
+    "story_id": "p46",
+    "text": "I heard garlic works better.",
+    "author": "early-harbour-45",
+    "sources": [],
+    "simulate": {
+      "n": 481,
+      "share_a": 0.4906,
+      "yes_a": 0.2,
+      "yes_b": 0.2
+    },
+    "seed_id": "n32",
+    "created_at": "2026-11-20T09:28:00Z",
+    "machine_written": true,
+    "i_n": -0.19,
+    "f_n": 0.0,
+    "shown": false,
+    "reason": "Not enough raters found this note helpful, whatever their camp.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.2,
+        "ratings": 236
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.2,
+        "ratings": 245
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n31",
+    "story_id": "p45",
+    "text": "No such measure exists: the Central Bank and the banking association both denied it today. The screenshot imitates The Verdane Courier's layout, but the article is not on the outlet's site or in its archive.",
+    "author": "quiet-lantern-52",
+    "sources": [
+      {
+        "title": "Statement on withdrawal rumours",
+        "url": "https://central-bank.example/statements/withdrawals"
+      }
+    ],
+    "simulate": {
+      "n": 511,
+      "share_a": 0.4912,
+      "yes_a": 0.94,
+      "yes_b": 0.93
+    },
+    "seed_id": "n31",
+    "created_at": "2026-11-20T09:23:00Z",
+    "machine_written": true,
+    "i_n": 0.44,
+    "f_n": -0.02,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.94,
+        "ratings": 251
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.93,
+        "ratings": 260
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Statement on withdrawal rumours",
+        "url": "https://central-bank.example/statements/withdrawals"
+      }
+    ]
+  },
+  {
+    "id": "seed-n06",
+    "story_id": "p10",
+    "text": "Horizon padded that bill with unrelated spending. Voting no was the responsible choice.",
+    "author": "patient-ferry-51",
+    "sources": [],
+    "simulate": {
+      "n": 487,
+      "share_a": 0.4846,
+      "yes_a": 0.08,
+      "yes_b": 0.92
+    },
+    "seed_id": "n06",
+    "created_at": "2026-11-20T09:18:00Z",
+    "machine_written": true,
+    "i_n": 0.06,
+    "f_n": 0.79,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.08,
+        "ratings": 236
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.92,
+        "ratings": 251
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n07",
+    "story_id": "p10",
+    "text": "The voting record shows Verrik voted for an earlier version with the same hospital funding and against the final bill, which added a transport package.",
+    "author": "plain-compass-51",
+    "sources": [],
+    "simulate": {
+      "n": 515,
+      "share_a": 0.4835,
+      "yes_a": 0.92,
+      "yes_b": 0.93
+    },
+    "seed_id": "n07",
+    "created_at": "2026-11-20T11:42:00Z",
+    "machine_written": true,
+    "i_n": 0.45,
+    "f_n": -0.01,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.92,
+        "ratings": 249
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.93,
+        "ratings": 266
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n29",
+    "story_id": "p44",
+    "text": "The curriculum published in September keeps history at three hours a week. The \"civic values\" module is a one-hour pilot in 12 schools that replaces a study period; both parties voted for it in the education committee.",
+    "author": "early-harbour-45",
+    "sources": [
+      {
+        "title": "School curriculum 2026-2027",
+        "url": "https://parliament.example/committees/education/curriculum"
+      }
+    ],
+    "simulate": {
+      "n": 476,
+      "share_a": 0.4748,
+      "yes_a": 0.92,
+      "yes_b": 0.92
+    },
+    "seed_id": "n29",
+    "created_at": "2026-11-20T10:50:00Z",
+    "machine_written": true,
+    "i_n": 0.43,
+    "f_n": 0.01,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.92,
+        "ratings": 226
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.92,
+        "ratings": 250
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "School curriculum 2026-2027",
+        "url": "https://parliament.example/committees/education/curriculum"
+      }
+    ]
+  },
+  {
+    "id": "seed-n30",
+    "story_id": "p44",
+    "text": "Indoctrination always starts with one hour.",
+    "author": "curious-maple-18",
+    "sources": [],
+    "simulate": {
+      "n": 501,
+      "share_a": 0.497,
+      "yes_a": 0.09,
+      "yes_b": 0.87
+    },
+    "seed_id": "n30",
+    "created_at": "2026-11-20T08:42:00Z",
+    "machine_written": true,
+    "i_n": 0.05,
+    "f_n": 0.75,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.09,
+        "ratings": 249
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.87,
+        "ratings": 252
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n04",
+    "story_id": "p09",
+    "text": "Regional trains are free for under-26s on weekends and holidays only. The operator reports a 60% rise in weekend trips by under-26s, not in total ridership.",
+    "author": "quiet-lantern-52",
+    "sources": [
+      {
+        "title": "Regional rail: youth fares and ridership",
+        "url": "https://verdane-rail.example/reports/youth-fares"
+      }
+    ],
+    "simulate": {
+      "n": 504,
+      "share_a": 0.5159,
+      "yes_a": 0.93,
+      "yes_b": 0.93
+    },
+    "seed_id": "n04",
+    "created_at": "2026-11-20T10:32:00Z",
+    "machine_written": true,
+    "i_n": 0.44,
+    "f_n": -0.01,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.93,
+        "ratings": 260
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.93,
+        "ratings": 244
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Regional rail: youth fares and ridership",
+        "url": "https://verdane-rail.example/reports/youth-fares"
+      }
+    ]
+  },
+  {
+    "id": "seed-n05",
+    "story_id": "p09",
+    "text": "Paid for with your taxes while rural roads crumble. Typical Horizon propaganda.",
+    "author": "quiet-lantern-52",
+    "sources": [],
+    "simulate": {
+      "n": 499,
+      "share_a": 0.483,
+      "yes_a": 0.09,
+      "yes_b": 0.91
+    },
+    "seed_id": "n05",
+    "created_at": "2026-11-20T11:43:00Z",
+    "machine_written": true,
+    "i_n": 0.07,
+    "f_n": 0.78,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.09,
+        "ratings": 241
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.91,
+        "ratings": 258
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n28",
+    "story_id": "p43",
+    "text": "A computer-generated image: no builder, place or date is given anywhere. It first appeared on a page that sells followers.",
+    "author": "patient-ferry-51",
+    "sources": [],
+    "simulate": {
+      "n": 497,
+      "share_a": 0.5372,
+      "yes_a": 0.93,
+      "yes_b": 0.9
+    },
+    "seed_id": "n28",
+    "created_at": "2026-11-20T09:15:00Z",
+    "machine_written": true,
+    "i_n": 0.42,
+    "f_n": -0.05,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.93,
+        "ratings": 267
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.9,
+        "ratings": 230
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n27",
+    "story_id": "p42",
+    "text": "This was an open online vote on a student magazine's page with 312 clicks, where anyone could vote several times. It is not a sampled poll, and no sampled poll shows a 15-point gap among under-30s.",
+    "author": "curious-maple-18",
+    "sources": [],
+    "simulate": {
+      "n": 500,
+      "share_a": 0.512,
+      "yes_a": 0.95,
+      "yes_b": 0.91
+    },
+    "seed_id": "n27",
+    "created_at": "2026-11-20T08:15:00Z",
+    "machine_written": true,
+    "i_n": 0.43,
+    "f_n": -0.07,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.95,
+        "ratings": 256
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.91,
+        "ratings": 244
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n03",
+    "story_id": "p06",
+    "text": "The photo is from the 2021 flood clean-up and the boxes are recycling crates. Harbour Watch published the uncropped original at the time.",
+    "author": "patient-ferry-51",
+    "sources": [
+      {
+        "title": "Flood clean-up, Harrow canal, 2021",
+        "url": "https://harbour-watch.example/2021/flood-clean-up"
+      }
+    ],
+    "simulate": {
+      "n": 462,
+      "share_a": 0.5087,
+      "yes_a": 0.95,
+      "yes_b": 0.97
+    },
+    "seed_id": "n03",
+    "created_at": "2026-11-20T10:28:00Z",
+    "machine_written": true,
+    "i_n": 0.46,
+    "f_n": -0.01,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.95,
+        "ratings": 235
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.97,
+        "ratings": 227
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Flood clean-up, Harrow canal, 2021",
+        "url": "https://harbour-watch.example/2021/flood-clean-up"
+      }
+    ]
+  },
+  {
+    "id": "seed-n24",
+    "story_id": "p41",
+    "text": "Two audio labs consulted by Canal Nord 7 found the artefacts of a synthetic voice. The \"donor dinner\" is dated to an evening when she was on a televised hospital visit, and nobody has provided an original file.",
+    "author": "level-orchard-15",
+    "sources": [
+      {
+        "title": "The 'donor dinner' audio, examined",
+        "url": "https://canalnord7.example/news/donor-audio"
+      }
+    ],
+    "simulate": {
+      "n": 524,
+      "share_a": 0.5191,
+      "yes_a": 0.97,
+      "yes_b": 0.91
+    },
+    "seed_id": "n24",
+    "created_at": "2026-11-20T09:21:00Z",
+    "machine_written": true,
+    "i_n": 0.44,
+    "f_n": -0.06,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.97,
+        "ratings": 272
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.91,
+        "ratings": 252
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "The 'donor dinner' audio, examined",
+        "url": "https://canalnord7.example/news/donor-audio"
+      }
+    ]
+  },
+  {
+    "id": "seed-n25",
+    "story_id": "p41",
+    "text": "Obviously fake. Renewal is desperate.",
+    "author": "plain-compass-51",
+    "sources": [],
+    "simulate": {
+      "n": 495,
+      "share_a": 0.5152,
+      "yes_a": 0.92,
+      "yes_b": 0.07
+    },
+    "seed_id": "n25",
+    "created_at": "2026-11-20T11:13:00Z",
+    "machine_written": true,
+    "i_n": 0.07,
+    "f_n": -0.79,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.92,
+        "ratings": 255
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.07,
+        "ratings": 240
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n26",
+    "story_id": "p41",
+    "text": "Sounds exactly like her to me.",
+    "author": "patient-ferry-51",
+    "sources": [],
+    "simulate": {
+      "n": 481,
+      "share_a": 0.4927,
+      "yes_a": 0.09,
+      "yes_b": 0.89
+    },
+    "seed_id": "n26",
+    "created_at": "2026-11-20T11:26:00Z",
+    "machine_written": true,
+    "i_n": 0.07,
+    "f_n": 0.77,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.09,
+        "ratings": 237
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.89,
+        "ratings": 244
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n01",
+    "story_id": "p04",
+    "text": "The published bill ends sales of new diesel tractors from 2035. It does not affect machines already in use.",
+    "author": "curious-maple-18",
+    "sources": [
+      {
+        "title": "Agricultural machinery bill, article 4",
+        "url": "https://parliament.example/bills/2026-118"
+      }
+    ],
+    "simulate": {
+      "n": 502,
+      "share_a": 0.4741,
+      "yes_a": 0.93,
+      "yes_b": 0.92
+    },
+    "seed_id": "n01",
+    "created_at": "2026-11-20T05:48:00Z",
+    "machine_written": true,
+    "i_n": 0.44,
+    "f_n": 0.0,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.93,
+        "ratings": 238
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.92,
+        "ratings": 264
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Agricultural machinery bill, article 4",
+        "url": "https://parliament.example/bills/2026-118"
+      }
+    ]
+  },
+  {
+    "id": "seed-n02",
+    "story_id": "p04",
+    "text": "Tractors are too loud anyway.",
+    "author": "early-harbour-45",
+    "sources": [],
+    "simulate": {
+      "n": 526,
+      "share_a": 0.4981,
+      "yes_a": 0.21,
+      "yes_b": 0.18
+    },
+    "seed_id": "n02",
+    "created_at": "2026-11-20T07:14:00Z",
+    "machine_written": true,
+    "i_n": -0.2,
+    "f_n": -0.06,
+    "shown": false,
+    "reason": "Not enough raters found this note helpful, whatever their camp.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.21,
+        "ratings": 262
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.18,
+        "ratings": 264
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n22",
+    "story_id": "p40",
+    "text": "Three whale strandings were recorded on the Verdane coast this year, none of them near Ostrel, where construction has not started. The figure of 300 is a ten-year worldwide count with no link to wind farms.",
+    "author": "patient-ferry-51",
+    "sources": [
+      {
+        "title": "Marine strandings register 2026",
+        "url": "https://coast-agency.example/strandings"
+      }
+    ],
+    "simulate": {
+      "n": 529,
+      "share_a": 0.482,
+      "yes_a": 0.92,
+      "yes_b": 0.93
+    },
+    "seed_id": "n22",
+    "created_at": "2026-11-20T08:50:00Z",
+    "machine_written": true,
+    "i_n": 0.44,
+    "f_n": 0.02,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.92,
+        "ratings": 255
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.93,
+        "ratings": 274
+      }
+    ],
+    "sources_full": [
+      {
+        "kind": "link",
+        "title": "Marine strandings register 2026",
+        "url": "https://coast-agency.example/strandings"
+      }
+    ]
+  },
+  {
+    "id": "seed-n23",
+    "story_id": "p40",
+    "text": "The wind lobby will deny everything, as always.",
+    "author": "level-orchard-15",
+    "sources": [],
+    "simulate": {
+      "n": 504,
+      "share_a": 0.5337,
+      "yes_a": 0.07,
+      "yes_b": 0.92
+    },
+    "seed_id": "n23",
+    "created_at": "2026-11-20T07:48:00Z",
+    "machine_written": true,
+    "i_n": 0.06,
+    "f_n": 0.8,
+    "shown": false,
+    "reason": "Mostly one camp found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.07,
+        "ratings": 269
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.92,
+        "ratings": 235
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n21",
+    "story_id": "p39",
+    "text": "Lyra Vance performed in Ostrel last night and her management says she was not arrested. The page behind the link shows advertising and no article.",
+    "author": "quiet-lantern-52",
+    "sources": [],
+    "simulate": {
+      "n": 501,
+      "share_a": 0.513,
+      "yes_a": 0.91,
+      "yes_b": 0.94
+    },
+    "seed_id": "n21",
+    "created_at": "2026-11-20T10:53:00Z",
+    "machine_written": true,
+    "i_n": 0.43,
+    "f_n": 0.03,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "model",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.91,
+        "ratings": 257
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.94,
+        "ratings": 244
+      }
+    ],
+    "sources_full": []
+  },
+  {
+    "id": "seed-n90",
+    "story_id": "p90",
+    "text": "No study links pastries to cancer. The post gives no source.",
+    "author": "quiet-heron-27",
+    "sources": [],
+    "simulate": {
+      "n": 412,
+      "share_a": 0.5194,
+      "yes_a": 0.91,
+      "yes_b": 0.89
+    },
+    "seed_id": "n90",
+    "created_at": "2026-12-03T14:40:00Z",
+    "machine_written": true,
+    "i_n": 0.488,
+    "f_n": 0.02,
+    "shown": true,
+    "reason": "Raters from both camps found this note helpful.",
+    "scores_source": "hand",
+    "camp_helpful_share": [
+      {
+        "camp": "camp_a",
+        "share": 0.91,
+        "ratings": 214
+      },
+      {
+        "camp": "camp_b",
+        "share": 0.89,
+        "ratings": 198
+      }
+    ],
+    "sources_full": []
+  }
+]

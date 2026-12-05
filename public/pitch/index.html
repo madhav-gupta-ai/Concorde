@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concorde final pitch</title>
+<link rel="icon" href="/brand/favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Space+Grotesk:wght@300..700&display=swap">
+<style>
+/* The slide format's base rules (1920x1080 canvas, tag defaults). */
+* { margin: 0 }
+body { font: 32px/1.2 sans-serif }
+#deck > section { width: 1920px !important; height: 1080px !important; overflow: hidden !important; box-sizing: border-box !important; position: relative; isolation: isolate }
+section[hidden], aside, noscript { display: none !important }
+h1 { font-size: 96px; font-weight: 600 }
+h2 { font-size: 64px; font-weight: 600 }
+h3 { font-size: 44px; font-weight: 600 }
+p, li, h1, h2, h3, td, th { overflow-wrap: break-word; text-wrap: pretty }
+x-shape, x-icon, x-embed { display: block }
+x-icon svg { width: 100%; height: 100%; display: block }
+a { color: inherit }
+</style>
+<style>
+/* The deck's own stylesheet (project/deck.css). */
+
+:root { --ink:#0C0B14; --paper:#F9F6EF; --red:#FF3B2F; --mustard:#DFA822; --line:#E6E1D6; --muted:#5F5D68; }
+body { font-family:'Inter', Arial, sans-serif; color:#0C0B14; }
+section { padding:96px 128px 140px; background:#F9F6EF; color:#0C0B14; display:flex; flex-direction:column; font-family:'Inter', Arial, sans-serif; }
+section.dark { background:#0C0B14; color:#F9F6EF; }
+section.red { background:#FF3B2F; color:#0C0B14; }
+h1, h2, h3 { font-family:'Space Grotesk', Arial, sans-serif; font-weight:700; letter-spacing:-3px; line-height:1.05; }
+h2 { font-size:88px; }
+h3 { font-size:44px; letter-spacing:-1px; line-height:1.12; }
+p { font-size:32px; line-height:1.35; }
+.ask { font-family:'Space Grotesk', Arial, sans-serif; font-weight:500; font-size:40px; line-height:1.2; color:#5F5D68; }
+.head { display:flex; gap:24px; align-items:center; padding-top:8px; }
+.word { background:#FF3B2F; padding:0 28px 8px; border-radius:20px; }
+.source { position:absolute; left:128px; bottom:48px; width:1664px; font-size:24px; line-height:1.3; color:#5F5D68; }
+.source a { color:#5F5D68; }
+.dark .source, .dark .source a { color:#B5B2C2; }
+.card { background:#FFFFFC; border:2px solid #E6E1D6; border-radius:32px; padding:44px; display:flex; flex-direction:column; gap:20px; }
+.pt { display:flex; gap:28px; align-items:center; border-bottom:2px solid #E6E1D6; padding:26px 0; }
+.pt p { flex:1; font-size:36px; line-height:1.28; }
+.chip { width:76px; height:76px; border-radius:38px; display:flex; align-items:center; justify-content:center; flex:none; }
+.chip x-icon { width:48px; height:48px; color:#0C0B14; }
+.harm { font-family:'Space Grotesk', Arial, sans-serif; font-weight:700; font-size:56px; line-height:1.1; letter-spacing:-1px; border-top:5px solid #0C0B14; padding-top:16px; }
+@keyframes rise { from { opacity:0; transform:translateY(44px); } to { opacity:1; transform:translateY(0); } }
+@keyframes appear { from { opacity:0; } to { opacity:1; } }
+@keyframes breakl { from { transform:translate(60px,0) rotate(0deg); } to { transform:translate(0,0) rotate(-4deg); } }
+@keyframes breakr { from { transform:translate(-60px,-26px) rotate(0deg); } to { transform:translate(0,0) rotate(5deg); } }
+.rise { animation:rise .55s cubic-bezier(.2,.8,.2,1) both; animation-delay:calc(var(--i) * 110ms); }
+.late { animation:appear .6s ease-out both; animation-delay:1.9s; }
+.demo { transform:rotate(-4deg); animation:breakl .45s cubic-bezier(.3,0,.2,1) .5s both; }
+.cracy { transform:rotate(5deg); animation:breakr .45s cubic-bezier(.3,0,.2,1) .5s both; }
+.fragment { opacity:0; transform:translateY(36px); transition:opacity .4s ease-out, transform .4s ease-out; }
+.fragment.visible { opacity:1; transform:translateY(0); }
+.cloud { font-family:'Space Grotesk', Arial, sans-serif; font-weight:700; line-height:1.2; letter-spacing:-1px; text-align:center; white-space:nowrap; }
+.late2 { animation:appear .5s ease-out both; animation-delay:calc(.9s + var(--i) * 70ms); }
+.crack { animation:appear .2s ease-out .6s both; }
+@keyframes zoom { from { opacity:0; transform:scale(1.5); } to { opacity:1; transform:scale(1); } }
+.zoom { animation:zoom .7s cubic-bezier(.16,.9,.25,1) both; }
+@keyframes panel { from { transform:translateX(960px); } to { transform:translateX(0); } }
+.panel { animation:panel .7s cubic-bezier(.16,.9,.25,1) .1s both; }
+
+</style>
+<style>
+/* The player. */
+html, body { height: 100%; background: #000; overflow: hidden }
+#deck { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: 0 0 }
+#deck > section { position: absolute !important; left: 0; top: 0; display: none }
+#deck > section.on { display: flex }
+#deck > section.fade-in { animation: fade-in .5s ease both }
+#deck > section.push-in { animation: push-in .6s cubic-bezier(.3,.8,.2,1) both }
+#deck > section.push-in-back { animation: push-in-back .6s cubic-bezier(.3,.8,.2,1) both }
+@keyframes fade-in { from { opacity: 0 } }
+@keyframes push-in { from { transform: translateX(1920px) } }
+@keyframes push-in-back { from { transform: translateX(-1920px) } }
+#deck video { display: block }
+#hint { position: fixed; right: 14px; bottom: 10px; font: 13px Inter, sans-serif; color: #fff8; transition: opacity 1s }
+</style>
+</head>
+<body>
+<div id="deck">
+<section id="fact" class="dark" data-transition="magic">
+<svg aria-label="75%" viewBox="26 -713 1800 727" width="1535" height="620" id="n75" class="zoom" style="position:absolute; left:128px; top:92px; width:1535px; height:620px"><path d="M131 0V-26Q131 -65 137 -92Q143 -120 163 -155L398 -570V-586H26V-700H530V-548L282 -105Q269 -82 264 -64Q259 -46 259 -20V0ZM827 14Q745 14 686 -15Q626 -44 594 -97Q562 -150 562 -220V-230H692V-221Q692 -171 726 -136Q759 -100 825 -100Q891 -100 926 -136Q962 -171 962 -228V-238Q962 -294 926 -327Q891 -360 838 -360Q809 -360 790 -352Q771 -344 759 -332Q747 -320 739 -308H584V-700H1062V-584H712V-413H730Q740 -426 757 -438Q774 -450 801 -458Q828 -466 865 -466Q927 -466 978 -440Q1029 -414 1060 -364Q1090 -313 1090 -239V-227Q1090 -153 1058 -99Q1027 -45 968 -16Q909 14 827 14ZM1242 13 1166 -48 1704 -713 1780 -652ZM1664 10Q1588 10 1545 -30Q1502 -71 1502 -141V-148Q1502 -219 1545 -260Q1588 -300 1664 -300Q1738 -300 1782 -260Q1826 -219 1826 -148V-141Q1826 -71 1783 -30Q1740 10 1664 10ZM1664 -72Q1693 -72 1710 -90Q1726 -108 1726 -137V-153Q1726 -182 1710 -200Q1693 -218 1664 -218Q1635 -218 1618 -200Q1602 -182 1602 -153V-137Q1602 -108 1618 -90Q1635 -72 1664 -72ZM1282 -400Q1206 -400 1163 -440Q1120 -481 1120 -551V-558Q1120 -629 1163 -670Q1206 -710 1282 -710Q1356 -710 1400 -670Q1444 -629 1444 -558V-551Q1444 -481 1401 -440Q1358 -400 1282 -400ZM1282 -482Q1311 -482 1328 -500Q1344 -518 1344 -547V-563Q1344 -592 1328 -610Q1311 -628 1282 -628Q1253 -628 1236 -610Q1220 -592 1220 -563V-547Q1220 -518 1236 -500Q1253 -482 1282 -482Z" fill="#FF3B2F"/></svg>
+<h2 id="s75" class="rise" style="--i:6; position:absolute; left:128px; top:772px; width:1664px; font-size:116px; line-height:1.05; letter-spacing:-4px; color:#F9F6EF">of people fall for fake news.</h2>
+<p class="source">Over 3 in 4 of 2,000 people in France believed at least one false claim they were shown: <a href="https://www.linfodurable.fr/desinformation-tout-le-monde-est-plus-ou-moins-vulnerable-selon-une-etude-de-larcom-55658"><span style="color:#B5B2C2">Arcom, 2026</span></a></p>
+<aside>75%. [Pause.]
+
+Three out of four people fall for fake news. Look at the person on your left, and the person on your right. On average, three out of every four of us believed something false.
+
+This is not an opinion. Arcom, the French media regulator, tested two thousand people in France. More than three quarters believed at least one false claim.
+
+[Click: the 75% moves aside and the second fact comes in.]</aside>
+</section>
+
+<section id="second-risk" class="dark" data-transition="fade">
+<svg aria-label="75%" viewBox="26 -713 1800 727" width="743" height="300" id="n75" style="position:absolute; left:128px; top:262px; width:743px; height:300px"><path d="M131 0V-26Q131 -65 137 -92Q143 -120 163 -155L398 -570V-586H26V-700H530V-548L282 -105Q269 -82 264 -64Q259 -46 259 -20V0ZM827 14Q745 14 686 -15Q626 -44 594 -97Q562 -150 562 -220V-230H692V-221Q692 -171 726 -136Q759 -100 825 -100Q891 -100 926 -136Q962 -171 962 -228V-238Q962 -294 926 -327Q891 -360 838 -360Q809 -360 790 -352Q771 -344 759 -332Q747 -320 739 -308H584V-700H1062V-584H712V-413H730Q740 -426 757 -438Q774 -450 801 -458Q828 -466 865 -466Q927 -466 978 -440Q1029 -414 1060 -364Q1090 -313 1090 -239V-227Q1090 -153 1058 -99Q1027 -45 968 -16Q909 14 827 14ZM1242 13 1166 -48 1704 -713 1780 -652ZM1664 10Q1588 10 1545 -30Q1502 -71 1502 -141V-148Q1502 -219 1545 -260Q1588 -300 1664 -300Q1738 -300 1782 -260Q1826 -219 1826 -148V-141Q1826 -71 1783 -30Q1740 10 1664 10ZM1664 -72Q1693 -72 1710 -90Q1726 -108 1726 -137V-153Q1726 -182 1710 -200Q1693 -218 1664 -218Q1635 -218 1618 -200Q1602 -182 1602 -153V-137Q1602 -108 1618 -90Q1635 -72 1664 -72ZM1282 -400Q1206 -400 1163 -440Q1120 -481 1120 -551V-558Q1120 -629 1163 -670Q1206 -710 1282 -710Q1356 -710 1400 -670Q1444 -629 1444 -558V-551Q1444 -481 1401 -440Q1358 -400 1282 -400ZM1282 -482Q1311 -482 1328 -500Q1344 -518 1344 -547V-563Q1344 -592 1328 -610Q1311 -628 1282 -628Q1253 -628 1236 -610Q1220 -592 1220 -563V-547Q1220 -518 1236 -500Q1253 -482 1282 -482Z" fill="#FF3B2F"/></svg>
+<h2 id="s75" style="position:absolute; left:128px; top:622px; width:760px; font-size:72px; line-height:1.08; letter-spacing:-2px; color:#F9F6EF">of people fall<br>for fake news.</h2>
+<div class="panel" style="position:absolute; left:960px; top:0; width:960px; height:1080px; background:#FF3B2F"></div>
+<svg aria-label="#2" viewBox="40 -714 1122 714" width="471" height="300" class="rise" style="--i:5; position:absolute; left:1080px; top:262px; width:471px; height:300px"><path d="M148 0V-186H40V-294H148V-406H40V-514H148V-700H262V-514H374V-700H488V-514H596V-406H488V-294H596V-186H488V0H374V-186H262V0ZM262 -294H374V-406H262ZM648 0V-84Q648 -157 672 -206Q696 -254 742 -286Q787 -317 853 -337L920 -358Q957 -370 982 -388Q1007 -405 1020 -430Q1034 -455 1034 -487V-491Q1034 -541 1000 -570Q966 -600 907 -600Q849 -600 814 -568Q778 -537 778 -478V-460H650V-476Q650 -552 684 -605Q718 -658 776 -686Q835 -714 907 -714Q979 -714 1037 -686Q1095 -659 1128 -610Q1162 -560 1162 -493V-483Q1162 -416 1134 -370Q1107 -323 1060 -294Q1013 -264 953 -245L889 -225Q846 -212 822 -196Q798 -181 788 -162Q779 -144 779 -118V-114H1156V0Z" fill="#0C0B14"/></svg>
+<h2 class="rise" style="--i:7; position:absolute; left:1080px; top:622px; width:740px; font-size:72px; line-height:1.08; letter-spacing:-2px; color:#0C0B14">biggest risk to<br>the world for the<br>next two years.</h2>
+<p style="position:absolute; left:128px; top:1000px; width:700px; font-size:24px; line-height:1.3; color:#B5B2C2"><a href="https://www.linfodurable.fr/desinformation-tout-le-monde-est-plus-ou-moins-vulnerable-selon-une-etude-de-larcom-55658"><span style="color:#B5B2C2">Arcom, 2026</span></a>, 2,000 people in France</p>
+<p style="position:absolute; left:1080px; top:1000px; width:740px; font-size:24px; line-height:1.3; color:#0C0B14">Disinformation, in the <a href="https://www.weforum.org/publications/global-risks-report-2026/in-full/global-risks-report-2026-key-findings/"><span style="color:#0C0B14">WEF Global Risks Report 2026</span></a></p>
+<aside>In fact, according to the World Economic Forum, disinformation is the second biggest risk to our world for the next two years.</aside>
+</section>
+
+<section id="breaks-democracy-dark" class="dark" data-transition="fade">
+<div class="late2" style="--i:0; position:absolute; left:1698px; top:362px; width:210px; height:66px; transform:rotate(-11.1deg)"><p class="cloud" style="font-size:55px; color:#858290">Anger</p></div>
+<div class="late2" style="--i:1; position:absolute; left:13px; top:217px; width:241px; height:66px; transform:rotate(-22.5deg)"><p class="cloud" style="font-size:55px; color:#6E6B79">Trolls</p></div>
+<div class="late2" style="--i:2; position:absolute; left:1160px; top:936px; width:661px; height:74px; transform:rotate(-7.0deg)"><p class="cloud" style="font-size:62px; color:#5A5765">Foreign influence</p></div>
+<div class="late2" style="--i:3; position:absolute; left:483px; top:874px; width:579px; height:91px; transform:rotate(-11.4deg)"><p class="cloud" style="font-size:76px; color:#858290">Manipulation</p></div>
+<div class="late2" style="--i:4; position:absolute; left:610px; top:779px; width:417px; height:95px; transform:rotate(-10.3deg)"><p class="cloud" style="font-size:79px; color:#6E6B79">Tensions</p></div>
+<div class="late2" style="--i:5; position:absolute; left:1673px; top:139px; width:225px; height:52px; transform:rotate(-31.1deg)"><p class="cloud" style="font-size:43px; color:#5A5765">Rumours</p></div>
+<div class="late2" style="--i:6; position:absolute; left:8px; top:937px; width:488px; height:101px; transform:rotate(7.4deg)"><p class="cloud" style="font-size:84px; color:#858290">Elections</p></div>
+<div class="late2" style="--i:7; position:absolute; left:271px; top:890px; width:230px; height:74px; transform:rotate(4.1deg)"><p class="cloud" style="font-size:62px; color:#6E6B79">Chaos</p></div>
+<div class="late2" style="--i:8; position:absolute; left:10px; top:109px; width:194px; height:74px; transform:rotate(17.0deg)"><p class="cloud" style="font-size:62px; color:#5A5765">Hate</p></div>
+<div class="late2" style="--i:9; position:absolute; left:1488px; top:802px; width:410px; height:74px; transform:rotate(-19.5deg)"><p class="cloud" style="font-size:62px; color:#858290">Harassment</p></div>
+<div class="late2" style="--i:10; position:absolute; left:489px; top:29px; width:424px; height:110px; transform:rotate(6.2deg)"><p class="cloud" style="font-size:92px; color:#6E6B79">Attacks</p></div>
+<div class="late2" style="--i:11; position:absolute; left:1569px; top:110px; width:277px; height:59px; transform:rotate(-27.9deg)"><p class="cloud" style="font-size:49px; color:#5A5765">Division</p></div>
+<div class="late2" style="--i:12; position:absolute; left:35px; top:857px; width:230px; height:74px; transform:rotate(8.9deg)"><p class="cloud" style="font-size:62px; color:#858290">Scams</p></div>
+<div class="late2" style="--i:13; position:absolute; left:1330px; top:863px; width:194px; height:74px; transform:rotate(-14.9deg)"><p class="cloud" style="font-size:62px; color:#6E6B79">Bots</p></div>
+<div class="late2" style="--i:14; position:absolute; left:1061px; top:777px; width:338px; height:74px; transform:rotate(-13.3deg)"><p class="cloud" style="font-size:62px; color:#5A5765">Violence</p></div>
+<div class="late2" style="--i:15; position:absolute; left:920px; top:39px; width:391px; height:59px; transform:rotate(-4.9deg)"><p class="cloud" style="font-size:49px; color:#858290">Cyberattacks</p></div>
+<div class="late2" style="--i:16; position:absolute; left:7px; top:270px; width:421px; height:77px; transform:rotate(-21.6deg)"><p class="cloud" style="font-size:64px; color:#6E6B79">Propaganda</p></div>
+<div class="late2" style="--i:17; position:absolute; left:663px; top:949px; width:433px; height:66px; transform:rotate(-13.2deg)"><p class="cloud" style="font-size:55px; color:#5A5765">Conspiracies</p></div>
+<div class="late2" style="--i:18; position:absolute; left:1332px; top:215px; width:495px; height:115px; transform:rotate(13.4deg)"><p class="cloud" style="font-size:96px; color:#858290">Mistrust</p></div>
+<div class="late2" style="--i:19; position:absolute; left:926px; top:226px; width:374px; height:74px; transform:rotate(5.5deg)"><p class="cloud" style="font-size:62px; color:#6E6B79">Deepfakes</p></div>
+<div class="late2" style="--i:20; position:absolute; left:1067px; top:823px; width:553px; height:74px; transform:rotate(-17.3deg)"><p class="cloud" style="font-size:62px; color:#5A5765">Radicalisation</p></div>
+<div class="late2" style="--i:21; position:absolute; left:68px; top:775px; width:572px; height:120px; transform:rotate(6.5deg)"><p class="cloud" style="font-size:100px; color:#858290">Fake news</p></div>
+<div class="late2" style="--i:22; position:absolute; left:1008px; top:968px; width:178px; height:66px; transform:rotate(-10.7deg)"><p class="cloud" style="font-size:55px; color:#6E6B79">Fear</p></div>
+<div class="late2" style="--i:23; position:absolute; left:926px; top:67px; width:718px; height:115px; transform:rotate(-5.0deg)"><p class="cloud" style="font-size:96px; color:#5A5765">Interference</p></div>
+<div class="late2" style="--i:24; position:absolute; left:1534px; top:974px; width:374px; height:74px; transform:rotate(-6.4deg)"><p class="cloud" style="font-size:62px; color:#858290">Extremism</p></div>
+<div class="late2" style="--i:25; position:absolute; left:171px; top:106px; width:774px; height:125px; transform:rotate(7.5deg)"><p class="cloud" style="font-size:104px; color:#6E6B79">Polarisation</p></div>
+<div class="late2" style="--i:26; position:absolute; left:418px; top:228px; width:374px; height:74px; transform:rotate(9.3deg)"><p class="cloud" style="font-size:62px; color:#5A5765">Confusion</p></div>
+<h2 style="position:absolute; left:128px; top:318px; width:1664px; text-align:center; font-size:108px; color:#F9F6EF; letter-spacing:-4px; white-space:nowrap">DISINFORMATION BREAKS</h2>
+<h1 class="demo" style="position:absolute; left:70px; top:450px; width:800px; text-align:right; font-size:286px; color:#FF3B2F; letter-spacing:-12px; line-height:1; white-space:nowrap">DEMO</h1>
+<h1 class="cracy" style="position:absolute; left:930px; top:472px; width:900px; font-size:286px; color:#FF3B2F; letter-spacing:-12px; line-height:1; white-space:nowrap">CRACY</h1>
+<svg class="crack" viewBox="0 0 80 340" width="80" height="340" style="position:absolute; left:858px; top:436px; width:80px; height:340px"><path d="M46 0 L22 92 L50 120 L18 214 L46 238 L26 340 L66 226 L40 202 L70 108 L42 84 Z" fill="#F9F6EF"/></svg>
+<aside>Disinformation breaks democracy. [Let the word break. The words behind it appear by themselves.]
+
+It polarises us. It creates tensions. It makes us mistrust our media, our institutions and each other. It fuels attacks on people. It disturbs elections. It opens the door to foreign interference. And every day, it is one more piece of fake news on our phones.
+
+[Keep the rhythm fast here. One breath for the whole list. You do not need to read the words on the screen.]</aside>
+</section>
+
+<section id="why-not-solved" data-transition="push" style="padding-top:84px">
+<h2 style="font-size:72px; padding-bottom:56px">Why is it not solved yet?</h2>
+<div class="rise" style="--i:1; height:224px; border-top:4px solid #0C0B14; display:flex; align-items:center; gap:44px"><svg viewBox="0 0 256 256" width="132" height="132" style="width:132px; height:132px; flex:none; "><g fill="#FF3B2F"><path d="M126.42,24C70.73,24.85,25.21,70.09,24,125.81a103.53,103.53,0,0,0,13.52,53.54,4,4,0,0,0,7.1-.3,119.35,119.35,0,0,0,11.37-51A71.77,71.77,0,0,1,83,71.83a8,8,0,1,1,9.86,12.61A55.82,55.82,0,0,0,72,128.07a135.28,135.28,0,0,1-18.45,68.35,4,4,0,0,0,.61,4.85c2,2,4.09,4,6.25,5.82a4,4,0,0,0,6-1A151.18,151.18,0,0,0,85,158.49a8,8,0,1,1,15.68,3.19,167.33,167.33,0,0,1-21.07,53.64,4,4,0,0,0,1.6,5.63c2.47,1.25,5,2.41,7.57,3.47a4,4,0,0,0,5-1.61A183,183,0,0,0,120,128.28a8.16,8.16,0,0,1,7.44-8.21,8,8,0,0,1,8.56,8,198.94,198.94,0,0,1-25.21,97.16,4,4,0,0,0,2.95,5.92q4.55.63,9.21.86a4,4,0,0,0,3.67-2.1A214.88,214.88,0,0,0,152,128.8c.05-13.25-10.3-24.49-23.54-24.74A24,24,0,0,0,104,128a8.1,8.1,0,0,1-7.29,8,8,8,0,0,1-8.71-8,40,40,0,0,1,40.42-40c22,.23,39.68,19.17,39.57,41.16a231.37,231.37,0,0,1-20.52,94.57,4,4,0,0,0,4.62,5.51,103.49,103.49,0,0,0,10.26-3,4,4,0,0,0,2.35-2.22,243.76,243.76,0,0,0,11.48-34,8,8,0,1,1,15.5,4q-1.12,4.37-2.4,8.7a4,4,0,0,0,6.46,4.17A104,104,0,0,0,126.42,24ZM198,161.08a8,8,0,0,1-7.92,7,8.39,8.39,0,0,1-1-.06,8,8,0,0,1-6.95-8.93,252.57,252.57,0,0,0,1.92-31,56.08,56.08,0,0,0-56-56,56.78,56.78,0,0,0-7,.43,8,8,0,0,1-2-15.89,72.1,72.1,0,0,1,81,71.49A266.93,266.93,0,0,1,198,161.08Z"/></g></svg><h3 style="width:960px; font-size:124px; letter-spacing:-5px; line-height:1">PRIVACY</h3><p style="flex:1; font-size:34px; line-height:1.3">Platforms like Meta and X store data that can reveal <b>your political identity</b>.</p></div>
+<div class="rise" style="--i:4; height:224px; border-top:4px solid #0C0B14; display:flex; align-items:center; gap:44px"><svg viewBox="0 0 256 256" width="132" height="132" style="width:132px; height:132px; flex:none; "><g fill="#FF3B2F"><path d="M200,48H136V16a8,8,0,0,0-16,0V48H56A32,32,0,0,0,24,80V192a32,32,0,0,0,32,32H200a32,32,0,0,0,32-32V80A32,32,0,0,0,200,48ZM172,96a12,12,0,1,1-12,12A12,12,0,0,1,172,96ZM96,184H80a16,16,0,0,1,0-32H96ZM84,120a12,12,0,1,1,12-12A12,12,0,0,1,84,120Zm60,64H112V152h32Zm32,0H160V152h16a16,16,0,0,1,0,32Z"/></g></svg><h3 style="width:960px; font-size:124px; letter-spacing:-5px; line-height:1">TRUST</h3><p style="flex:1; font-size:34px; line-height:1.3"><b>45%</b> of AI answers about the news have a serious problem.</p></div>
+<div class="rise" style="--i:7; height:224px; border-top:4px solid #0C0B14; display:flex; align-items:center; gap:44px"><svg viewBox="0 0 256 256" width="132" height="132" style="width:132px; height:132px; flex:none; "><g fill="#FF3B2F"><path d="M52.69,99.31a16,16,0,0,1,0-22.63l64-64a16,16,0,0,1,22.63,22.63l-64,64a16,16,0,0,1-22.63,0Zm190.63,17.37a16,16,0,0,0-22.63,0l-64,64a16,16,0,0,0,0,22.63h0a16,16,0,0,0,22.63,0l64-64A16,16,0,0,0,243.32,116.68Zm-35.11-15.8L155.12,47.79a4,4,0,0,0-5.66,0L87.8,109.45a4,4,0,0,0,0,5.66L103,130.34,28.69,204.69a16,16,0,0,0,22.62,22.62L125.66,153l15.23,15.23a4,4,0,0,0,5.66,0l61.66-61.66A4,4,0,0,0,208.21,100.88Z"/></g></svg><h3 style="width:960px; font-size:124px; letter-spacing:-5px; line-height:1">SOVEREIGNTY</h3><p style="flex:1; font-size:34px; line-height:1.3">Third parties decide what the truth is, <b>not the community</b>.</p></div>
+<p class="source">Sources: <a href="https://arxiv.org/abs/2506.15168">Bouchaud and Ramaciotti, 2026</a>: 821,000 X users placed on a political axis from public ratings · <a href="https://www.ebu.ch/research/open/report/news-integrity-in-ai-assistants">BBC / EBU, 2025</a></p>
+<aside>So why is it not solved yet? Three reasons.
+
+Privacy. Platforms like Meta and X store data that can reveal your politics. On X, the ratings people give to community notes are public. Researchers used them to place more than 800,000 people on a political axis.
+
+Trust. You could ask an AI. But the BBC and European public broadcasters tested AI assistants on the news, and 45% of the answers had at least one significant problem.
+
+Sovereignty. Today, third parties decide what the truth is. A platform, or an AI company. Not the community.
+
+Which brings us to today. [Click.]
+
+[If asked: 45% is the share with at least one significant issue, such as poor sourcing. 20% had major accuracy problems.]</aside>
+</section>
+
+<section id="challenge" class="dark" data-transition="fade" style="padding-top:84px">
+<h3 class="rise" style="--i:0; font-size:56px; color:#FF8F7A">Challenge 4</h3>
+<div style="padding-top:36px">
+<h1 class="rise" style="--i:2; font-size:196px; letter-spacing:-9px; line-height:1.02; color:#F9F6EF; white-space:nowrap">SUSTAINABLE,</h1>
+<h1 class="rise" style="--i:4; font-size:196px; letter-spacing:-9px; line-height:1.02; color:#FF3B2F; white-space:nowrap">CITIZEN-LED</h1>
+<h1 class="rise" style="--i:6; font-size:196px; letter-spacing:-9px; line-height:1.02; color:#F9F6EF; white-space:nowrap">MONITORING</h1>
+<h1 class="rise" style="--i:8; font-size:196px; letter-spacing:-9px; line-height:1.02; color:#F9F6EF; white-space:nowrap">NETWORK</h1>
+</div>
+<aside>We need a sustainable, citizen-led monitoring network.</aside>
+</section>
+
+<section id="concorde" class="dark" data-transition="fade">
+<svg aria-label="The Concorde logo: two facing letters c, red and white, meet at a dividing line" viewBox="-110 5 320 100" width="1920" height="600" style="position:absolute;left:0;top:110px;width:1920px;height:600px">
+<style>@scope (#concorde) {
+.l{animation:l-concorde 1.1s cubic-bezier(.16,.9,.25,1) .2s both}
+.r{animation:r-concorde 1.1s cubic-bezier(.16,.9,.25,1) .2s both}
+.m{animation:m-concorde .7s cubic-bezier(.2,.8,.2,1) 1.15s both;transform-origin:50px 50px}
+.w{animation:w-concorde 1.1s ease-out 1.2s both;transform-origin:50px 50px}
+@keyframes l-concorde{from{transform:translateX(-140px)}to{transform:translateX(0)}}
+@keyframes r-concorde{from{transform:translateX(140px)}to{transform:translateX(0)}}
+@keyframes m-concorde{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes w-concorde{from{transform:scale(.5);opacity:.7}to{transform:scale(2.1);opacity:0}}
+}</style>
+<circle class="w" cx="50" cy="50" r="42" fill="none" stroke="#FF3B2F" stroke-width="1" opacity="0"/>
+<path class="l" d="M34.38 38.53 A20 20 0 1 0 34.38 61.47" fill="none" stroke="#FF3B2F" stroke-width="11"/>
+<path class="r" d="M65.62 38.53 A20 20 0 1 1 65.62 61.47" fill="none" stroke="#F9F6EF" stroke-width="11"/>
+<path class="m" d="M50 12 L50 88" stroke="#9A97AE" stroke-width="5"/>
+</svg>
+<svg aria-label="Concorde" viewBox="-6 5 428.9 90" width="858" height="180" style="position:absolute;left:531px;top:690px;width:858px;height:180px"><style>@scope (#concorde) {g{animation:u-concorde .7s cubic-bezier(.2,.8,.2,1) 1.6s both}@keyframes u-concorde{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}}</style><g><path d="M29.09 76.84Q22.18 76.84 16.56 73.96Q10.94 71.08 7.68 65.61Q4.42 60.14 4.42 52.36V51.02Q4.42 43.24 7.68 37.77Q10.94 32.3 16.56 29.42Q22.18 26.54 29.09 26.54Q35.90 26.54 40.8 28.94Q45.70 31.34 48.72 35.52Q51.74 39.69 52.70 44.97L40.99 47.47Q40.61 44.59 39.26 42.28Q37.92 39.98 35.47 38.64Q33.02 37.29 29.38 37.29Q25.73 37.29 22.8 38.88Q19.87 40.46 18.19 43.58Q16.51 46.7 16.51 51.21V52.17Q16.51 56.68 18.19 59.80Q19.87 62.92 22.8 64.51Q25.73 66.09 29.38 66.09Q34.85 66.09 37.68 63.26Q40.51 60.43 41.28 55.82L52.99 58.60Q51.74 63.69 48.72 67.87Q45.70 72.04 40.8 74.44Q35.90 76.84 29.09 76.84Z M81.79 76.84Q74.69 76.84 69.02 73.96Q63.36 71.08 60.10 65.61Q56.83 60.14 56.83 52.46V50.92Q56.83 43.24 60.10 37.77Q63.36 32.3 69.02 29.42Q74.69 26.54 81.79 26.54Q88.90 26.54 94.56 29.42Q100.22 32.3 103.49 37.77Q106.75 43.24 106.75 50.92V52.46Q106.75 60.14 103.49 65.61Q100.22 71.08 94.56 73.96Q88.90 76.84 81.79 76.84ZM81.79 66.09Q87.36 66.09 91.01 62.49Q94.66 58.89 94.66 52.17V51.21Q94.66 44.49 91.06 40.89Q87.46 37.29 81.79 37.29Q76.22 37.29 72.58 40.89Q68.93 44.49 68.93 51.21V52.17Q68.93 58.89 72.58 62.49Q76.22 66.09 81.79 66.09Z M114.05 75.5V27.88H125.95V34.12H127.68Q128.83 31.63 132.0 29.37Q135.17 27.12 141.6 27.12Q147.17 27.12 151.34 29.66Q155.52 32.20 157.82 36.67Q160.13 41.13 160.13 47.08V75.5H148.03V48.04Q148.03 42.67 145.39 39.98Q142.75 37.29 137.86 37.29Q132.29 37.29 129.22 40.99Q126.14 44.68 126.14 51.31V75.5Z M191.71 76.84Q184.8 76.84 179.18 73.96Q173.57 71.08 170.30 65.61Q167.04 60.14 167.04 52.36V51.02Q167.04 43.24 170.30 37.77Q173.57 32.3 179.18 29.42Q184.8 26.54 191.71 26.54Q198.53 26.54 203.42 28.94Q208.32 31.34 211.34 35.52Q214.37 39.69 215.33 44.97L203.62 47.47Q203.23 44.59 201.89 42.28Q200.54 39.98 198.10 38.64Q195.65 37.29 192.00 37.29Q188.35 37.29 185.42 38.88Q182.50 40.46 180.82 43.58Q179.14 46.7 179.14 51.21V52.17Q179.14 56.68 180.82 59.80Q182.50 62.92 185.42 64.51Q188.35 66.09 192.00 66.09Q197.47 66.09 200.30 63.26Q203.14 60.43 203.90 55.82L215.62 58.60Q214.37 63.69 211.34 67.87Q208.32 72.04 203.42 74.44Q198.53 76.84 191.71 76.84Z M244.42 76.84Q237.31 76.84 231.65 73.96Q225.98 71.08 222.72 65.61Q219.46 60.14 219.46 52.46V50.92Q219.46 43.24 222.72 37.77Q225.98 32.3 231.65 29.42Q237.31 26.54 244.42 26.54Q251.52 26.54 257.18 29.42Q262.85 32.3 266.11 37.77Q269.38 43.24 269.38 50.92V52.46Q269.38 60.14 266.11 65.61Q262.85 71.08 257.18 73.96Q251.52 76.84 244.42 76.84ZM244.42 66.09Q249.98 66.09 253.63 62.49Q257.28 58.89 257.28 52.17V51.21Q257.28 44.49 253.68 40.89Q250.08 37.29 244.42 37.29Q238.85 37.29 235.20 40.89Q231.55 44.49 231.55 51.21V52.17Q231.55 58.89 235.20 62.49Q238.85 66.09 244.42 66.09Z M276.67 75.5V27.88H288.58V33.26H290.30Q291.36 30.38 293.81 29.04Q296.26 27.69 299.52 27.69H305.28V38.44H299.33Q294.72 38.44 291.74 40.89Q288.77 43.34 288.77 48.43V75.5Z M330.05 76.84Q324.38 76.84 319.44 74.01Q314.50 71.18 311.52 65.71Q308.54 60.24 308.54 52.46V50.92Q308.54 43.15 311.52 37.68Q314.50 32.20 319.39 29.37Q324.29 26.54 330.05 26.54Q334.37 26.54 337.30 27.55Q340.22 28.56 342.05 30.09Q343.87 31.63 344.83 33.36H346.56V8.30H358.66V75.5H346.75V69.74H345.02Q343.39 72.43 339.98 74.64Q336.58 76.84 330.05 76.84ZM333.70 66.28Q339.26 66.28 343.01 62.68Q346.75 59.08 346.75 52.17V51.21Q346.75 44.3 343.06 40.7Q339.36 37.1 333.70 37.1Q328.13 37.1 324.38 40.7Q320.64 44.3 320.64 51.21V52.17Q320.64 59.08 324.38 62.68Q328.13 66.28 333.70 66.28Z M389.95 76.84Q382.85 76.84 377.42 73.82Q372.0 70.80 368.98 65.28Q365.95 59.76 365.95 52.27V51.12Q365.95 43.63 368.93 38.11Q371.90 32.59 377.28 29.56Q382.66 26.54 389.76 26.54Q396.77 26.54 401.95 29.66Q407.14 32.78 410.02 38.3Q412.90 43.82 412.90 51.12V55.24H378.24Q378.43 60.14 381.89 63.21Q385.34 66.28 390.34 66.28Q395.42 66.28 397.82 64.08Q400.22 61.87 401.47 59.18L411.36 64.36Q410.02 66.86 407.47 69.79Q404.93 72.72 400.70 74.78Q396.48 76.84 389.95 76.84ZM378.34 46.22H400.61Q400.22 42.09 397.30 39.60Q394.37 37.1 389.66 37.1Q384.77 37.1 381.89 39.60Q379.01 42.09 378.34 46.22Z" fill="#F9F6EF"/></g></svg>
+<aside>[Say nothing for two seconds. Two sides come from opposite ends and meet at the line.]
+
+This is Concorde.</aside>
+</section>
+
+<section id="tool" data-transition="fade" style="background:#F8F3EC">
+<p class="ask">What is Concorde?</p><div class="head"><h2>Concorde is a</h2><h2 class="word">TOOL</h2></div>
+<div style="width:1080px; display:flex; flex-direction:column; padding-top:40px">
+<div class="pt rise" style="--i:1"><div class="chip" style="background:#FFD9D5"><x-icon name="PaperPlane"></x-icon></div><p>Spotted disinformation? <b>Write a community note!</b></p></div>
+<div class="pt rise" style="--i:2"><div class="chip" style="background:#F0DFA8"><x-icon name="Users"></x-icon></div><p>Notes are pushed up when people who usually disagree <b>agree</b>.</p></div>
+<div class="pt rise" style="--i:3"><div class="chip" style="background:#D6E8F7"><x-icon name="Globe"></x-icon></div><p>Read notes from other people <b>on any app, anywhere</b>.</p></div>
+<div class="pt rise" style="--i:4"><div class="chip" style="background:#E6DDF6"><x-icon name="Lock"></x-icon></div><p><b>Decentralised Learning</b>, designed so that your political views <b>never leave your device</b>.</p></div>
+</div>
+<img src="media/android-demo.png" data-video="media/android-demo.mp4" alt="Screen recording of the Concorde app on Android: it reads a post about removed voters and opens the matching community note" style="position:absolute; left:1270px; top:22px; width:578px; height:1028px; object-fit:contain">
+<p class="source" style="width:1100px">Demo data. Private counting works in our simulation and is not in this test version yet.</p>
+<aside>So what is Concorde? First, Concorde is a tool.
+
+You spotted disinformation? Write a community note, with a source. Other people rate it. And here is the key: a note is pushed up when people who usually disagree, agree. Not when it has the most fans.
+
+You can read the notes of other people on any app. On Android, our logo floats over the app you are in. Tap it, and the note opens on top of the post. In the browser, our extension does the same.
+
+And we take privacy seriously. Concorde is designed so that your political views are computed on your phone and never leave it.
+
+[Point at the phone.] Here, a post says that 40,000 voters were secretly removed. One tap: Concorde reads the post, finds the matching note, and shows what citizens found.
+
+[PHONE DEMO: the clip loops by itself. To show the real phone instead, do it now.]
+
+[If asked: in today’s test version the server can still read a rating, and the app says so. The private counting is built and measured in our simulation, based on Cyffers and Bellet, 2022. With 4,000 simulated users it makes the same decision as exact counting on 99% of notes at a loose privacy budget, and 84% at a stricter one.]</aside>
+</section>
+
+<section id="watchlist" data-transition="fade">
+<p class="ask">What is Concorde?</p><div class="head"><h2>Concorde is a</h2><h2 class="word">WATCHLIST</h2></div>
+<div style="position:absolute; left:116px; top:298px; width:820px; height:674px; box-sizing:border-box; background:#FFFFFC; border:2px solid #E6E1D6; border-radius:32px"></div>
+<img src="media/watchlist.png" data-video="media/watchlist.mp4" alt="The Concorde Watchlist: high-risk stories with their report counts and warning signs" style="position:absolute; left:128px; top:310px; width:796px; height:650px; object-fit:cover; border-radius:22px">
+<div style="position:absolute; left:996px; top:298px; width:796px; display:flex; flex-direction:column">
+<div class="pt rise" style="--i:2"><div class="chip" style="background:#FFD9D5"><x-icon name="Activity"></x-icon></div><p>We monitor reports and the spread of <b>high-risk stories</b>.</p></div>
+<div class="pt rise" style="--i:3"><div class="chip" style="background:#F0DFA8"><x-icon name="Search"></x-icon></div><p>Coordinated posts and copy-paste spam are <b>clustered</b>.</p></div>
+<div class="pt rise" style="--i:4"><div class="chip" style="background:#D6E8F7"><x-icon name="Warning"></x-icon></div><p>The Watchlist can <b>warn users</b> about high-risk disinformation.</p></div>
+<div class="pt rise" style="--i:5"><div class="chip" style="background:#E6DDF6"><x-icon name="PaperPlane"></x-icon></div><p>It is made for <b>public services and journalists</b> to investigate.</p></div>
+</div>
+<p class="source">Our running prototype, with simulated stories and reports. No public service or newsroom receives it yet.</p>
+<aside>Second, Concorde is a Watchlist.
+
+Each time someone checks a post with us, it counts as a report. So we see which stories are spreading, and how fast.
+
+When the same text is copied again and again, we group it into one story. A campaign of a thousand posts becomes one line on the list. We describe the campaign. We never publish lists of people.
+
+When a story becomes high risk, Concorde can warn its users.
+
+And the Watchlist is made to be sent to public services and to journalists, so they can investigate. The export is already there: one click.
+
+[WATCHLIST DEMO: the clip scrolls by itself. To show it live, open the website now, then “Partner view”.]
+
+[Say: the stories here are simulated.]
+
+[If asked about bots: we group by text and timing. We cannot see who is behind an account. Attribution is the job of VIGINUM.]</aside>
+</section>
+
+<section id="movement" data-transition="fade">
+<p class="ask">What is Concorde?</p><div class="head"><h2>Concorde is a</h2><h2 class="word">MOVEMENT</h2></div>
+<svg class="rise" aria-label="One person" viewBox="0 536 142 273" width="142" height="273" style="--i:2; position:absolute; left:120px; top:536px; width:142px; height:273px"><g stroke="#0C0B14" stroke-width="3.5" stroke-linejoin="round"><g transform="translate(8 540) scale(1.4)"><path d="M8 190 L8 104 Q8 58 45 58 Q82 58 82 104 L82 190 Z" fill="#FF3B2F"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g></g></svg>
+<svg class="rise" aria-label="A group of volunteers" viewBox="0 462 460 347" width="460" height="347" style="--i:6; position:absolute; left:590px; top:462px; width:460px; height:347px"><g stroke="#0C0B14" stroke-width="3.5" stroke-linejoin="round"><g transform="translate(61 466) scale(1.4)"><path d="M8 243 L8 104 Q8 58 45 58 Q82 58 82 104 L82 243 Z" fill="#FF7A68"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(167 466) scale(1.4)"><path d="M8 243 L8 104 Q8 58 45 58 Q82 58 82 104 L82 243 Z" fill="#FF7A68"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(273 466) scale(1.4)"><path d="M8 243 L8 104 Q8 58 45 58 Q82 58 82 104 L82 243 Z" fill="#FF7A68"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(8 540) scale(1.4)"><path d="M8 190 L8 104 Q8 58 45 58 Q82 58 82 104 L82 190 Z" fill="#FF3B2F"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(114 540) scale(1.4)"><path d="M8 190 L8 104 Q8 58 45 58 Q82 58 82 104 L82 190 Z" fill="#FF3B2F"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(220 540) scale(1.4)"><path d="M8 190 L8 104 Q8 58 45 58 Q82 58 82 104 L82 190 Z" fill="#FF3B2F"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(326 540) scale(1.4)"><path d="M8 190 L8 104 Q8 58 45 58 Q82 58 82 104 L82 190 Z" fill="#FF3B2F"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g></g></svg>
+<svg class="rise" aria-label="A large community" viewBox="0 314 672 495" width="672" height="495" style="--i:10; position:absolute; left:1128px; top:314px; width:672px; height:495px"><g stroke="#0C0B14" stroke-width="3.5" stroke-linejoin="round"><g transform="translate(61 318) scale(1.4)"><path d="M8 349 L8 104 Q8 58 45 58 Q82 58 82 104 L82 349 Z" fill="#FFD0C8"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(167 318) scale(1.4)"><path d="M8 349 L8 104 Q8 58 45 58 Q82 58 82 104 L82 349 Z" fill="#FFD0C8"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(273 318) scale(1.4)"><path d="M8 349 L8 104 Q8 58 45 58 Q82 58 82 104 L82 349 Z" fill="#FFD0C8"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(379 318) scale(1.4)"><path d="M8 349 L8 104 Q8 58 45 58 Q82 58 82 104 L82 349 Z" fill="#FFD0C8"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(485 318) scale(1.4)"><path d="M8 349 L8 104 Q8 58 45 58 Q82 58 82 104 L82 349 Z" fill="#FFD0C8"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(8 392) scale(1.4)"><path d="M8 296 L8 104 Q8 58 45 58 Q82 58 82 104 L82 296 Z" fill="#FFA799"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(114 392) scale(1.4)"><path d="M8 296 L8 104 Q8 58 45 58 Q82 58 82 104 L82 296 Z" fill="#FFA799"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(220 392) scale(1.4)"><path d="M8 296 L8 104 Q8 58 45 58 Q82 58 82 104 L82 296 Z" fill="#FFA799"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(326 392) scale(1.4)"><path d="M8 296 L8 104 Q8 58 45 58 Q82 58 82 104 L82 296 Z" fill="#FFA799"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(432 392) scale(1.4)"><path d="M8 296 L8 104 Q8 58 45 58 Q82 58 82 104 L82 296 Z" fill="#FFA799"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(538 392) scale(1.4)"><path d="M8 296 L8 104 Q8 58 45 58 Q82 58 82 104 L82 296 Z" fill="#FFA799"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(61 466) scale(1.4)"><path d="M8 243 L8 104 Q8 58 45 58 Q82 58 82 104 L82 243 Z" fill="#FF7A68"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(167 466) scale(1.4)"><path d="M8 243 L8 104 Q8 58 45 58 Q82 58 82 104 L82 243 Z" fill="#FF7A68"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(273 466) scale(1.4)"><path d="M8 243 L8 104 Q8 58 45 58 Q82 58 82 104 L82 243 Z" fill="#FF7A68"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(379 466) scale(1.4)"><path d="M8 243 L8 104 Q8 58 45 58 Q82 58 82 104 L82 243 Z" fill="#FF7A68"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(485 466) scale(1.4)"><path d="M8 243 L8 104 Q8 58 45 58 Q82 58 82 104 L82 243 Z" fill="#FF7A68"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(8 540) scale(1.4)"><path d="M8 190 L8 104 Q8 58 45 58 Q82 58 82 104 L82 190 Z" fill="#FF3B2F"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(114 540) scale(1.4)"><path d="M8 190 L8 104 Q8 58 45 58 Q82 58 82 104 L82 190 Z" fill="#FF3B2F"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(220 540) scale(1.4)"><path d="M8 190 L8 104 Q8 58 45 58 Q82 58 82 104 L82 190 Z" fill="#FF3B2F"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(326 540) scale(1.4)"><path d="M8 190 L8 104 Q8 58 45 58 Q82 58 82 104 L82 190 Z" fill="#FF3B2F"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(432 540) scale(1.4)"><path d="M8 190 L8 104 Q8 58 45 58 Q82 58 82 104 L82 190 Z" fill="#FF3B2F"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g><g transform="translate(538 540) scale(1.4)"><path d="M8 190 L8 104 Q8 58 45 58 Q82 58 82 104 L82 190 Z" fill="#FF3B2F"/><circle cx="45" cy="30" r="22" fill="#FFFFFC"/></g></g></svg>
+<div style="position:absolute; left:0; top:806px; width:1920px; height:5px; background:#0C0B14"></div>
+<div class="rise" style="--i:2; position:absolute; left:128px; top:836px; width:440px; display:flex; flex-direction:column; gap:8px"><h3 style="font-size:42px; white-space:nowrap">Anyone can join</h3><p style="font-size:30px; line-height:1.28">Journalists, newsrooms<br>and you</p></div>
+<div class="rise" style="--i:6; position:absolute; left:598px; top:836px; width:460px; display:flex; flex-direction:column; gap:8px"><h3 style="font-size:42px; white-space:nowrap">Volunteers team up</h3><p style="font-size:30px; line-height:1.28">An association for awareness and outreach</p></div>
+<div class="rise" style="--i:10; position:absolute; left:1136px; top:836px; width:656px; display:flex; flex-direction:column; gap:8px"><h3 style="font-size:42px; white-space:nowrap">A community grows</h3><p style="font-size:30px; line-height:1.28">People who work together to remove disinformation</p></div>
+<div class="fragment" style="position:absolute; left:128px; top:316px; width:470px"><h2 style="font-size:92px; line-height:1; letter-spacing:-4px; color:#E0281D">It starts<br>with you!</h2></div>
+<aside>Third, and most important: Concorde is a movement.
+
+Anyone can contribute. Journalists, newsrooms, or simply the people. Think of a Wikipedia-style community: dedicated, open, and built by volunteers.
+
+Together, we want to form an association of volunteers, for awareness and outreach, in schools, in cities, everywhere.
+
+And that is how a community grows: people who want to work together to remove disinformation.
+
+[Only if it is true, with the real number or names: “[N] professionals we met here at Adopt AI already told us they believe in our mission.”]
+
+Concorde is a movement. [Click.] And it starts with you!</aside>
+</section>
+
+<section id="strategy" data-transition="fade">
+<svg viewBox="0 0 1920 1080" width="1920" height="1080" style="position:absolute; left:0; top:0; width:1920px; height:1080px"><circle cx="960" cy="612" r="255" fill="none" stroke="#E0DACB" stroke-width="3"/><circle cx="960" cy="612" r="345" fill="none" stroke="#E0DACB" stroke-width="3"/><path d="M960 612 C800 612 800 400 640 400" fill="none" stroke="#0C0B14" stroke-width="6"/><path d="M960 612 C1120 612 1120 400 1280 400" fill="none" stroke="#0C0B14" stroke-width="6"/><path d="M960 612 C800 612 800 824 640 824" fill="none" stroke="#0C0B14" stroke-width="6"/><path d="M960 612 C1120 612 1120 824 1280 824" fill="none" stroke="#0C0B14" stroke-width="6"/></svg>
+<h2 style="position:absolute; left:128px; top:72px; width:1664px; text-align:center">Execution strategy</h2>
+<p style="position:absolute; left:128px; top:176px; width:1664px; font-size:38px; text-align:center">A <b>non-profit</b> with one mission: combat disinformation</p>
+<div style="position:absolute; left:790px; top:442px; width:340px; height:340px; border-radius:170px; background:#0C0B14; display:flex; align-items:center; justify-content:center"><svg aria-label="Concorde logo" viewBox="-8 8 116 84" width="270" height="196" style="flex:none; width:270px; height:196px"><path d="M34.38 38.53 A20 20 0 1 0 34.38 61.47" fill="none" stroke="#FF3B2F" stroke-width="11"/><path d="M65.62 38.53 A20 20 0 1 1 65.62 61.47" fill="none" stroke="#F9F6EF" stroke-width="11"/><path d="M50 12 L50 88" stroke="#9A97AE" stroke-width="5"/></svg></div>
+<div class="rise" style="--i:3; position:absolute; left:556px; top:316px; width:168px; height:168px; border-radius:84px; background:#FF3B2F; display:flex; align-items:center; justify-content:center"><svg viewBox="0 0 256 256" width="100" height="100" style="width:100px; height:100px; flex:none; "><g fill="#0C0B14"><path d="M230.33,141.06a24.34,24.34,0,0,0-18.61-4.77C230.5,117.33,240,98.48,240,80c0-26.47-21.29-48-47.46-48A47.58,47.58,0,0,0,156,48.75,47.58,47.58,0,0,0,119.46,32C93.29,32,72,53.53,72,80c0,11,3.24,21.69,10.06,33a31.87,31.87,0,0,0-14.75,8.4L44.69,144H16A16,16,0,0,0,0,160v40a16,16,0,0,0,16,16H120a7.93,7.93,0,0,0,1.94-.24l64-16a6.94,6.94,0,0,0,1.19-.4L226,182.82l.44-.2a24.6,24.6,0,0,0,3.93-41.56Zm-10.9,27.15-38,16.18L119,200H56V155.31l22.63-22.62A15.86,15.86,0,0,1,89.94,128H140a12,12,0,0,1,0,24H112a8,8,0,0,0,0,16h32a8.32,8.32,0,0,0,1.79-.2l67-15.41.31-.08a8.6,8.6,0,0,1,6.3,15.9Z"/></g></svg></div>
+<div class="rise" style="--i:3; position:absolute; left:128px; top:300px; width:392px; height:200px; display:flex; flex-direction:column; justify-content:center; gap:10px"><h3 style="font-size:42px; text-align:right">Volunteers</h3><p style="font-size:30px; line-height:1.28; text-align:right">An association that helps with awareness and outreach</p></div>
+<div class="rise" style="--i:6; position:absolute; left:1196px; top:316px; width:168px; height:168px; border-radius:84px; background:#FF3B2F; display:flex; align-items:center; justify-content:center"><svg viewBox="0 0 256 256" width="100" height="100" style="width:100px; height:100px; flex:none; "><g fill="#0C0B14"><path d="M248,208a8,8,0,0,1-8,8H16a8,8,0,0,1,0-16H240A8,8,0,0,1,248,208ZM16.3,98.18a8,8,0,0,1,3.51-9l104-64a8,8,0,0,1,8.38,0l104,64A8,8,0,0,1,232,104H208v64h16a8,8,0,0,1,0,16H32a8,8,0,0,1,0-16H48V104H24A8,8,0,0,1,16.3,98.18ZM144,160a8,8,0,0,0,16,0V112a8,8,0,0,0-16,0Zm-48,0a8,8,0,0,0,16,0V112a8,8,0,0,0-16,0Z"/></g></svg></div>
+<div class="rise" style="--i:6; position:absolute; left:1400px; top:300px; width:392px; height:200px; display:flex; flex-direction:column; justify-content:center; gap:10px"><h3 style="font-size:42px; text-align:left">Government and watchdogs</h3><p style="font-size:30px; line-height:1.28; text-align:left">We inform them of high‑risk stories</p></div>
+<div class="rise" style="--i:9; position:absolute; left:556px; top:740px; width:168px; height:168px; border-radius:84px; background:#FF3B2F; display:flex; align-items:center; justify-content:center"><svg viewBox="0 0 256 256" width="100" height="100" style="width:100px; height:100px; flex:none; "><g fill="#0C0B14"><path d="M200,72H160.2c-2.91-.17-53.62-3.74-101.91-44.24A16,16,0,0,0,32,40V200a16,16,0,0,0,26.29,12.25c37.77-31.68,77-40.76,93.71-43.3v31.72A16,16,0,0,0,159.12,214l11,7.33A16,16,0,0,0,194.5,212l11.77-44.36A48,48,0,0,0,200,72ZM179,207.89l0,.11-11-7.33V168h21.6ZM200,152H168V88h32a32,32,0,1,1,0,64Z"/></g></svg></div>
+<div class="rise" style="--i:9; position:absolute; left:128px; top:724px; width:392px; height:200px; display:flex; flex-direction:column; justify-content:center; gap:10px"><h3 style="font-size:42px; text-align:right">Students and professionals</h3><p style="font-size:30px; line-height:1.28; text-align:right">We run awareness and outreach campaigns</p></div>
+<div class="rise" style="--i:12; position:absolute; left:1196px; top:740px; width:168px; height:168px; border-radius:84px; background:#FF3B2F; display:flex; align-items:center; justify-content:center"><svg viewBox="0 0 256 256" width="100" height="100" style="width:100px; height:100px; flex:none; "><g fill="#0C0B14"><path d="M216,48H56A16,16,0,0,0,40,64V184a8,8,0,0,1-16,0V88A8,8,0,0,0,8,88v96.11A24,24,0,0,0,32,208H208a24,24,0,0,0,24-24V64A16,16,0,0,0,216,48ZM176,152H96a8,8,0,0,1,0-16h80a8,8,0,0,1,0,16Zm0-32H96a8,8,0,0,1,0-16h80a8,8,0,0,1,0,16Z"/></g></svg></div>
+<div class="rise" style="--i:12; position:absolute; left:1400px; top:724px; width:392px; height:200px; display:flex; flex-direction:column; justify-content:center; gap:10px"><h3 style="font-size:42px; text-align:left">Newsrooms and non-profits</h3><p style="font-size:30px; line-height:1.28; text-align:left">We work together on editing and verification</p></div>
+<p class="source" style="text-align:center">This is our plan. The association is not registered yet, and no partnership is signed.</p>
+<aside>So how do we make this happen?
+
+We are a non-profit, with one mission: to combat disinformation.
+
+We want to form an association of volunteers, who help with awareness and outreach.
+
+We help the government and other watchdog organisations, by informing them of high-risk stories.
+
+We collaborate with newsrooms, journalistic organisations and other non-profits, for editorial and verification needs.
+
+And we organise outreach and awareness campaigns, among students and industry professionals.</aside>
+</section>
+
+<section id="funding" class="red" data-transition="fade" style="padding-top:84px">
+<h2>How do we keep running?</h2>
+<div style="display:flex; gap:64px; padding-top:52px">
+<div class="rise" style="--i:2; flex:1; display:flex; flex-direction:column; gap:20px"><svg viewBox="0 0 256 256" width="190" height="190" style="width:190px; height:190px; flex:none; margin-left:-14px"><g fill="#0C0B14"><path d="M230.33,141.06a24.34,24.34,0,0,0-18.61-4.77C230.5,117.33,240,98.48,240,80c0-26.47-21.29-48-47.46-48A47.58,47.58,0,0,0,156,48.75,47.58,47.58,0,0,0,119.46,32C93.29,32,72,53.53,72,80c0,11,3.24,21.69,10.06,33a31.87,31.87,0,0,0-14.75,8.4L44.69,144H16A16,16,0,0,0,0,160v40a16,16,0,0,0,16,16H120a7.93,7.93,0,0,0,1.94-.24l64-16a6.94,6.94,0,0,0,1.19-.4L226,182.82l.44-.2a24.6,24.6,0,0,0,3.93-41.56Zm-10.9,27.15-38,16.18L119,200H56V155.31l22.63-22.62A15.86,15.86,0,0,1,89.94,128H140a12,12,0,0,1,0,24H112a8,8,0,0,0,0,16h32a8.32,8.32,0,0,0,1.79-.2l67-15.41.31-.08a8.6,8.6,0,0,1,6.3,15.9Z"/></g></svg><h3 style="font-size:68px; letter-spacing:-2px; border-top:5px solid #0C0B14; padding-top:22px">1. Donations</h3><p style="font-size:34px; line-height:1.32">Citizens can give. In France, 66% of a gift to a public‑interest association comes back as a tax reduction.</p></div>
+<div class="rise" style="--i:5; flex:1; display:flex; flex-direction:column; gap:20px"><svg viewBox="0 0 256 256" width="190" height="190" style="width:190px; height:190px; flex:none; margin-left:-14px"><g fill="#0C0B14"><path d="M248,208a8,8,0,0,1-8,8H16a8,8,0,0,1,0-16H240A8,8,0,0,1,248,208ZM16.3,98.18a8,8,0,0,1,3.51-9l104-64a8,8,0,0,1,8.38,0l104,64A8,8,0,0,1,232,104H208v64h16a8,8,0,0,1,0,16H32a8,8,0,0,1,0-16H48V104H24A8,8,0,0,1,16.3,98.18ZM144,160a8,8,0,0,0,16,0V112a8,8,0,0,0-16,0Zm-48,0a8,8,0,0,0,16,0V112a8,8,0,0,0-16,0Z"/></g></svg><h3 style="font-size:68px; letter-spacing:-2px; border-top:5px solid #0C0B14; padding-top:22px">2. Grants</h3><p style="font-size:34px; line-height:1.32">The EU planned €10 million in 2026 for citizen projects against disinformation.</p></div>
+<div class="rise" style="--i:8; flex:1; display:flex; flex-direction:column; gap:20px"><svg viewBox="0 0 256 256" width="190" height="190" style="width:190px; height:190px; flex:none; margin-left:-14px"><g fill="#0C0B14"><path d="M226.53,56.41l-96-32a8,8,0,0,0-5.06,0l-96,32A8,8,0,0,0,24,64v80a8,8,0,0,0,16,0V75.1L73.59,86.29a64,64,0,0,0,20.65,88.05c-18,7.06-33.56,19.83-44.94,37.29a8,8,0,1,0,13.4,8.74C77.77,197.25,101.57,184,128,184s50.23,13.25,65.3,36.37a8,8,0,0,0,13.4-8.74c-11.38-17.46-27-30.23-44.94-37.29a64,64,0,0,0,20.65-88l44.12-14.7a8,8,0,0,0,0-15.18ZM176,120A48,48,0,1,1,89.35,91.55l36.12,12a8,8,0,0,0,5.06,0l36.12-12A47.89,47.89,0,0,1,176,120Z"/></g></svg><h3 style="font-size:68px; letter-spacing:-2px; border-top:5px solid #0C0B14; padding-top:22px">3. Training</h3><p style="font-size:34px; line-height:1.32">Companies and institutions pay for workshops. Schools and students join for free.</p></div>
+</div>
+<h3 class="rise" style="--i:12; position:absolute; left:128px; top:850px; width:1664px; font-size:76px; letter-spacing:-3px; color:#0C0B14">Free for citizens. No ads. No data sold.</h3>
+<p class="source" style="color:#0C0B14">Our plan, nothing is secured yet. <a href="https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/cerv/wp-call/2026/call-fiche_cerv-2026-citizens-civ_en.pdf"><span style="color:#0C0B14">European Commission, CERV call 2026</span></a> · <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F426"><span style="color:#0C0B14">Service Public, 2026</span></a>, for eligible associations</p>
+<aside>And how do we keep running? Three sources of money.
+
+Donations. As a public-interest association, citizens could support us, and in France they get 66% of the gift back as a tax reduction.
+
+Grants. This year the European Union planned 10 million euros for projects that counter disinformation, including tools to monitor campaigns. We want to apply in the next round, with a partner from another European country.
+
+And training. Companies and institutions pay for workshops, so that schools and students can join for free.
+
+One rule never changes: Concorde is free for citizens. No ads, and no data sold.
+
+[If asked: the 2026 call closed on 29 April. It is called CERV, citizens' engagement and participation, topic 3. It needs a non-profit lead and at least two organisations from two countries, with grants from 75,000 euros. The European Media and Information Fund also supports fact-checking and media literacy.]</aside>
+</section>
+
+<section id="video" class="dark" data-transition="fade" style="padding:0">
+<img src="media/video-poster.png" data-video="media/concorde-pitch-video.mp4" data-video-sound="on" data-video-loop="off" data-video-start="click" alt="The Concorde explanatory and demo video" style="position:absolute; left:0; top:0; width:1920px; height:1080px; object-fit:cover">
+<aside>[VIDEO, 60 seconds, with sound. Click once to start it. Check the sound in the room before the pitch.]
+
+[After the video, if asked: the notes and ratings are simulated, on posts from our own demo accounts.]</aside>
+</section>
+
+<section id="strengths" data-transition="fade">
+<div style="position:absolute; left:0; top:0; width:620px; height:1080px; background:#0C0B14"></div>
+<svg aria-label="Concorde logo" viewBox="-8 8 116 84" width="330" height="239" style="position:absolute; left:90px; top:96px; width:330px; height:239px"><path d="M34.38 38.53 A20 20 0 1 0 34.38 61.47" fill="none" stroke="#FF3B2F" stroke-width="11"/><path d="M65.62 38.53 A20 20 0 1 1 65.62 61.47" fill="none" stroke="#F9F6EF" stroke-width="11"/><path d="M50 12 L50 88" stroke="#9A97AE" stroke-width="5"/></svg>
+<h2 style="position:absolute; left:96px; top:640px; width:490px; font-size:84px; color:#F9F6EF">The greatest strengths of Concorde</h2>
+<div style="position:absolute; left:720px; top:520px; width:1072px; height:3px; background:#0C0B14"></div>
+<div style="position:absolute; left:1244px; top:96px; width:3px; height:856px; background:#0C0B14"></div>
+<div class="rise" style="--i:2; position:absolute; left:720px; top:84px; width:502px; display:flex; flex-direction:column; gap:16px"><svg viewBox="0 0 256 256" width="136" height="136" style="width:136px; height:136px; flex:none; margin-left:-12px"><g fill="#FF3B2F"><path d="M208,40H48A16,16,0,0,0,32,56v56c0,52.72,25.52,84.67,46.93,102.19,23.06,18.86,46,25.26,47,25.53a8,8,0,0,0,4.2,0c1-.27,23.91-6.67,47-25.53C198.48,196.67,224,164.72,224,112V56A16,16,0,0,0,208,40Zm-34.32,69.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></g></svg><h3 style="font-size:60px; letter-spacing:-2px">Security</h3><p style="font-size:33px; line-height:1.3">Designed so that your political views never leave your device.</p></div>
+<div class="rise" style="--i:4; position:absolute; left:1290px; top:84px; width:502px; display:flex; flex-direction:column; gap:16px"><svg viewBox="0 0 256 256" width="136" height="136" style="width:136px; height:136px; flex:none; margin-left:-12px"><g fill="#FF3B2F"><path d="M223.45,40.07a8,8,0,0,0-7.52-7.52C139.8,28.08,78.82,51,52.82,94a87.09,87.09,0,0,0-12.76,49A101.72,101.72,0,0,0,46.7,175.2a4,4,0,0,0,6.61,1.43l85-86.3a8,8,0,0,1,11.32,11.32L56.74,195.94,42.55,210.13a8.2,8.2,0,0,0-.6,11.1,8,8,0,0,0,11.71.43l16.79-16.79c14.14,6.84,28.41,10.57,42.56,11.07q1.67.06,3.33.06A86.93,86.93,0,0,0,162,203.18C205,177.18,227.93,116.21,223.45,40.07Z"/></g></svg><h3 style="font-size:60px; letter-spacing:-2px">Sustainability</h3><p style="font-size:33px; line-height:1.3"><b>11 tonnes of CO₂</b> and <b>450,000 litres of water</b> saved for every 10 million checks made without an AI chatbot.</p></div>
+<div class="rise" style="--i:6; position:absolute; left:720px; top:548px; width:502px; display:flex; flex-direction:column; gap:16px"><svg viewBox="0 0 256 256" width="136" height="136" style="width:136px; height:136px; flex:none; margin-left:-12px"><g fill="#FF3B2F"><path d="M224,72H208V64a24,24,0,0,0-24-24H40A24,24,0,0,0,16,64v96a24,24,0,0,0,24,24H152v8a24,24,0,0,0,24,24h48a24,24,0,0,0,24-24V96A24,24,0,0,0,224,72Zm8,120a8,8,0,0,1-8,8H176a8,8,0,0,1-8-8V96a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8Zm-96,16a8,8,0,0,1-8,8H88a8,8,0,0,1,0-16h40A8,8,0,0,1,136,208Zm80-96a8,8,0,0,1-8,8H192a8,8,0,0,1,0-16h16A8,8,0,0,1,216,112Z"/></g></svg><h3 style="font-size:60px; letter-spacing:-2px">Accessibility</h3><p style="font-size:33px; line-height:1.3">From your children to your parents. Any platform, any device, any person, any time.</p></div>
+<div class="rise" style="--i:8; position:absolute; left:1290px; top:548px; width:502px; display:flex; flex-direction:column; gap:16px"><svg viewBox="0 0 256 256" width="136" height="136" style="width:136px; height:136px; flex:none; margin-left:-12px"><g fill="#FF3B2F"><path d="M64.12,147.8a4,4,0,0,1-4,4.2H16a8,8,0,0,1-7.8-6.17,8.35,8.35,0,0,1,1.62-6.93A67.79,67.79,0,0,1,37,117.51a40,40,0,1,1,66.46-35.8,3.94,3.94,0,0,1-2.27,4.18A64.08,64.08,0,0,0,64,144C64,145.28,64,146.54,64.12,147.8Zm182-8.91A67.76,67.76,0,0,0,219,117.51a40,40,0,1,0-66.46-35.8,3.94,3.94,0,0,0,2.27,4.18A64.08,64.08,0,0,1,192,144c0,1.28,0,2.54-.12,3.8a4,4,0,0,0,4,4.2H240a8,8,0,0,0,7.8-6.17A8.33,8.33,0,0,0,246.17,138.89Zm-89,43.18a48,48,0,1,0-58.37,0A72.13,72.13,0,0,0,65.07,212,8,8,0,0,0,72,224H184a8,8,0,0,0,6.93-12A72.15,72.15,0,0,0,157.19,182.07Z"/></g></svg><h3 style="font-size:60px; letter-spacing:-2px">Community</h3><p style="font-size:33px; line-height:1.3">The people are the power. The people decide the truth.</p></div>
+<p style="position:absolute; left:720px; top:984px; width:1100px; font-size:24px; line-height:1.3; color:#5F5D68">Estimate: 1.14 g of CO₂e and 45 mL of water per AI answer, <a style="color:#5F5D68" href="https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai">Mistral AI with Carbone 4 and ADEME, 2025</a>. Other models report less.</p>
+<aside>Let us finish with the four greatest strengths of Concorde.
+
+Security. It is designed so that your political views never leave your device.
+
+Sustainability. We do not ask a chatbot to answer every question. For ten million checks, that saves about 11 tonnes of CO2 and 450,000 litres of water.
+
+Accessibility. Anyone can use Concorde, from your children to your parents. Any platform, any device, any person, any time.
+
+And community. The people are the power. The people decide the truth.
+
+[If asked about the CO2: it is an estimate, 10 million times one 400-token answer at the footprint Mistral published. Google reports much less for Gemini, 0.03 grams, which gives 0.3 tonnes. Our own servers are not counted.]
+
+[If asked about devices: there is an Android app, a browser extension, and a website that opens on any phone or computer. On iPhone we have a prototype through the share button.]</aside>
+</section>
+
+<section id="team" style="padding:0">
+<div style="position:absolute; left:0; top:0; width:600px; height:1080px; background:#FFFFFF"></div>
+<img class="rise" src="media/polytechnique-logo.png" alt="Logo of l’X, École polytechnique, Institut Polytechnique de Paris" style="--i:0; position:absolute; left:80px; top:158px; width:440px; height:764px; object-fit:contain">
+<h2 class="rise" style="--i:1; position:absolute; left:696px; top:96px; width:1096px; font-size:112px; letter-spacing:-5px">Team <span style="color:#E0281D">LIXIES</span></h2>
+<div style="position:absolute; left:696px; top:258px; width:1096px; display:flex; flex-direction:column">
+<div class="rise" style="--i:3; height:180px; border-top:4px solid #0C0B14; display:flex; align-items:center; gap:32px"><h3 style="width:640px; font-size:80px; letter-spacing:-4px; line-height:1; white-space:nowrap">Áron Bán-Szabó</h3><div style="flex:1; display:flex; flex-direction:column; gap:6px"><p style="font-size:32px; font-weight:700; line-height:1.2">Privacy engine</p><p style="font-size:26px; line-height:1.25; color:#5F5D68">Visual and Creative AI</p></div></div>
+<div class="rise" style="--i:5; height:180px; border-top:4px solid #0C0B14; display:flex; align-items:center; gap:32px"><h3 style="width:640px; font-size:80px; letter-spacing:-4px; line-height:1; white-space:nowrap">Madhav Gupta</h3><div style="flex:1; display:flex; flex-direction:column; gap:6px"><p style="font-size:32px; font-weight:700; line-height:1.2">Backend and Watchlist</p><p style="font-size:26px; line-height:1.25; color:#5F5D68">Trustworthy and Responsible AI</p></div></div>
+<div class="rise" style="--i:7; height:180px; border-top:4px solid #0C0B14; display:flex; align-items:center; gap:32px"><h3 style="width:640px; font-size:80px; letter-spacing:-4px; line-height:1; white-space:nowrap">Sarah Rouphael</h3><div style="flex:1; display:flex; flex-direction:column; gap:6px"><p style="font-size:32px; font-weight:700; line-height:1.2">Post matching and data</p><p style="font-size:26px; line-height:1.25; color:#5F5D68">Visual and Creative AI</p></div></div>
+<div class="rise" style="--i:9; height:180px; border-top:4px solid #0C0B14; display:flex; align-items:center; gap:32px"><h3 style="width:640px; font-size:80px; letter-spacing:-4px; line-height:1; white-space:nowrap">Prakhar Tiwari</h3><div style="flex:1; display:flex; flex-direction:column; gap:6px"><p style="font-size:32px; font-weight:700; line-height:1.2">Android app and pitch</p><p style="font-size:26px; line-height:1.25; color:#5F5D68">Visual and Creative AI</p></div></div>
+</div>
+<aside>We are Team LIXIES, four students from École polytechnique: Áron, Madhav, Sarah and Prakhar.
+
+Thank you. We are happy to take your questions.</aside>
+</section>
+
+<section id="trust-concorde" class="dark" data-transition="push">
+<svg aria-label="The Concorde logo: two facing letters c meet at a dividing line" viewBox="-37.5 -10 480 120" width="1920" height="480" style="position:absolute; left:0; top:0; width:1920px; height:480px">
+<style>@scope (#trust-concorde) {
+.l{animation:l-trust-concorde 1.1s cubic-bezier(.16,.9,.25,1) .2s both}
+.r{animation:r-trust-concorde 1.1s cubic-bezier(.16,.9,.25,1) .2s both}
+.m{animation:m-trust-concorde .7s cubic-bezier(.2,.8,.2,1) 1.15s both;transform-origin:50px 50px}
+.w{animation:w-trust-concorde 1.1s ease-out 1.2s both;transform-origin:50px 50px}
+@keyframes l-trust-concorde{from{transform:translateX(-150px)}to{transform:translateX(0)}}
+@keyframes r-trust-concorde{from{transform:translateX(420px)}to{transform:translateX(0)}}
+@keyframes m-trust-concorde{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes w-trust-concorde{from{transform:scale(.5);opacity:.7}to{transform:scale(1.4);opacity:0}}
+}</style>
+<circle class="w" cx="50" cy="50" r="42" fill="none" stroke="#FF3B2F" stroke-width="1" opacity="0"/>
+<path class="l" d="M34.38 38.53 A20 20 0 1 0 34.38 61.47" fill="none" stroke="#FF3B2F" stroke-width="11"/>
+<path class="r" d="M65.62 38.53 A20 20 0 1 1 65.62 61.47" fill="none" stroke="#F9F6EF" stroke-width="11"/>
+<path class="m" d="M50 12 L50 88" stroke="#9A97AE" stroke-width="5"/>
+</svg>
+<h2 class="rise" style="--i:15; position:absolute; left:128px; top:486px; width:1080px; font-size:76px; line-height:1.1; letter-spacing:-3px; color:#F9F6EF">Don’t trust AI,<br>trust the people.</h2>
+<h1 class="rise" style="--i:21; position:absolute; left:128px; top:690px; width:1120px; font-size:146px; line-height:1.05; letter-spacing:-7px; color:#FF3B2F; white-space:nowrap">Trust Concorde!</h1>
+<p class="rise" style="--i:24; position:absolute; left:128px; top:900px; width:1120px; font-size:38px; line-height:1.3; color:#F9F6EF">A sustainable, citizen-led monitoring network</p>
+<div class="rise" style="--i:26; position:absolute; left:1272px; top:246px; width:520px; height:604px; box-sizing:border-box; background:#FFFFFF; border-radius:36px; padding:16px 16px 28px; display:flex; flex-direction:column; align-items:center; gap:4px"><img src="media/qr-webapp.jpg" alt="QR code to the Concorde web app" style="width:488px; height:488px; object-fit:contain"><p style="color:#0C0B14; font-weight:700; font-size:38px; line-height:1.2; text-align:center">Try Concorde now</p></div>
+<aside>[Wait two seconds: the two sides meet at the line, then the words and the code appear.]
+
+We present Concorde. A sustainable, citizen-led monitoring network.
+
+Don’t trust AI. Trust the people. Trust Concorde!
+
+[Leave this slide up long enough for people to scan the code.]
+
+[BEFORE THE PITCH: the code opens https://concorde-three.vercel.app. Scan it once from the screen with a phone on mobile data.]</aside>
+</section>
+</div>
+<div id="hint">← → or click · F full screen</div>
+<script>
+// Icons of the slide format's set that this deck uses (line icons, 24x24).
+const ICONS = {
+  PaperPlane: '<path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/>',
+  Users: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+  Globe: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>',
+  Lock: '<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+  Activity: '<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',
+  Search: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+  Warning: '<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/>',
+}
+const deck = document.getElementById('deck')
+const slides = [...deck.children]
+let cur = -1
+
+for (const s of slides) {
+  // Format rules: pinned children listed before the first flow child sit behind the flow content,
+  // and growing children of a column flex box may shrink below their content.
+  s.classList.add('on')
+  for (const c of s.children) {
+    const st = getComputedStyle(c)
+    if (st.display === 'none') continue
+    if (st.position !== 'absolute') break
+    c.style.zIndex = -1
+  }
+  s.querySelectorAll('*').forEach(c => {
+    const p = c.parentElement, ps = getComputedStyle(p)
+    if (ps.display.includes('flex') && ps.flexDirection.startsWith('column') && parseFloat(getComputedStyle(c).flexGrow) > 0) c.style.minHeight = 0
+  })
+  s.classList.remove('on')
+  s.querySelectorAll('x-icon').forEach(i => {
+    i.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[i.getAttribute('name')] || ''}</svg>`
+  })
+  // A picture naming a clip is that clip: it plays with its slide, muted and looping, unless the picture says otherwise.
+  s.querySelectorAll('img[data-video]').forEach(img => {
+    const v = document.createElement('video')
+    v.src = img.dataset.video; v.poster = img.src; v.className = img.className
+    v.style.cssText = img.style.cssText; v.playsInline = true; v.preload = 'auto'
+    v.setAttribute('aria-label', img.alt)
+    v.muted = img.dataset.videoSound !== 'on'
+    v.loop = img.dataset.videoLoop !== 'off'
+    v.dataset.start = img.dataset.videoStart || 'slide'
+    v.addEventListener('click', e => { e.stopPropagation(); v.paused ? v.play() : v.pause() })
+    img.replaceWith(v)
+  })
+}
+
+function fit() {
+  const k = Math.min(innerWidth / 1920, innerHeight / 1080)
+  deck.style.transform = `scale(${k}) translate(-50%, -50%)`
+}
+
+// Restarting a slide's CSS animations: take the slide out of the layout and put it back.
+function restart(s) { s.classList.remove('on'); void s.offsetWidth; s.classList.add('on') }
+
+function show(n, dir = 1) {
+  if (n < 0 || n >= slides.length || n === cur) return
+  const prev = slides[cur], next = slides[n]
+  const how = prev ? (dir > 0 ? prev : next).dataset.transition : null  // a slide's transition is how it leaves
+  // Magic move: elements with the same id on both slides glide from their old place to the new one.
+  const from = {}
+  if (how === 'magic' && prev) prev.querySelectorAll('[id]').forEach(e => from[e.id] = e.getBoundingClientRect())
+  if (prev) {
+    prev.classList.remove('on', 'fade-in', 'push-in', 'push-in-back')
+    prev.querySelectorAll('video').forEach(v => v.pause())
+  }
+  next.querySelectorAll('.fragment').forEach(f => f.classList.toggle('visible', dir < 0))
+  next.classList.remove('fade-in', 'push-in', 'push-in-back')
+  restart(next)
+  if (how === 'push') next.classList.add(dir > 0 ? 'push-in' : 'push-in-back')
+  else if (how && how !== 'magic') next.classList.add('fade-in')
+  if (how === 'magic') {
+    const k = deck.getBoundingClientRect().width / 1920
+    next.querySelectorAll('[id]').forEach(e => {
+      const a = from[e.id]; if (!a) return
+      e.getAnimations().forEach(x => x.cancel())  // the move replaces the element's entrance
+      const b = e.getBoundingClientRect()
+      e.animate([{ transform: `translate(${(a.left - b.left) / k}px, ${(a.top - b.top) / k}px) scale(${a.width / b.width}, ${a.height / b.height})`, transformOrigin: '0 0' },
+                 { transform: 'none', transformOrigin: '0 0' }], { duration: 700, easing: 'cubic-bezier(.4,0,.2,1)' })
+    })
+  }
+  next.querySelectorAll('video').forEach(v => { v.currentTime = 0; if (v.dataset.start !== 'click') v.play().catch(() => {}) })
+  cur = n
+  history.replaceState(null, '', '#slide-' + next.id)
+}
+
+function forward() {
+  const s = slides[cur]
+  const f = s.querySelector('.fragment:not(.visible)')
+  if (f) return f.classList.add('visible')
+  const v = s.querySelector('video[data-start="click"]')
+  if (v && v.paused && v.currentTime === 0) return v.play()
+  show(cur + 1, 1)
+}
+function back() {
+  const s = slides[cur], shown = s.querySelectorAll('.fragment.visible')
+  if (shown.length) return shown[shown.length - 1].classList.remove('visible')
+  show(cur - 1, -1)
+}
+
+addEventListener('keydown', e => {
+  if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); forward() }
+  else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); back() }
+  else if (e.key === 'Home') show(0, -1)
+  else if (e.key === 'End') show(slides.length - 1, 1)
+  else if (e.key === 'f' || e.key === 'F') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()
+})
+addEventListener('click', e => { if (!e.target.closest('a')) forward() })
+addEventListener('resize', fit)
+setTimeout(() => document.getElementById('hint').style.opacity = 0, 4000)
+fit()
+const start = slides.findIndex(s => '#slide-' + s.id === location.hash)
+show(start < 0 ? 0 : start, 1)
+</script>
+</body>
+</html>

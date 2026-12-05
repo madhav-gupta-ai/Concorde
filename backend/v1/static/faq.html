@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questions and answers · Concorde</title><link rel="icon" href="/brand/favicon.svg"><link rel="stylesheet" href="/static/site.css"><script src="/static/concorde.js"></script></head>
+<body>
+<main>
+<h1 id="title">Questions and answers</h1>
+<p class="lead" id="lead"></p>
+<div id="out" aria-live="polite"><p class="small">Loading…</p></div>
+</main>
+<script>
+async function load() {
+  const s = await (await fetch("/v1/site")).json(), page = s.pages["/faq"], groups = [...new Set(s.faq.map(f => f.group))];
+  document.getElementById("title").textContent = page.title; document.getElementById("lead").textContent = page.lead;
+  document.getElementById("out").replaceChildren(
+    ...groups.flatMap(g => [el("h2", { class: "sect" }, g), ...s.faq.filter(f => f.group === g).map(f => el("details", { class: "card" }, el("summary", {}, el("b", {}, f.q)), el("p", {}, f.a)))]),
+    el("h2", { class: "sect" }, "Notifications, and what each one opens"),
+    ...s.notification_kinds.map(n => el("div", { class: "card" }, el("h2", {}, n.title), el("p", {}, n.text))),
+    el("p", { class: "small" }, "Not answered here? ", el("a", { href: "/about" }, "How Concorde works"), " · ", el("a", { href: "/charter" }, "The charter"), " · ", el("a", { href: "/circles" }, "Ask at a circle")));
+}
+chrome("/faq"); load();
+</script>
+</body></html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Source · Concorde</title><link rel="icon" href="/brand/favicon.svg"><link rel="stylesheet" href="/static/site.css"><script src="/static/concorde.js"></script></head>
+<body>
+<main>
+<div id="out"></div>
+</main>
+<script>
+// One reference cited by a note, or a story's fact-check: what it is, and what cites it.
+// Address: /source?story=s03&note=n05&i=1   or   /source?story=s03&fc=1
+const q = new URLSearchParams(location.search), out = document.getElementById("out");
+async function load() {
+  const site = await SITE, copy = (site && site.pages && site.pages["/source"]) || {};
+  const d = await api("/v1/stories/" + q.get("story") + "?view=public");
+  let kind, title, by, cited;
+  if (q.get("fc")) {
+    const c = d.cards.find(c => c.type === "factcheck");
+    if (!c) throw new Error("This story has no fact-check.");
+    kind = "Fact-check"; title = c.headline; by = `${c.publisher}${c.verdict ? " · verdict: " + c.verdict : ""}`; cited = null;
+  } else {
+    const n = d.notes.find(n => n.note_id === q.get("note")), s = n && n.sources[(+q.get("i") || 1) - 1];
+    if (!s) throw new Error("This reference could not be found.");
+    kind = "Source cited by a citizen note"; title = s.title; by = null; cited = n;
+  }
+  document.title = title + " · Concorde";
+  out.replaceChildren(...[
+    el("p", { class: "small" }, copy.heading || kind), el("h1", {}, title), by ? el("p", { class: "lead" }, by) : null,
+    el("p", { class: "small" }, copy.lead || "Concorde lists the reference a note relies on and what it supports. The document itself is kept by its publisher and is not hosted here."),
+    cited ? el("div", { class: "note " + cited.status }, el("div", { class: "label" }, "The note that cites it"), el("p", {}, cited.text)) : null,
+    el("h2", { style: "margin-top:24px" }, "About the story"), el("p", { class: "claim" }, d.story.claim),
+    el("p", {}, el("a", { href: "/card?text=" + encodeURIComponent(d.story.claim) }, "See everything citizens have said about this story"))].filter(Boolean));
+}
+chrome("");
+load().catch(e => out.replaceChildren(el("h1", {}, "Reference"), el("p", { class: "lead" }, e.message)));
+</script>
+</body></html>

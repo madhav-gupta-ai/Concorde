@@ -1,0 +1,28 @@
+# Builds the Android app and attaches the APK to the "android-latest" release on every push to main.
+name: Android APK
+on:
+  push:
+    branches: [main]
+    paths: ["android/**", ".github/workflows/android.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - run: chmod +x gradlew && ./gradlew --no-daemon assembleDebug
+      - run: cp app/build/outputs/apk/debug/app-debug.apk ../concorde.apk
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android-latest
+          name: Android app (latest build)
+          body: Debug-signed demo build of the Concorde Android app, built from main. Install it directly on a phone; it talks to https://concorde-app.vercel.app.
+          files: concorde.apk
+          make_latest: true

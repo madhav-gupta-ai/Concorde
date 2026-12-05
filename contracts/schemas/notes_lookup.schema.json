@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://concorde.invalid/schemas/notes_lookup.schema.json",
+  "title": "Notes lookup response",
+  "description": "Response of GET /api/notes?url=... This is all the Concorde layer knows about a post: its URL, the notes on it and the credibility signals of the source it links to. It must never carry the post's text, author or image, so no extra fields are allowed. An unknown URL is not an error: link is null and notes is empty.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["meta", "url", "link", "notes"],
+  "properties": {
+    "meta": { "$ref": "meta.schema.json" },
+    "url": { "type": "string", "description": "The URL that was asked about, unchanged." },
+    "link": { "oneOf": [{ "type": "null" }, { "$ref": "link.schema.json" }] },
+    "notes": { "type": "array", "items": { "$ref": "note.schema.json" } }
+  }
+}

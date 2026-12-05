@@ -1,0 +1,30 @@
+{
+  "notes": [
+    {
+      "note_id": "n01",
+      "story_title": "FIXTURE: flood photo said to be from this week",
+      "post_text": "FIXTURE post text: look at the flood in our streets this morning!",
+      "note_text": "FIXTURE: this photo was published in June 2016. The city's press release for this week shows different streets.",
+      "sources": [
+        {
+          "title": "FIXTURE source: city press release",
+          "url": "https://example.org/fixture/press-release"
+        }
+      ],
+      "requested": true
+    },
+    {
+      "note_id": "n02",
+      "story_title": "FIXTURE: message about a changed voting date",
+      "post_text": "FIXTURE post text: the voting date has changed, pass it on.",
+      "note_text": "FIXTURE: the voting date has not changed. The official calendar is linked below.",
+      "sources": [
+        {
+          "title": "FIXTURE source: city press release",
+          "url": "https://example.org/fixture/press-release"
+        }
+      ],
+      "requested": true
+    }
+  ]
+}

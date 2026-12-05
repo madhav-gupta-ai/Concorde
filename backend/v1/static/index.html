@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stories · Concorde</title><link rel="icon" href="/brand/favicon.svg"><link rel="stylesheet" href="/static/site.css"><script src="/static/concorde.js"></script></head>
+<body>
+<main class="timeline">
+<div class="pagehead"><h1>Stories</h1><div id="bar"></div></div>
+<section class="tops" id="tops" aria-label="Top stories" hidden>
+<div class="tops-head"><h2>Top stories</h2><div class="tops-nav"><button class="btn" id="prev" aria-label="Earlier stories" disabled></button><button class="btn" id="next" aria-label="More stories"></button></div></div>
+<div class="tops-track" id="track" role="list" tabindex="0" aria-label="Top stories, swipe sideways"></div>
+</section>
+<div class="story pinned" id="hello" hidden><span class="kind brand"><img src="/brand/concorde-symbol-on-light.svg" alt=""></span><div class="main"><div class="meta"><span>Concorde</span><span>New here?</span></div><p>People send in posts they doubt. A note is shown as agreed only when people who usually disagree both find it helpful.</p><div class="actions"><button class="btn" id="gotit">Got it</button></div></div></div>
+<div id="feed"></div>
+<p class="small" id="foot" hidden>Most stories here are the most reported ones. About one in four is picked at random from the rest, so quieter stories get rated too.</p>
+</main>
+<script>
+const PAGE = 10, f = readFilters(), feed = document.getElementById("feed");
+let all = [], shown = PAGE, bar = false;
+// The server marks each story "trending" (the most reported) or "random" (drawn from the rest). One random
+// pick follows every three trending ones. The stories the server marks "lead" (an agreed note) come first.
+function mix(items) {
+  const out = items.filter(it => it.lead), top = items.filter(it => !it.lead && it.pick === "trending"), rest = items.filter(it => it.pick !== "trending");
+  while (top.length || rest.length) { out.push(...top.splice(0, 3)); if (rest.length) out.push(rest.shift()); }
+  return out;
+}
+// The hero: ten stories as cards to swipe sideways, each with its post's picture or its words. They are the
+// most reported stories that have context: an agreed note first, then notes being rated. A story with no note
+// is never put here, so the hero is not a megaphone for it. Up to five of the ten are stories about a picture,
+// placed every other card, so the row reads like a front page. It steps aside while a filter or a search is on.
+const tops = document.getElementById("tops"), track = document.getElementById("track"), prev = document.getElementById("prev"), next = document.getElementById("next");
+prev.append(ico("back")); next.append(ico("arrow"));
+function topCard(it) {
+  const s = it.story, x = it.extra || {}, o = x.origin, [icon, hue] = KINDS[x.category] || ["globe", 7];
+  return el("a", { class: "topcard", href: "/story?id=" + s.id, role: "listitem" },
+    el("span", { class: "media" + (o && o.image ? "" : " words h" + hue) },
+      o && o.image ? el("img", { src: o.image, alt: "", loading: "lazy" }) : el("span", {}, (o && o.text) || s.claim),
+      o ? el("span", { class: "via" }, ico(o.image ? "image" : "comment", "1.5"), platformOf(o)) : null),
+    el("span", { class: "body" },
+      el("span", { class: "meta" }, el("span", {}, cap(x.category || (it.scope === "world" ? "Worldwide" : "France"))), el("time", { datetime: s.first_seen }, short(s.first_seen))),
+      el("b", {}, s.title),
+      el("span", { class: "foot" }, el("span", { class: "chip " + s.status }, s.status === "noted" && ico("check"), STATUS[s.status]), o ? el("span", {}, o.poster) : null)));
+}
+function edges() { prev.disabled = track.scrollLeft < 8; next.disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 8; }
+function slide(dir) { track.scrollBy({ left: dir * (track.firstElementChild.offsetWidth + 12) * 2, behavior: still() ? "auto" : "smooth" }); }
+prev.onclick = () => slide(-1); next.onclick = () => slide(1); track.addEventListener("scroll", edges, { passive: true });
+function drawTops() {
+  const rank = { noted: 0, under_review: 1 };
+  const ranked = all.filter(it => it.story.status in rank).sort((a, b) => rank[a.story.status] - rank[b.story.status] || b.story.reports - a.story.reports);
+  const pictured = it => !!((it.extra || {}).origin || {}).image, pics = ranked.filter(pictured).slice(0, 5), words = ranked.filter(it => !pictured(it)).slice(0, 10 - pics.length);
+  const top = words.flatMap((it, i) => (pics[i] ? [pics[i], it] : [it])), key = JSON.stringify(top.map(it => [it.story.id, it.story.status]));
+  if (key !== track.dataset.key) { track.dataset.key = key; track.replaceChildren(...top.map(topCard)); }
+  tops.hidden = !top.length || !!(f.q || f.topic || f.region || f.status || f.scope !== "all");
+  edges();
+}
+function draw() {
+  drawTops();
+  const list = all.filter(it => matches(it, f));
+  feed.replaceChildren(...(list.length ? [
+    ...list.slice(0, shown).map(it => storyCard(it, { reload: load })),
+    list.length > shown ? el("button", { class: "btn more", onclick: () => { shown += PAGE; draw(); } }, `Show more stories (${list.length - shown} left)`) : null,
+  ].filter(Boolean) : [emptyState("No story matches these filters.", "Try another place or kind, or clear the search.")]));
+  document.getElementById("foot").hidden = !list.length;
+}
+async function load() {
+  all = mix(await api("/v1/feed?scope=all&n=200"));
+  if (!bar) { bar = true; document.getElementById("bar").replaceChildren(filterBar(f, all, () => { shown = PAGE; draw(); })); }
+  draw();
+}
+const hello = document.getElementById("hello");
+hello.hidden = !!localStorage.getItem("concorde-hello");
+document.getElementById("gotit").onclick = () => { localStorage.setItem("concorde-hello", "1"); hello.hidden = true; };
+chrome("/"); load();
+</script>
+</body></html>

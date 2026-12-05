@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partner view · Concorde</title><link rel="icon" href="/brand/favicon.svg"><link rel="stylesheet" href="/static/site.css"><script src="/static/concorde.js"></script></head>
+<body>
+<main class="wide">
+<h1>Watchlist: partner view</h1>
+<p class="lead">Every story with its report count, signals and status, for the published list of partner readers. Story-level counts only; nothing about who reported. <a href="/partners.csv">Download CSV</a></p>
+<p class="stats" id="stats"></p>
+<h2>High risk now</h2>
+<p class="small">Stories first seen less than 72 hours ago with many reports for their age: 500 or more in 24 hours is high risk, 150 or more is elevated. A voting-procedure or impersonation signal raises the level.</p>
+<div id="alerts"></div>
+<h2 style="margin-top:22px">All stories</h2>
+<div class="tabs" id="filters"></div>
+<table><thead><tr><th>Story</th><th>Status</th><th>First seen (UTC)</th><th>Reports</th><th>Last week</th><th>Burst</th><th>Signals</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="small">Sorted by burst, then by reports. Burst: reports in the last six hours against the story's rate over the week before; the red bar is the current six hours. The list refreshes every five seconds.</p>
+</main>
+<script>
+const FILTERS = [["all", "All"], ["signal", "With a signal"], ["no_note", "No note yet"], ["no_agreement", "No agreement"]];
+let filter = "all", sparks = {};
+function filters() { document.getElementById("filters").replaceChildren(...FILTERS.map(([k, l]) => el("button", { class: k === filter ? "on" : "", onclick: () => { filter = k; filters(); load(); } }, l))); }
+async function load() {
+  let list = await api("/v1/stories?view=partners");
+  if (filter === "signal") list = list.filter(s => s.signals.impersonation || s.signals.copy_paste || s.signals.voting || s.signals.burst >= 2);
+  if (filter === "no_note" || filter === "no_agreement") list = list.filter(s => s.status === filter);
+  document.getElementById("rows").replaceChildren(...list.map(s => { const cell = el("td", { id: "sp-" + s.id }); if (sparks[s.id]) cell.append(spark(sparks[s.id])); return el("tr", {},
+    el("td", {}, el("a", { href: "/story?view=partners&id=" + s.id }, el("b", {}, s.title)), el("div", { class: "small" }, s.id + " · " + s.claim)), el("td", {}, STATUS[s.status]),
+    el("td", {}, s.first_seen.replace("T", " ").slice(0, 16)), el("td", { class: "num" }, s.reports), cell, el("td", { class: "num" }, s.signals.burst.toFixed(1)),
+    el("td", {}, Object.entries(SIGNALS).filter(([k]) => s.signals[k]).map(([, label]) => el("span", { class: "chip signal" }, label)), s.signals.burst >= 2 ? el("span", { class: "chip signal" }, "burst") : null)); }));
+  return list;
+}
+async function loadSparks() { for (const s of await api("/v1/stories?view=partners")) { sparks[s.id] = (await api("/v1/stories/" + s.id)).timeline; } load(); }
+async function loadAlerts() { const list = await api("/v1/alerts"); document.getElementById("alerts").replaceChildren(...(list.length ? [...alertCards(list.slice(0, 6)), list.length > 6 ? el("p", { class: "small" }, `and ${list.length - 6} more at elevated or high risk`) : null].filter(Boolean) : [el("p", { class: "small" }, "No story is high risk right now.")])); statsLine(document.getElementById("stats")); }
+chrome(""); filters(); every(5, load); every(30, loadSparks); every(5, loadAlerts);
+</script>
+</body></html>

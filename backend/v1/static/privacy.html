@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What an observer sees · Concorde</title><link rel="icon" href="/brand/favicon.svg"><link rel="stylesheet" href="/static/site.css"><script src="/static/concorde.js"></script></head>
+<body>
+<main class="wide">
+<h1>What an observer sees</h1>
+<p class="lead">Everything the counting side receives for each rating, newest last. Engine: <b id="engine"></b></p>
+<pre class="log" id="log"></pre>
+</main>
+<script>
+chrome("");
+every(2, async () => { const r = await (await fetch("/v1/privacy-log?n=60")).json();
+  document.getElementById("engine").textContent = r.engine; document.getElementById("log").textContent = r.lines.join("\n") || "No rating received yet."; });
+</script>
+</body></html>

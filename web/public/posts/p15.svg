@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<rect width="600" height="600" fill="#3d348b"/>
+<text x="48" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="150" fill="#f7f7ff" opacity="0.25">“</text>
+<text font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#f7f7ff">
+<tspan x="56" y="262">Harrow town hall has</tspan>
+<tspan x="56" y="308">extended its registration</tspan>
+<tspan x="56" y="354">desk hours to 20:00 for</tspan>
+<tspan x="56" y="400">the rest of the week.</tspan>
+</text>
+</svg>

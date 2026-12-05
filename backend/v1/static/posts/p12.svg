@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<rect width="600" height="600" fill="#14213d"/>
+<polygon points="600,0 600,260 330,0" fill="#d62828"/>
+<polygon points="0,600 0,470 210,600" fill="#d62828" opacity="0.85"/>
+<circle cx="505" cy="92" r="46" fill="none" stroke="#ffffff" stroke-width="8"/><circle cx="505" cy="92" r="20" fill="#ffffff"/>
+<text text-anchor="start" font-size="44" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Black', sans-serif" fill="#ffffff"><tspan x="50" y="251">UNDER THIS GOVERNMENT,</tspan><tspan x="50" y="301">UNEMPLOYMENT IN THE</tspan><tspan x="50" y="351">NORTHERN PROVINCES HAS</tspan><tspan x="50" y="401">DOUBLED IN TWO YEARS.</tspan></text>
+<rect x="50" y="514" width="80" height="8" fill="#ffffff"/><text text-anchor="end" font-size="24" font-family="'Arial Black', 'Segoe UI Black', Impact, sans-serif" fill="#ffffff" letter-spacing="1"><tspan x="560" y="560">NATIONAL RENEWAL FRONT</tspan></text>
+</svg>

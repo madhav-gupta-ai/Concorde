@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<rect width="600" height="600" fill="#f2e8cf"/>
+<text x="48" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="150" fill="#3a2e1f" opacity="0.25">“</text>
+<text font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#3a2e1f">
+<tspan x="56" y="262">A photo going around</tspan>
+<tspan x="56" y="308">claims to show ballot</tspan>
+<tspan x="56" y="354">boxes dumped in the Harrow</tspan>
+<tspan x="56" y="400">canal. Look closely.</tspan>
+</text>
+</svg>

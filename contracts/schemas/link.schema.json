@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://concorde.invalid/schemas/link.schema.json",
+  "title": "Linked source",
+  "description": "The source a post links to, with its credibility signals.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["domain", "title", "signals"],
+  "properties": {
+    "domain": { "type": "string" },
+    "title": { "type": "string" },
+    "signals": { "type": "array", "items": { "$ref": "credibility_signal.schema.json" } }
+  }
+}

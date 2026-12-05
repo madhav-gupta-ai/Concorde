@@ -1,0 +1,20 @@
+# What the Vercel deployment uploads: the server, its pages, the dataset, the brand files, the share page,
+# the extension's scripts it loads, and public/ (the pitch deck, served by Vercel's CDN). Nothing else.
+/*
+!/vercel_app.py
+!/pyproject.toml
+!/vercel.json
+!/backend
+!/brand
+!/data
+!/share
+!/extension
+!/public
+/backend/app
+/backend/tests
+/backend/fixtures
+/backend/v1/concorde.db*
+/data/private
+/extension/demo-posts
+/extension/test
+__pycache__

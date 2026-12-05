@@ -1,0 +1,429 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{assumption}{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\E}{\mathbb{E}}
+\renewcommand{\P}{\mathbb{P}}
+\newcommand{\N}{\mathcal{N}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\View}{\mathrm{View}_{\cA}}
+\newcommand{\Bin}{\mathrm{Bin}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+
+\title{A multi-round, vector-valued extension of the complete-graph summation theorem
+of ``Privacy Amplification by Decentralization''\\[4pt]
+\large Working note, not peer reviewed}
+\author{Concorde team (Adopt AI hackathon, Paris, December 2026)}
+\date{2 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We use the random-walk summation protocol of Cyffers and Bellet \cite{cb22} on the complete graph as a building
+block for training a small matrix-factorisation model. Their Theorem~3 does not cover our use directly: our
+contributions are vectors, the sum is released at the end of every round, the next round depends on that release,
+and we need a guarantee against a coalition. This note states and proves a guarantee for that setting.
+Conditionally on the walk, the view of a coalition is a Gaussian mechanism whose parameter is given by a simple
+statistic $R$ of the walk; unconditionally, $\delta(\varepsilon)$ is the expectation of the Gaussian
+$\delta$ over the law of $R$. The proof uses only the Gaussian mechanism, adaptive composition of Gaussian
+differential privacy, and the independence of the walk from the data. It needs no convexity. The bound holds
+even if the walk is public, and for that adversary it is tight. It does \emph{not} exploit the secrecy of the
+walk, which is the main thing we would like an expert opinion on (Section~\ref{sec:open}).
+
+\medskip\noindent
+\emph{Disclosure.} The statement was derived, and this note drafted, with the help of language models.
+It has not been checked by an expert. We would be grateful for any correction.
+\end{abstract}
+
+\section{Setting}
+
+\paragraph{Users and data.}
+There are $n$ users $V=\{1,\dots,n\}$. User $v$ holds private data $D_v$; $D=(D_v)_{v\in V}$.
+For $u\in V$ we write $D\sim_u D'$ if $D$ and $D'$ differ only in the data of user $u$
+(replacement neighbouring).
+
+\paragraph{Protocol.}
+Fix the dimension $d$, the number of rounds $K$, the number of steps per round $T$, a clipping bound $C>0$ and
+a noise level $\sigma>0$. Let $\theta_0$ be public initial parameters. A \emph{walk} is an array
+$W=(w_{k,t})_{1\le k\le K,\,1\le t\le T}$ with $w_{k,t}\in V$: the user holding the token at step $t$ of
+round $k$. For $k=1,\dots,K$:
+\begin{enumerate}
+  \item Each user $v$ computes a contribution
+        \[
+          g_v^k \;=\; G_v^k\bigl(D_v,\ \theta_0,\dots,\theta_{k-1},\ \omega_v\bigr)\in\R^d,
+          \qquad \norm{g_v^k}_2\le C,
+        \]
+        where $\omega_v$ is private randomness of user $v$ and $G_v^k$ is a fixed measurable map.
+        The contribution is computed once and is the same at every visit of $v$ in round $k$.
+  \item The token starts at $\tau_{k,0}=0$. For $t=1,\dots,T$, user $w_{k,t}$ receives $\tau_{k,t-1}$ and sends
+        \[
+          \tau_{k,t} \;=\; \tau_{k,t-1} + g_{w_{k,t}}^k + Z_{k,t},
+          \qquad Z_{k,t}\sim\N(0,\sigma^2 I_d),
+        \]
+        with fresh noise $Z_{k,t}$ at every step, also when the same user is visited again.
+  \item The sum $S_k=\tau_{k,T}$ is released publicly and $\theta_k=U_k(\theta_0,\dots,\theta_{k-1},S_k)$
+        for a fixed public map $U_k$.
+\end{enumerate}
+
+\begin{assumption}\label{ass}
+\begin{enumerate}
+  \item[(A1)] The walk $W$, the private randomness $(\omega_v)_{v\in V}$ and the noises $(Z_{k,t})$ are mutually
+        independent, the $Z_{k,t}$ are i.i.d., and the joint law of all three does not depend on the data $D$.
+        The law of $W$ is otherwise arbitrary.
+  \item[(A2)] Contributions have the form in step~1: they depend on the user's own data, own randomness and the
+        \emph{released} parameters only. In particular they do not depend on token values or on the walk.
+  \item[(A3)] The update $U_k$ depends on the data only through $S_k$. (For instance, it may not normalise by
+        the true number of ratings of an item.)
+  \item[(A4)] All users follow the protocol (honest but curious). $K$, $T$, $C$, $\sigma$ are fixed in advance.
+\end{enumerate}
+\end{assumption}
+
+The setting of \cite{cb22}, Section~4 (complete graph, the holder forwards the token to a uniformly random
+user) is the case where the $w_{k,t}$ are i.i.d.\ uniform on $V$; we treat it in Section~\ref{sec:uniform}.
+
+\paragraph{Adversary.}
+Let $\cA\subset V$ be a coalition of $m=|\cA|$ users and $u\notin\cA$ the user to protect. The case
+$m=0$ is an outsider who only sees the releases. For round $k$ let $I_k=\{t: w_{k,t}\in\cA\}$.
+We give the coalition the following view:
+\[
+  \View \;=\; \Bigl( W,\ (D_v,\omega_v)_{v\in\cA},\ (Z_{k,t})_{k,\,t\in I_k},\
+                     (\tau_{k,t-1},\tau_{k,t})_{k,\,t\in I_k},\ (S_k)_{k\le K} \Bigr).
+\]
+Note that the \emph{whole walk} is part of the view. In \cite{cb22} a user does not learn who held the token
+before or after them; our adversary is therefore stronger, and by post-processing every guarantee below also
+holds when the walk is hidden.
+
+\begin{definition}[network DP against a coalition]\label{def:ndp}
+The protocol is $(\varepsilon,\delta)$-network DP against $\cA$ if for every $u\notin\cA$, every pair
+$D\sim_u D'$ and every measurable set $E$,
+\[
+  \P\bigl(\View(D)\in E\bigr)\;\le\; e^{\varepsilon}\,\P\bigl(\View(D')\in E\bigr)+\delta .
+\]
+\end{definition}
+For $m=1$ and without the walk in the view this is the definition of \cite{cb22}, with the released sums
+added to the view.
+
+\section{Blocks and the statistic $R$}
+
+Fix a walk $W$, a coalition $\cA$ and a user $u\notin\cA$. In each round $k$, a \emph{block} is a maximal run of
+consecutive steps $\{s+1,\dots,e\}$ of round $k$ none of which is held by a member of $\cA$. Let $\cB(W)$ be the
+set of all blocks of all rounds. For a block $b=(k,s,e)$ define
+\[
+  \ell_b = e-s \ \ge 1 \quad\text{(length)},\qquad
+  a_b = \#\{t\in\{s+1,\dots,e\}: w_{k,t}=u\}\quad\text{(visits of $u$)},
+\]
+and
+\begin{equation}\label{eq:R}
+  R(W) \;=\; \sum_{b\in\cB(W)} \frac{a_b^{2}}{\ell_b}.
+\end{equation}
+If $m=0$ every round is a single block of length $T$.
+
+For $\varepsilon\ge 0$ and $\mu> 0$ let
+\begin{equation}\label{eq:Delta}
+  \Delta(\varepsilon;\mu) \;=\; \Phi\!\Bigl(-\frac{\varepsilon}{\mu}+\frac{\mu}{2}\Bigr)
+      - e^{\varepsilon}\,\Phi\!\Bigl(-\frac{\varepsilon}{\mu}-\frac{\mu}{2}\Bigr),
+  \qquad \Delta(\varepsilon;0)=0,
+\end{equation}
+where $\Phi$ is the standard normal distribution function. This is the exact $\delta$ of a Gaussian mechanism
+with sensitivity-to-noise ratio $\mu$ \cite{bw18}; it is non-decreasing in $\mu$.
+
+\section{Main result}
+
+\begin{theorem}\label{thm:main}
+Under Assumption~\ref{ass}, let $\cA\subset V$, $u\notin\cA$ and $D\sim_u D'$.
+\begin{enumerate}
+  \item[(i)] Conditionally on $W$, the view of $\cA$ is $\mu(W)$-Gaussian differentially private
+        \cite{drs22} with
+        \[
+          \mu(W) \;=\; \frac{2C}{\sigma}\sqrt{R(W)} .
+        \]
+  \item[(ii)] For every $\varepsilon\ge 0$ the protocol is $(\varepsilon,\delta(\varepsilon))$-network DP against
+        $\cA$ with
+        \begin{equation}\label{eq:delta}
+          \delta(\varepsilon) \;=\; \E_{W}\Bigl[\Delta\Bigl(\varepsilon;\ \frac{2C}{\sigma}\sqrt{R(W)}\Bigr)\Bigr].
+        \end{equation}
+\end{enumerate}
+\end{theorem}
+
+No convexity, smoothness or Lipschitz assumption on the underlying learning problem is used; the only
+property of the contributions that enters is $\norm{g_v^k}_2\le C$ together with (A2).
+
+\subsection{Proof}
+
+Throughout, fix $\cA$, $u\notin\cA$ and $D\sim_u D'$. Let
+\[
+  \Xi \;=\; \bigl(W,\ (\omega_v)_{v\in V},\ (Z_{k,t})_{k,\,t\in I_k}\bigr)
+\]
+collect the walk, all private randomness and the noises drawn by coalition members. By (A1) the law of
+$\Xi$ is the same under $D$ and $D'$, and conditionally on $\Xi$ the remaining noises
+$(Z_{k,t})_{k,\,t\notin I_k}$ are still i.i.d.\ $\N(0,\sigma^2 I_d)$.
+
+For a block $b=(k,s,e)$ let $Y_b=\tau_{k,e}-\tau_{k,s}$ be the increment of the token over the block.
+Order the blocks by round and, within a round, by starting step; write $Y_{<b}$ for the increments of the
+blocks before $b$.
+
+\begin{lemma}[reduction of the view]\label{lem:view}
+Given $\Xi$ and $(D_v)_{v\in\cA}$, the view $\View$ and the family $(Y_b)_{b\in\cB(W)}$ are deterministic
+functions of each other. Moreover, for every $k$, $(\theta_0,\dots,\theta_{k-1})$ is a deterministic function
+of $\Xi$, $(D_v)_{v\in\cA}$ and the increments of the blocks of rounds $1,\dots,k-1$.
+\end{lemma}
+
+\begin{proof}
+\emph{View $\Rightarrow$ increments.} The endpoints $s$ and $e$ of a block are either $0$, or $T$, or adjacent
+to a step held by a coalition member. In the first case $\tau_{k,0}=0$ is known, in the second
+$\tau_{k,T}=S_k$ is released, in the third the value is a token value received or sent by a member.
+So $Y_b$ is a difference of two components of the view.
+
+\emph{Increments $\Rightarrow$ view,} by induction on $k$. Suppose $\theta_0,\dots,\theta_{k-1}$ are known.
+For a step $t\in I_k$ the increment $\tau_{k,t}-\tau_{k,t-1}=g^k_{w_{k,t}}+Z_{k,t}$ is determined by
+$D_{w_{k,t}}$, $\omega_{w_{k,t}}$, $\theta_0,\dots,\theta_{k-1}$ (by (A2)) and $Z_{k,t}$, all of which are in
+$\Xi$, in $(D_v)_{v\in\cA}$, or known by induction. Round $k$ is a concatenation of blocks and coalition steps,
+so all token values at block endpoints, in particular those received and sent by members and $S_k=\tau_{k,T}$,
+are cumulative sums of block increments and coalition increments. Finally
+$\theta_k=U_k(\theta_0,\dots,\theta_{k-1},S_k)$ by (A3). The remaining components of the view are in $\Xi$ or
+in $(D_v)_{v\in\cA}$.
+\end{proof}
+
+Since $D_v=D'_v$ for $v\in\cA$, Lemma~\ref{lem:view} and the post-processing property show that it suffices to
+compare, conditionally on $\Xi=\xi$, the laws of $(Y_b)_{b}$ under $D$ and under $D'$.
+
+\begin{lemma}[one block is a Gaussian mechanism]\label{lem:block}
+Fix $\Xi=\xi$. For every block $b=(k,s,e)$ and every dataset $\tilde D\in\{D,D'\}$,
+\[
+  Y_b \;=\; M_b(\tilde D;\,Y_{<b}) + N_b ,
+\]
+where $N_b=\sum_{t=s+1}^{e}Z_{k,t}\sim\N(0,\ell_b\sigma^2 I_d)$ is independent of $Y_{<b}$, and
+\[
+  M_b(\tilde D;\,y_{<b}) \;=\; \sum_{t=s+1}^{e} G^k_{w_{k,t}}\bigl(\tilde D_{w_{k,t}},\theta_0,\dots,\theta_{k-1},
+   \omega_{w_{k,t}}\bigr),
+\]
+with $\theta_0,\dots,\theta_{k-1}$ the function of $(\xi,(D_v)_{v\in\cA},y_{<b})$ given by
+Lemma~\ref{lem:view}. For every fixed $y_{<b}$,
+\begin{equation}\label{eq:sens}
+  \norm{M_b(D;\,y_{<b})-M_b(D';\,y_{<b})}_2 \;\le\; 2C\,a_b .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The decomposition is the definition of the protocol summed over the steps of the block; all holders in a block
+are outside $\cA$. The noise $N_b$ is a sum of $\ell_b$ i.i.d.\ $\N(0,\sigma^2I_d)$ variables attached to
+steps of block $b$; the increments $Y_{<b}$ are functions of $\xi$, the data and noises attached to steps of
+earlier blocks. Distinct blocks have disjoint steps, so $N_b$ is independent of $Y_{<b}$.
+By Lemma~\ref{lem:view} the released parameters entering round $k$ depend only on blocks of earlier rounds,
+which precede $b$ in the order, so $M_b$ is well defined as a function of $y_{<b}$.
+For \eqref{eq:sens}: with $y_{<b}$ and $\xi$ fixed, the parameters $\theta_0,\dots,\theta_{k-1}$ are the same
+under $D$ and $D'$. Every term with $w_{k,t}\neq u$ is then identical under $D$ and $D'$ because
+$D_{w_{k,t}}=D'_{w_{k,t}}$. The $a_b$ terms with $w_{k,t}=u$ are all equal to the single vector
+$g_u^k$ (resp.\ ${g'_u}^{k}$), and $\norm{g_u^k-{g'_u}^k}_2\le 2C$.
+\end{proof}
+
+\begin{lemma}[composition]\label{lem:comp}
+Conditionally on $\Xi=\xi$, the map $\tilde D\mapsto (Y_b)_{b\in\cB(W)}$ is $\mu$-GDP with respect to
+$D\sim_u D'$, with $\mu=\frac{2C}{\sigma}\sqrt{R(W)}$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:block}, for every fixed prefix $y_{<b}$ the map $\tilde D\mapsto M_b(\tilde D;y_{<b})+N_b$ is
+a Gaussian mechanism in $\R^d$ with $\ell_2$-sensitivity at most $2Ca_b$ and noise $\N(0,\ell_b\sigma^2I_d)$,
+hence $\mu_b$-GDP with $\mu_b=2Ca_b/(\sigma\sqrt{\ell_b})$ (Gaussian mechanism, \cite[Section~2]{drs22}).
+The numbers $\mu_b$ depend on $W$ only, not on the outputs. The adaptive composition theorem for GDP
+\cite[Section~3]{drs22} applies to mechanisms that take the previous outputs as an additional input and are
+$\mu_b$-GDP for every value of that input, and gives that the composition is
+$\sqrt{\sum_b\mu_b^2}$-GDP. Finally $\sum_b\mu_b^2=\frac{4C^2}{\sigma^2}\sum_b a_b^2/\ell_b$.
+\end{proof}
+
+\begin{lemma}[mixing over the conditioning]\label{lem:mix}
+Let $\Xi$ have the same law under both datasets and let, for each value $\xi$, the conditional laws
+$P_\xi,Q_\xi$ of an observation $O$ satisfy $P_\xi(E)\le e^{\varepsilon}Q_\xi(E)+\delta_\xi$ for all measurable
+$E$. Then the joint laws of $(\Xi,O)$ satisfy the same inequality with $\delta=\E[\delta_\Xi]$.
+\end{lemma}
+
+\begin{proof}
+For a measurable set $E$ of pairs, with sections $E_\xi=\{o:(\xi,o)\in E\}$,
+\[
+  \P_D\bigl((\Xi,O)\in E\bigr)=\E\bigl[P_\Xi(E_\Xi)\bigr]
+  \le \E\bigl[e^{\varepsilon}Q_\Xi(E_\Xi)+\delta_\Xi\bigr]
+  = e^{\varepsilon}\,\P_{D'}\bigl((\Xi,O)\in E\bigr)+\E[\delta_\Xi].\qedhere
+\]
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+By Lemma~\ref{lem:comp}, conditionally on $\Xi=\xi$ the increments are $\mu(W)$-GDP. A $\mu$-GDP mechanism is
+$(\varepsilon,\Delta(\varepsilon;\mu))$-DP for every $\varepsilon\ge 0$ \cite{drs22,bw18}. By
+Lemma~\ref{lem:view} and post-processing the same holds for $\View$ conditionally on $\Xi=\xi$.
+Since $\mu(W)$ depends on $\xi$ through $W$ only, integrating over the other components of $\Xi$ with
+Lemma~\ref{lem:mix} (trade-off functions being preserved in the same way) gives (i), and integrating over all
+of $\Xi$ gives (ii). The view contains $W$ and the coalition's part of $\Xi$; the honest users' randomness is
+integrated out, which is again post-processing.
+\end{proof}
+
+\subsection{Tightness for the walk-observing adversary}
+
+\begin{proposition}\label{prop:tight}
+The function $\delta(\varepsilon)$ in \eqref{eq:delta} cannot be improved in general for the adversary of
+Section~1: there is an instance of the protocol and a pair $D\sim_u D'$ for which, for every
+$\varepsilon\ge 0$,
+$\sup_E\bigl[\P(\View(D)\in E)-e^{\varepsilon}\P(\View(D')\in E)\bigr]=\delta(\varepsilon)$.
+\end{proposition}
+
+\begin{proof}
+Take $g_u^k=C e_1$ under $D$ and $g_u^k=-Ce_1$ under $D'$ for all $k$, $g_v^k=0$ for $v\ne u$, and
+$\theta_k=\theta_0$. Conditionally on $W$, the increments are independent with
+$Y_b\sim\N(\pm a_bCe_1,\ell_b\sigma^2I_d)$. This pair of product Gaussians is equivalent, by a linear
+sufficient statistic, to $\N(0,1)$ versus $\N(\mu(W),1)$, whose hockey-stick divergence at level
+$e^\varepsilon$ is exactly $\Delta(\varepsilon;\mu(W))$ \cite{bw18}. Since $W$ is observed and has the same
+law under $D$ and $D'$, the optimal test can be chosen separately for each value of $W$, so the supremum
+equals $\E_W[\Delta(\varepsilon;\mu(W))]$.
+\end{proof}
+
+\section{The uniform walk on the complete graph}\label{sec:uniform}
+
+Let now the $w_{k,t}$ be i.i.d.\ uniform on $V$, as in \cite{cb22}. Write $q=m/n$ and $p=1/(n-m)$.
+The rounds are i.i.d., so $R=\sum_{k=1}^{K}R_k$ with i.i.d.\ $R_k$. In a round, each step is held by the
+coalition with probability $q$ independently; conditionally on the block structure, $a_b\sim\Bin(\ell_b,p)$
+independently over blocks.
+
+\begin{proposition}[mean of $R$]\label{prop:mean}
+For the uniform walk,
+\[
+  \E[R] \;=\; K\Bigl[\,p(1-p)(1-q)\bigl(1+(T-1)q\bigr) + p^{2}\,T(1-q)\Bigr].
+\]
+\end{proposition}
+
+\begin{proof}
+Given $\ell_b$, $\E[a_b^2/\ell_b]=p(1-p)+\ell_b p^2$. Summing over the blocks of one round,
+$\E[R_k]=p(1-p)\,\E[\#\text{blocks}]+p^2\,\E[\sum_b\ell_b]$. The total length $\sum_b\ell_b$ is the number of
+non-coalition steps, with mean $T(1-q)$. A block starts at step $1$ if that step is not held by the coalition,
+and at step $t\ge 2$ if step $t-1$ is held by the coalition and step $t$ is not; hence
+$\E[\#\text{blocks}]=(1-q)+(T-1)q(1-q)$.
+\end{proof}
+
+\paragraph{Special cases.}
+\begin{itemize}
+  \item \emph{Outsider} ($m=0$): $R=\frac1T\sum_{k}a_k^2$ with $a_k\sim\Bin(T,1/n)$ i.i.d., and
+        $\E[R]=K\bigl(\tfrac1n-\tfrac1{n^2}+\tfrac{T}{n^2}\bigr)$; for $T=n$ this is about $2K/n$.
+  \item \emph{One participant} ($m=1$, $T=n$): $\E[R]\approx 3K/n$.
+  \item \emph{Everybody else colludes} ($m=n-1$): every block consists of visits of $u$ only, so
+        $a_b=\ell_b$ and $R$ is the total number of visits of $u$, $R\sim\Bin(KT,1/n)$. This is exactly
+        local DP composed over the visits. Compared with it, $\E[R]$ for one participant is smaller by a
+        factor of about $3/n$ at $T=n$, i.e.\ the typical GDP parameter is smaller by about $\sqrt{3/n}$,
+        the same order as the amplification in \cite[Theorem~3]{cb22}.
+  \item \emph{Deterministic schedules.} Theorem~\ref{thm:main} allows any data-independent walk. If every user
+        is visited exactly once per round in an order independent of the data ($T=n$), then $a_b\le 1$, and for
+        an outsider $R=K/n$ deterministically, which is the central Gaussian mechanism composed $K$ times.
+\end{itemize}
+
+\begin{remark}[a floor on $\delta$]\label{rem:floor}
+$\E[R]$ does not determine $\delta(\varepsilon)$: the upper tail of $R$ matters. For $m\ge 1$ consider the event
+that in some round $u$ holds the token between two coalition steps. Then some block has $a_b=\ell_b=1$,
+$R\ge 1$, and since $\Delta$ is non-decreasing in $\mu$, on this event the conditional guarantee is no better
+than the local one, $\Delta(\varepsilon;2C/\sigma)$. For the uniform walk this event has probability at most,
+and for small values approximately, $KTm^2/n^3$ (that is, $Km^2/n^2$ at $T=n$). So for fixed $\sigma$ the
+function $\delta(\varepsilon)$ cannot fall much below $(Km^2/n^2)\,\Delta(\varepsilon;2C/\sigma)$, and by
+Proposition~\ref{prop:tight} this is a property of the walk-observing adversary, not of the proof.
+\end{remark}
+
+\paragraph{Numerical values.}
+We compute the law of $R$ on a grid (characteristic functions and FFT, no Monte Carlo) and evaluate
+\eqref{eq:delta}. The numbers below are accurate to the digits shown as far as we can tell, but they are not
+interval-certified upper bounds. Parameters: $n=2000$, $T=n$, $K=150$, $C=3$, $\delta=10^{-6}$.
+
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+ & & \multicolumn{4}{c}{$\varepsilon$ at $\delta=10^{-6}$}\\
+\cmidrule(l){3-6}
+adversary & $\E[R]$ & $\sigma=1$ & $\sigma=2$ & $\sigma=4$ & $\sigma=8$\\
+\midrule
+all others collude (local DP), $m=n-1$ & 150.00 & 3878.90 & 1014.31 & 286.25 & 91.11\\
+coalition of $m=10$                    & 0.8996 & 68.97 & 23.34 & 9.09 & 3.88\\
+one participant, $m=1$                 & 0.2249 & 37.22 & 12.71 & 4.77 & 1.94\\
+outsider, $m=0$                        & 0.1500 & 14.24 & 6.14 & 2.79 & 1.30\\
+outsider, one visit per round          & 0.0750 & 8.69 & 3.91 & 1.82 & 0.86\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In our simulated task, $\sigma=2$ is roughly the largest noise at which the decisions of the trained model
+still agree with the noise-free ones on $95\%$ of the items at this $n$. So at $n=2000$ the guarantee is valid
+but weak; we do not claim otherwise.
+
+\section{Application: a bridging model for community notes}
+
+The model predicts whether user $v$ rates note $j$ as helpful by
+$\hat r_{vj}=\mu+i_v+i_j+f_vf_j$, the one-factor matrix factorisation used by Community Notes \cite{birdwatch}.
+The note parameters $(\mu,(i_j,f_j)_j)$ are public and play the role of $\theta$; the user parameters
+$(i_v,f_v)$ never leave the device. In round $k$ user $v$ refits $(i_v,f_v)$ to $\theta_{k-1}$ on their own
+ratings, forms the vector of their rating errors (the error in the $i_j$ slot and the error times $f_v$ in the
+$f_j$ slot of each rated note, one slot for $\mu$; $d=2N+1$ for $N$ notes), and clips it to norm $C$.
+This is of the form (A2): the user state is a function of own data and released parameters. Which notes a user
+rated is part of $D_v$ and is covered, because noise is added to all $d$ coordinates.
+The joint loss is not convex in (user, note) parameters, which is why we do not use the optimisation result
+\cite[Theorem~4]{cb22} and rely on Theorem~\ref{thm:main} for privacy and on simulation for accuracy.
+
+\section{Relation to Theorem~3 of \cite{cb22}, limits, and questions}\label{sec:open}
+
+\paragraph{Differences, as we read Theorem~3.}
+Theorem~3 of \cite{cb22} treats one run of $T$ steps with scalar contributions, a single curious user who does
+not know the identity of the other holders, a local $\varepsilon<1$, and it is proved by amplification by
+subsampling and advanced composition. Theorem~\ref{thm:main} handles vectors (through $\ell_2$ clipping), the
+release of the sum after each round, $K$ adaptive rounds, coalitions, and any $\sigma$; it gives an exact
+expression rather than an order of magnitude. The price is that it does not use the secrecy of the walk at all.
+
+\paragraph{Not covered.}
+\begin{itemize}
+  \item \emph{Hidden walk.} When the adversary does not see who held the token, short blocks should enjoy
+        additional amplification by subsampling \cite{bbg18}. We can do this for a single block, but we do not
+        have a composition over blocks and rounds: block lengths are observed, and the same vector $g_u^k$ is
+        reused within a round. By Remark~\ref{rem:floor} this is exactly where our bound is weak.
+  \item \emph{Malicious users}, false ratings, Sybil accounts, a coalition that controls the routing, noise that
+        is reused across visits, and data-dependent $K$, $T$ or routing.
+  \item \emph{Accuracy.} Nothing is proved about the quality of the learned parameters.
+  \item \emph{Add/remove neighbouring.} We use replacement, hence the factor $2C$.
+\end{itemize}
+
+\paragraph{Questions to the authors.}
+\begin{enumerate}
+  \item Is the argument correct, and is the result already known or implied by existing work? We are aware of
+        \cite{muffliato,relay}, which analyse gossip and random-walk algorithms with R\'enyi DP on general
+        graphs, but have not compared the bounds in detail.
+  \item Is there a clean way to compose the hidden-walk amplification over blocks and rounds in this setting?
+  \item For a small network (a few thousand users), would you prefer a once-per-round random-order schedule to
+        the uniform walk? Under Theorem~\ref{thm:main} it removes the tail of Remark~\ref{rem:floor} for an
+        outsider, but a participant then learns more about positions.
+\end{enumerate}
+
+\begin{thebibliography}{9}
+\bibitem{cb22} E.~Cyffers and A.~Bellet. Privacy amplification by decentralization. \emph{AISTATS}, 2022.
+\bibitem{drs22} J.~Dong, A.~Roth and W.~J.~Su. Gaussian differential privacy.
+  \emph{Journal of the Royal Statistical Society: Series B}, 84(1):3--37, 2022.
+\bibitem{bw18} B.~Balle and Y.-X.~Wang. Improving the Gaussian mechanism for differential privacy:
+  analytical calibration and optimal denoising. \emph{ICML}, 2018.
+\bibitem{bbg18} B.~Balle, G.~Barthe and M.~Gaboardi. Privacy amplification by subsampling: tight analyses via
+  couplings and divergences. \emph{NeurIPS}, 2018.
+\bibitem{muffliato} E.~Cyffers, M.~Even, A.~Bellet and L.~Massouli\'e. Muffliato: peer-to-peer privacy
+  amplification for decentralized optimization and averaging. \emph{NeurIPS}, 2022.
+\bibitem{relay} E.~Cyffers, A.~Bellet and J.~Upadhyay. Differentially private decentralized optimization with
+  relay communication. \emph{ICML}, 2024.
+\bibitem{birdwatch} S.~Wojcik et al. Birdwatch: crowd wisdom and bridging algorithms can inform understanding
+  and reduce the spread of misinformation. arXiv:2210.15723, 2022.
+\end{thebibliography}
+
+\end{document}

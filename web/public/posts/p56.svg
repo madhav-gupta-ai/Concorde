@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<rect width="600" height="600" fill="#f7f8fa"/>
+<rect width="600" height="118" fill="#e76f51"/>
+<circle cx="70" cy="59" r="34" fill="none" stroke="#ffffff" stroke-width="4"/><circle cx="70" cy="59" r="24" fill="#ffffff" opacity="0.92"/>
+<polygon points="70,43 75,54 87,55 78,63 81,75 70,68 59,75 62,63 53,55 65,54" fill="#e76f51"/>
+<text text-anchor="start" font-size="34" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" fill="#ffffff"><tspan x="124" y="70">Verdane Met Office</tspan></text>
+<text text-anchor="start" font-size="15" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" fill="#e76f51" letter-spacing="2"><tspan x="44" y="166">OFFICIAL NOTICE</tspan></text>
+<text text-anchor="start" font-size="34" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" fill="#1c2430"><tspan x="44" y="218">⚠️ Orange wind warning for</tspan><tspan x="44" y="262">the Verdane coast from 18:00</tspan><tspan x="44" y="306">today. Gusts up to 110 km/h.</tspan><tspan x="44" y="350">Secure loose objects and stay</tspan><tspan x="44" y="394">away from the sea front.</tspan></text>
+<text x="520" y="536" font-size="70" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" >🌬️</text>
+<rect y="556" width="600" height="44" fill="#e6e9ef"/><text text-anchor="start" font-size="17" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#56606e"><tspan x="44" y="584">met-office.example</tspan></text>
+</svg>

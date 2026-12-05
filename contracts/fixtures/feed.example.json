@@ -1,0 +1,3359 @@
+{
+  "meta": {
+    "simulated": true,
+    "seed": 42,
+    "demo_now": "2026-11-20T12:00:00Z",
+    "scores_source": "model",
+    "thresholds": {
+      "i_n_min": 0.4,
+      "f_n_abs_max": 0.5
+    },
+    "camps": [
+      {
+        "id": "camp_a",
+        "label": "Camp 1"
+      },
+      {
+        "id": "camp_b",
+        "label": "Camp 2"
+      }
+    ]
+  },
+  "alerts": [
+    {
+      "id": "alert-01",
+      "narrative": "Electoral Board quietly purges 40,000 voters",
+      "pattern": "synchronized_link_sharing",
+      "window_start": "2026-11-20T09:42:31Z",
+      "window_end": "2026-11-20T09:46:40Z",
+      "account_count": 10,
+      "post_count": 10,
+      "shared_domain": "verdane-courrier.example",
+      "summary": "10 accounts posted near-identical text in 10 posts within 5 minutes, all linking to verdane-courrier.example. This is the sample that reached Concorde through its users, not the whole campaign: the real size is unknown and may be larger. Posting together is a pattern, not proof of bad faith.",
+      "source": "detector"
+    }
+  ],
+  "posts": [
+    {
+      "id": "p60",
+      "url": "https://pictora.example/p/p60",
+      "author": {
+        "id": "a35",
+        "handle": "@daily_shock_vd",
+        "display_name": "Daily Shock",
+        "created_at": "2025-08-09",
+        "signals": [
+          {
+            "id": "s-a35-account_age",
+            "kind": "account_age",
+            "label": "Active since 2025",
+            "tone": "neutral",
+            "explanation": "This account was created in 2025.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "🚨🚨 BREAKING: Harrow tap water CONTAMINATED — do NOT drink!! 💧☠️ The council is hiding it 😡 SHARE before they take this down ⬇️⬇️ #Harrow #wakeup",
+      "image": "/posts/p60.svg",
+      "created_at": "2026-11-20T11:52:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n50",
+          "post_id": "p60",
+          "text": "Harrow Water's notice from this morning covers three streets (Quay Street, Mill Lane, Dock Row) after a pipe repair: boil water there until 18:00. The rest of the network is not affected.",
+          "author": "curious-maple-18",
+          "created_at": "2026-11-20T11:59:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Service notice: Quay Street pipe repair",
+              "url": "https://harrow-water.example/notices/quay-street"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.45,
+          "f_n": 0.04,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.93,
+              "ratings": 235
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.95,
+              "ratings": 257
+            }
+          ]
+        },
+        {
+          "id": "n51",
+          "post_id": "p60",
+          "text": "A Renewal-run council that cannot even keep the water clean. Remember that on election day.",
+          "author": "level-orchard-15",
+          "created_at": "2026-11-20T11:54:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.08,
+          "f_n": -0.78,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.88,
+              "ratings": 281
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.12,
+              "ratings": 230
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p38",
+      "url": "https://pictora.example/p/p38",
+      "author": {
+        "id": "a17",
+        "handle": "@lune_haverel",
+        "display_name": "Lune Haverel",
+        "created_at": "2021-03-09",
+        "signals": [
+          {
+            "id": "s-a17-account_age",
+            "kind": "account_age",
+            "label": "Active since 2021",
+            "tone": "neutral",
+            "explanation": "This account was created in 2021.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Fog lifting off the Harrow valley this morning. Worth the early alarm.",
+      "image": "/posts/p38.svg",
+      "created_at": "2026-11-20T11:48:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p59",
+      "url": "https://pictora.example/p/p59",
+      "author": {
+        "id": "a34",
+        "handle": "@wellness_with_maeve",
+        "display_name": "Maeve | Holistic Healing ✨",
+        "created_at": "2024-03-18",
+        "signals": [
+          {
+            "id": "s-a34-account_age",
+            "kind": "account_age",
+            "label": "Active since 2024",
+            "tone": "neutral",
+            "explanation": "This account was created in 2024.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Doctors HATE this 😱 3 cloves of raw garlic in warm water every morning = you will NEVER need a flu shot again 🧄💧✨ save this & send to your mum 💛 #natural #healing #bigpharma",
+      "image": "/reels/p59.svg",
+      "created_at": "2026-11-20T11:44:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n48",
+          "post_id": "p59",
+          "text": "No study shows that garlic water prevents flu. Garlic is fine as food, but the Ministry of Health lists the seasonal vaccine as the protection recommended for over-65s and at-risk groups.",
+          "author": "early-harbour-45",
+          "created_at": "2026-11-20T11:54:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Seasonal flu: who should be vaccinated",
+              "url": "https://health-ministry.example/flu"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.46,
+          "f_n": 0.0,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.95,
+              "ratings": 271
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.96,
+              "ratings": 250
+            }
+          ]
+        },
+        {
+          "id": "n49",
+          "post_id": "p59",
+          "text": "Garlic breath keeps sick people away, so technically it works 😂",
+          "author": "quiet-lantern-52",
+          "created_at": "2026-11-20T11:57:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": -0.19,
+          "f_n": 0.0,
+          "shown": false,
+          "reason": "Not enough raters found this note helpful, whatever their camp.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.22,
+              "ratings": 257
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.21,
+              "ratings": 243
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p37",
+      "url": "https://pictora.example/p/p37",
+      "author": {
+        "id": "a15",
+        "handle": "@bram_teskey",
+        "display_name": "Bram Teskey",
+        "created_at": "2024-09-12",
+        "signals": [
+          {
+            "id": "s-a15-account_age",
+            "kind": "account_age",
+            "label": "Active since 2024",
+            "tone": "neutral",
+            "explanation": "This account was created in 2024.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "First time voting. Does anyone have a neutral summary of both programmes?",
+      "image": "/posts/p37.svg",
+      "created_at": "2026-11-20T11:40:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n20",
+          "post_id": "p37",
+          "text": "Just don't vote Horizon. That is the summary.",
+          "author": "early-harbour-45",
+          "created_at": "2026-11-20T11:48:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.07,
+          "f_n": 0.78,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.09,
+              "ratings": 293
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.92,
+              "ratings": 251
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p58",
+      "url": "https://pictora.example/p/p58",
+      "author": {
+        "id": "a36",
+        "handle": "@olrik.venn.1951",
+        "display_name": "Olrik Venn",
+        "created_at": "2016-04-22",
+        "signals": [
+          {
+            "id": "s-a36-account_age",
+            "kind": "account_age",
+            "label": "Active since 2016",
+            "tone": "neutral",
+            "explanation": "This account was created in 2016.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "This man turned 100 today and fought for our country. NOBODY wished him happy birthday 😢🎂 Why does the news never show this?? Type AMEN 🙏🙏",
+      "image": "/posts/p58.svg",
+      "created_at": "2026-11-20T11:35:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n47",
+          "post_id": "p58",
+          "text": "The picture is computer-generated. The same image circulates with at least four different names and ages, and no such person has been identified.",
+          "author": "quiet-lantern-52",
+          "created_at": "2026-11-20T11:41:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.45,
+          "f_n": -0.04,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.95,
+              "ratings": 257
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.93,
+              "ratings": 225
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p36",
+      "url": "https://pictora.example/p/p36",
+      "author": {
+        "id": "a11",
+        "handle": "@canalnord7",
+        "display_name": "Canal Nord 7",
+        "created_at": "2017-01-23",
+        "signals": [
+          {
+            "id": "s-a11-account_age",
+            "kind": "account_age",
+            "label": "Active since 2017",
+            "tone": "neutral",
+            "explanation": "This account was created in 2017.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          },
+          {
+            "id": "s-a11-corrections_policy",
+            "kind": "corrections_policy",
+            "label": "Publishes corrections",
+            "tone": "positive",
+            "explanation": "This outlet has a public corrections policy and a visible history of corrections.",
+            "basis": "The outlet's public corrections page.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Tonight at 20:00: the only televised debate between Mira Soldane and Tomas Verrik. Send us your questions.",
+      "image": "/posts/p36.svg",
+      "created_at": "2026-11-20T11:30:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p57",
+      "url": "https://pictora.example/p/p57",
+      "author": {
+        "id": "a41",
+        "handle": "@renewal_memes",
+        "display_name": "Renewal Memes 🦅",
+        "created_at": "2025-01-30",
+        "signals": [
+          {
+            "id": "s-a41-account_age",
+            "kind": "account_age",
+            "label": "Active since 2025",
+            "tone": "neutral",
+            "explanation": "This account was created in 2025.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "She actually SAID this 🤡🤡 farmers should \"retrain as coders\"??? 🚜💻 Share if you are DONE with Horizon 😤 #SoldaneOut",
+      "image": "/posts/p57.svg",
+      "created_at": "2026-11-20T11:24:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n45",
+          "post_id": "p57",
+          "text": "This sentence is in none of her debate transcripts, speeches or press releases. Its earliest copy is this image, first posted yesterday. Her published farm plan mentions digital training grants for rural areas.",
+          "author": "patient-ferry-51",
+          "created_at": "2026-11-20T11:54:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Debate transcripts 2026",
+              "url": "https://canalnord7.example/debates/transcripts"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.45,
+          "f_n": 0.0,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.94,
+              "ratings": 253
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.95,
+              "ratings": 255
+            }
+          ]
+        },
+        {
+          "id": "n46",
+          "post_id": "p57",
+          "text": "Renewal trolls inventing quotes again. Shocking.",
+          "author": "plain-compass-51",
+          "created_at": "2026-11-20T11:31:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.06,
+          "f_n": -0.79,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.9,
+              "ratings": 279
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.07,
+              "ratings": 263
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p35",
+      "url": "https://pictora.example/p/p35",
+      "author": {
+        "id": "a18",
+        "handle": "@oven_and_ash",
+        "display_name": "Oven & Ash",
+        "created_at": "2022-05-27",
+        "signals": [
+          {
+            "id": "s-a18-account_age",
+            "kind": "account_age",
+            "label": "Active since 2022",
+            "tone": "neutral",
+            "explanation": "This account was created in 2022.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Plum tart, second attempt. The crust finally held.",
+      "image": "/posts/p35.svg",
+      "created_at": "2026-11-20T11:19:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p56",
+      "url": "https://pictora.example/p/p56",
+      "author": {
+        "id": "a38",
+        "handle": "@verdane_met",
+        "display_name": "Verdane Met Office",
+        "created_at": "2017-10-03",
+        "signals": [
+          {
+            "id": "s-a38-account_age",
+            "kind": "account_age",
+            "label": "Active since 2017",
+            "tone": "neutral",
+            "explanation": "This account was created in 2017.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          },
+          {
+            "id": "s-a38-verified_institution",
+            "kind": "verified_institution",
+            "label": "Verified institution",
+            "tone": "positive",
+            "explanation": "The identity of this account was confirmed against the public register of state institutions.",
+            "basis": "Public institutions register.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "⚠️ Orange wind warning for the Verdane coast from 18:00 today. Gusts up to 110 km/h. Secure loose objects and stay away from the sea front.",
+      "image": "/posts/p56.svg",
+      "created_at": "2026-11-20T11:16:00Z",
+      "machine_written": true,
+      "link": {
+        "domain": "met-office.example",
+        "title": "Orange wind warning: Verdane coast",
+        "signals": [
+          {
+            "id": "s-met-official_source",
+            "kind": "official_source",
+            "label": "Official source",
+            "tone": "positive",
+            "explanation": "This domain is listed in the public register of state institutions.",
+            "basis": "Public institutions register.",
+            "appealable": true
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "p55",
+      "url": "https://pictora.example/p/p55",
+      "author": {
+        "id": "a42",
+        "handle": "@horizon_girlies",
+        "display_name": "horizon girlies 💅",
+        "created_at": "2025-06-14",
+        "signals": [
+          {
+            "id": "s-a42-account_age",
+            "kind": "account_age",
+            "label": "Active since 2025",
+            "tone": "neutral",
+            "explanation": "This account was created in 2025.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "POV: Verrik's \"huge\" rally in Harrow yesterday 💀💀 literally EMPTY 😂😂 it's so over #VerrikIsOver #emptysquare",
+      "image": "/posts/p55.svg",
+      "created_at": "2026-11-20T11:08:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n43",
+          "post_id": "p55",
+          "text": "The photo was taken at 15:10, more than two hours before the rally started; the square's public webcam shows the same scene at that time. Canal Nord 7 footage from 17:30 shows the square about two-thirds full.",
+          "author": "curious-maple-18",
+          "created_at": "2026-11-20T11:47:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Harrow rally, 19 November: footage",
+              "url": "https://canalnord7.example/news/harrow-rally"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.41,
+          "f_n": -0.05,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.94,
+              "ratings": 231
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.91,
+              "ratings": 219
+            }
+          ]
+        },
+        {
+          "id": "n44",
+          "post_id": "p55",
+          "text": "Horizon fans lying as usual. The square was PACKED.",
+          "author": "curious-maple-18",
+          "created_at": "2026-11-20T11:31:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.08,
+          "f_n": 0.78,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.11,
+              "ratings": 270
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.93,
+              "ratings": 254
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p34",
+      "url": "https://pictora.example/p/p34",
+      "author": {
+        "id": "a07",
+        "handle": "@petra_valen",
+        "display_name": "Petra Valen",
+        "created_at": "2022-02-14",
+        "signals": [
+          {
+            "id": "s-a07-account_age",
+            "kind": "account_age",
+            "label": "Active since 2022",
+            "tone": "neutral",
+            "explanation": "This account was created in 2022.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Is it true that postal voting closes tomorrow? I saw it in a group chat.",
+      "image": "/posts/p34.svg",
+      "created_at": "2026-11-20T11:05:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n19",
+          "post_id": "p34",
+          "text": "The Electoral Board's calendar says postal voting applications close on 27 November, not tomorrow.",
+          "author": "curious-maple-18",
+          "created_at": "2026-11-20T11:29:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Election calendar 2026",
+              "url": "https://electoral-board.example/calendar"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.44,
+          "f_n": 0.0,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.93,
+              "ratings": 255
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.93,
+              "ratings": 237
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p54",
+      "url": "https://pictora.example/p/p54",
+      "author": {
+        "id": "a33",
+        "handle": "@verdane_truth_now",
+        "display_name": "VERDANE TRUTH NOW 🔥",
+        "created_at": "2026-11-02",
+        "signals": [
+          {
+            "id": "s-a33-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 18 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "📈📈 CRIME IS EXPLODING under Horizon!! The chart THEY don't want you to see 👀🔥 share it everywhere #VerdaneFirst",
+      "image": "/posts/p54.svg",
+      "created_at": "2026-11-20T10:59:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n42",
+          "post_id": "p54",
+          "text": "The chart's axis starts at 1,195, which makes a 4% rise look like a tenfold one. Recorded offences went from 1,204 to 1,251 per 100,000 people in a year; over ten years they are down 11%.",
+          "author": "quiet-lantern-52",
+          "created_at": "2026-11-20T11:46:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Recorded crime, 2016-2026",
+              "url": "https://statistics-office.example/crime"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.45,
+          "f_n": -0.01,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.93,
+              "ratings": 243
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.94,
+              "ratings": 258
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p33",
+      "url": "https://pictora.example/p/p33",
+      "author": {
+        "id": "a20",
+        "handle": "@harrow_by_foot",
+        "display_name": "Harrow by Foot",
+        "created_at": "2023-01-22",
+        "signals": [
+          {
+            "id": "s-a20-account_age",
+            "kind": "account_age",
+            "label": "Active since 2023",
+            "tone": "neutral",
+            "explanation": "This account was created in 2023.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "The old tram depot on Quay Street, just before the lights come on.",
+      "image": "/posts/p33.svg",
+      "created_at": "2026-11-20T10:56:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p32",
+      "url": "https://pictora.example/p/p32",
+      "author": {
+        "id": "a08",
+        "handle": "@noor_hadrim",
+        "display_name": "Noor Hadrim",
+        "created_at": "2021-11-30",
+        "signals": [
+          {
+            "id": "s-a08-account_age",
+            "kind": "account_age",
+            "label": "Active since 2021",
+            "tone": "neutral",
+            "explanation": "This account was created in 2021.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "I went through the Board's audit file. The removal reasons add up, and the duplicates cluster in the three provinces that merged their registers last year.",
+      "image": "/posts/p32.svg",
+      "created_at": "2026-11-20T10:50:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p53",
+      "url": "https://pictora.example/p/p53",
+      "author": {
+        "id": "a37",
+        "handle": "@kestrel_signals",
+        "display_name": "Kestrel Signals 📈🚀",
+        "created_at": "2026-11-11",
+        "signals": [
+          {
+            "id": "s-a37-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 9 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "💰💰 The Central Bank just APPROVED VerdaCoin 🪙🚀 first 500 people who send coins get DOUBLE back ⏳ don't miss it like you missed the last one 👇 #VerdaCoin #passiveincome",
+      "image": "/posts/p53.svg",
+      "created_at": "2026-11-20T10:46:00Z",
+      "machine_written": true,
+      "link": {
+        "domain": "verdane-centralbank-rewards.example",
+        "title": "VerdaCoin: claim your DOUBLE reward now",
+        "signals": [
+          {
+            "id": "s-verdacoin-lookalike_domain",
+            "kind": "lookalike_domain",
+            "label": "Look-alike domain",
+            "tone": "caution",
+            "explanation": "This domain imitates central-bank.example, the site of the Central Bank of Verdane, and was first seen 5 days ago.",
+            "basis": "Public domain registration date and name similarity to a known institution.",
+            "appealable": true
+          }
+        ]
+      },
+      "notes": [
+        {
+          "id": "n41",
+          "post_id": "p53",
+          "text": "The Central Bank has approved no cryptocurrency and published a warning about this exact offer yesterday. \"Send coins and get double back\" is a known advance-fee scam.",
+          "author": "level-orchard-15",
+          "created_at": "2026-11-20T11:54:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Warning: fake 'VerdaCoin' offers",
+              "url": "https://central-bank.example/warnings/verdacoin"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.45,
+          "f_n": 0.01,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.93,
+              "ratings": 272
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.94,
+              "ratings": 257
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p52",
+      "url": "https://pictora.example/p/p52",
+      "author": {
+        "id": "a35",
+        "handle": "@daily_shock_vd",
+        "display_name": "Daily Shock",
+        "created_at": "2025-08-09",
+        "signals": [
+          {
+            "id": "s-a35-account_age",
+            "kind": "account_age",
+            "label": "Active since 2025",
+            "tone": "neutral",
+            "explanation": "This account was created in 2025.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "❄️❄️ It SNOWED in Harrow this morning… in NOVEMBER 🤣🤣 so much for \"global warming\" 🥶 #climatehoax #justasking",
+      "image": "/reels/p52.svg",
+      "created_at": "2026-11-20T10:37:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n39",
+          "post_id": "p52",
+          "text": "One cold morning is weather; climate is the 30-year average. The Met Office record shows Harrow's November mean temperature has risen by 1.4 °C since 1990, and November snow fell in 11 of those years.",
+          "author": "plain-compass-51",
+          "created_at": "2026-11-20T11:21:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Harrow station: November records",
+              "url": "https://met-office.example/stations/harrow"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.43,
+          "f_n": 0.0,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.93,
+              "ratings": 259
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.93,
+              "ratings": 255
+            }
+          ]
+        },
+        {
+          "id": "n40",
+          "post_id": "p52",
+          "text": "Snow is nice though.",
+          "author": "patient-ferry-51",
+          "created_at": "2026-11-20T11:46:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": -0.17,
+          "f_n": 0.0,
+          "shown": false,
+          "reason": "Not enough raters found this note helpful, whatever their camp.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.21,
+              "ratings": 242
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.22,
+              "ratings": 246
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p31",
+      "url": "https://pictora.example/p/p31",
+      "author": {
+        "id": "a22",
+        "handle": "@knots_and_clay",
+        "display_name": "Knots and Clay",
+        "created_at": "2023-08-05",
+        "signals": [
+          {
+            "id": "s-a22-account_age",
+            "kind": "account_age",
+            "label": "Active since 2023",
+            "tone": "neutral",
+            "explanation": "This account was created in 2023.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Six bowls out of the kiln and only one cracked. Calling that a win.",
+      "image": "/posts/p31.svg",
+      "created_at": "2026-11-20T10:32:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p30",
+      "url": "https://pictora.example/p/p30",
+      "author": {
+        "id": "a02",
+        "handle": "@electoral_board",
+        "display_name": "National Electoral Board",
+        "created_at": "2018-06-01",
+        "signals": [
+          {
+            "id": "s-a02-account_age",
+            "kind": "account_age",
+            "label": "Active since 2018",
+            "tone": "neutral",
+            "explanation": "This account was created in 2018.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          },
+          {
+            "id": "s-a02-verified_institution",
+            "kind": "verified_institution",
+            "label": "Verified institution",
+            "tone": "positive",
+            "explanation": "The identity of this account was confirmed against the public register of state institutions.",
+            "basis": "Public institutions register.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "The yearly register audit is complete. 40,112 entries were removed: 31,870 deceased persons and 8,242 duplicates. You can check your registration at your town hall until 27 November.",
+      "image": "/posts/p30.svg",
+      "created_at": "2026-11-20T10:25:00Z",
+      "machine_written": true,
+      "link": {
+        "domain": "electoral-board.example",
+        "title": "Register audit 2026: removals by reason",
+        "signals": [
+          {
+            "id": "s-board-official_source",
+            "kind": "official_source",
+            "label": "Official source",
+            "tone": "positive",
+            "explanation": "This domain is listed in the public register of state institutions.",
+            "basis": "Public institutions register.",
+            "appealable": true
+          }
+        ]
+      },
+      "notes": [
+        {
+          "id": "n18",
+          "post_id": "p30",
+          "text": "Who even trusts audits anymore.",
+          "author": "early-harbour-45",
+          "created_at": "2026-11-20T11:56:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": -0.17,
+          "f_n": 0.04,
+          "shown": false,
+          "reason": "Not enough raters found this note helpful, whatever their camp.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.2,
+              "ratings": 254
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.22,
+              "ratings": 223
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p51",
+      "url": "https://pictora.example/p/p51",
+      "author": {
+        "id": "a44",
+        "handle": "@fenna_explains",
+        "display_name": "Fenna explains",
+        "created_at": "2022-09-05",
+        "signals": [
+          {
+            "id": "s-a44-account_age",
+            "kind": "account_age",
+            "label": "Active since 2022",
+            "tone": "neutral",
+            "explanation": "This account was created in 2022.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "How to check a photo in 30 seconds 🔎 1️⃣ reverse image search 2️⃣ find the uncropped original 3️⃣ check the date ✅ save for later!",
+      "image": "/reels/p51.svg",
+      "created_at": "2026-11-20T10:23:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p50",
+      "url": "https://pictora.example/p/p50",
+      "author": {
+        "id": "a43",
+        "handle": "@clipped_and_viral",
+        "display_name": "Clipped & Viral",
+        "created_at": "2026-10-28",
+        "signals": [
+          {
+            "id": "s-a43-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 23 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "😳😳 Verrik CAUGHT on camera: \"I don't care about pensioners\" … wait for it 👀 #exposed #Verrik #debate",
+      "image": "/reels/p50.svg",
+      "created_at": "2026-11-20T10:15:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n37",
+          "post_id": "p50",
+          "text": "In the full Canal Nord 7 recording the sentence is: \"I don't care about pensioners' votes, I care about their heating bills.\" The clip stops after the fifth word.",
+          "author": "early-harbour-45",
+          "created_at": "2026-11-20T11:39:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Debate transcripts 2026",
+              "url": "https://canalnord7.example/debates/transcripts"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.45,
+          "f_n": 0.0,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.94,
+              "ratings": 233
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.95,
+              "ratings": 242
+            }
+          ]
+        },
+        {
+          "id": "n38",
+          "post_id": "p50",
+          "text": "He said it. Stop making excuses for him.",
+          "author": "patient-ferry-51",
+          "created_at": "2026-11-20T10:50:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.06,
+          "f_n": -0.8,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.92,
+              "ratings": 284
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.06,
+              "ratings": 236
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p29",
+      "url": "https://pictora.example/p/p29",
+      "author": {
+        "id": "a05",
+        "handle": "@ilse_brandmoor",
+        "display_name": "Ilse Brandmoor",
+        "created_at": "2021-05-20",
+        "signals": [
+          {
+            "id": "s-a05-account_age",
+            "kind": "account_age",
+            "label": "Active since 2021",
+            "tone": "neutral",
+            "explanation": "This account was created in 2021.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "A video claims Soldane said she would 'abolish the provinces'. The clip cuts off mid-sentence.",
+      "image": "/posts/p29.svg",
+      "created_at": "2026-11-20T10:10:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n16",
+          "post_id": "p29",
+          "text": "In the full debate recording she says she would abolish 'the provinces' duplicate permit offices'. The clip ends before the last three words.",
+          "author": "plain-compass-51",
+          "created_at": "2026-11-20T10:58:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.45,
+          "f_n": -0.03,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.95,
+              "ratings": 256
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.91,
+              "ratings": 248
+            }
+          ]
+        },
+        {
+          "id": "n17",
+          "post_id": "p29",
+          "text": "She meant what she said first. Horizon always walks things back.",
+          "author": "early-harbour-45",
+          "created_at": "2026-11-20T10:33:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.09,
+          "f_n": 0.78,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.11,
+              "ratings": 249
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.93,
+              "ratings": 254
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p49",
+      "url": "https://pictora.example/p/p49",
+      "author": {
+        "id": "a33",
+        "handle": "@verdane_truth_now",
+        "display_name": "VERDANE TRUTH NOW 🔥",
+        "created_at": "2026-11-02",
+        "signals": [
+          {
+            "id": "s-a33-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 18 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "🔥🔥 BALLOT PAPERS BURNING behind Harrow town hall last night!!! Media = SILENT 🤐🤐 this is how they steal it. SHARE SHARE SHARE",
+      "image": "/posts/p49.svg",
+      "created_at": "2026-11-20T10:02:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n35",
+          "post_id": "p49",
+          "text": "The image is computer-generated and shows no real place. The fire service logged no incident that night, and the ballot papers for this election have not been delivered yet.",
+          "author": "patient-ferry-51",
+          "created_at": "2026-11-20T10:42:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Ballot delivery schedule",
+              "url": "https://electoral-board.example/calendar"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.43,
+          "f_n": -0.02,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.93,
+              "ratings": 275
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.93,
+              "ratings": 244
+            }
+          ]
+        },
+        {
+          "id": "n36",
+          "post_id": "p49",
+          "text": "Even if this one is fake, it is exactly what they would do.",
+          "author": "level-orchard-15",
+          "created_at": "2026-11-20T11:24:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.08,
+          "f_n": 0.75,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.12,
+              "ratings": 245
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.91,
+              "ratings": 253
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p28",
+      "url": "https://pictora.example/p/p28",
+      "author": {
+        "id": "a19",
+        "handle": "@dario_quill",
+        "display_name": "Dario Quill",
+        "created_at": "2020-06-18",
+        "signals": [
+          {
+            "id": "s-a19-account_age",
+            "kind": "account_age",
+            "label": "Active since 2020",
+            "tone": "neutral",
+            "explanation": "This account was created in 2020.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Ridge path above Lake Ostrel. Three hours up, forty minutes down.",
+      "image": "/posts/p28.svg",
+      "created_at": "2026-11-20T09:54:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p27",
+      "url": "https://pictora.example/p/p27",
+      "author": {
+        "id": "a21",
+        "handle": "@tess_marlowe",
+        "display_name": "Tess Marlowe",
+        "created_at": "2021-09-14",
+        "signals": [
+          {
+            "id": "s-a21-account_age",
+            "kind": "account_age",
+            "label": "Active since 2021",
+            "tone": "neutral",
+            "explanation": "This account was created in 2021.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Market haul: late tomatoes, a loaf still warm, far too much cheese.",
+      "image": "/posts/p27.svg",
+      "created_at": "2026-11-20T09:47:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p26",
+      "url": "https://pictora.example/p/p26",
+      "author": {
+        "id": "a24",
+        "handle": "@verdane_voice_1067",
+        "display_name": "Verdane Voice",
+        "created_at": "2026-11-18",
+        "signals": [
+          {
+            "id": "s-a24-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 2 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "The Electoral Board secretly removed 40,000 voters from the register. Read it before it is deleted.",
+      "image": "/posts/p26.svg",
+      "created_at": "2026-11-20T09:46:40Z",
+      "machine_written": true,
+      "link": {
+        "domain": "verdane-courrier.example",
+        "title": "Electoral Board quietly purges 40,000 voters",
+        "signals": [
+          {
+            "id": "s-clone-lookalike_domain",
+            "kind": "lookalike_domain",
+            "label": "Look-alike domain",
+            "tone": "caution",
+            "explanation": "This domain differs by one letter from verdane-courier.example, the site of The Verdane Courier, and was first seen 3 days ago.",
+            "basis": "Public domain registration date and name similarity to a known outlet.",
+            "appealable": true
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "p25",
+      "url": "https://pictora.example/p/p25",
+      "author": {
+        "id": "a29",
+        "handle": "@verdane_voice_1813",
+        "display_name": "Verdane Patriot",
+        "created_at": "2026-11-19",
+        "signals": [
+          {
+            "id": "s-a29-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 1 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "the electoral board secretly removed 40,000 voters from the register. read it before it is deleted",
+      "image": "/posts/p25.svg",
+      "created_at": "2026-11-20T09:46:31Z",
+      "machine_written": true,
+      "link": {
+        "domain": "verdane-courrier.example",
+        "title": "Electoral Board quietly purges 40,000 voters",
+        "signals": [
+          {
+            "id": "s-clone-lookalike_domain",
+            "kind": "lookalike_domain",
+            "label": "Look-alike domain",
+            "tone": "caution",
+            "explanation": "This domain differs by one letter from verdane-courier.example, the site of The Verdane Courier, and was first seen 3 days ago.",
+            "basis": "Public domain registration date and name similarity to a known outlet.",
+            "appealable": true
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "p24",
+      "url": "https://pictora.example/p/p24",
+      "author": {
+        "id": "a25",
+        "handle": "@verdane_voice_7581",
+        "display_name": "Verdane Patriot",
+        "created_at": "2026-11-18",
+        "signals": [
+          {
+            "id": "s-a25-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 2 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "BREAKING: the Electoral Board secretly removed 40,000 voters from the register. Read it before it is deleted!",
+      "image": "/posts/p24.svg",
+      "created_at": "2026-11-20T09:46:21Z",
+      "machine_written": true,
+      "link": {
+        "domain": "verdane-courrier.example",
+        "title": "Electoral Board quietly purges 40,000 voters",
+        "signals": [
+          {
+            "id": "s-clone-lookalike_domain",
+            "kind": "lookalike_domain",
+            "label": "Look-alike domain",
+            "tone": "caution",
+            "explanation": "This domain differs by one letter from verdane-courier.example, the site of The Verdane Courier, and was first seen 3 days ago.",
+            "basis": "Public domain registration date and name similarity to a known outlet.",
+            "appealable": true
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "p23",
+      "url": "https://pictora.example/p/p23",
+      "author": {
+        "id": "a26",
+        "handle": "@verdane_voice_5978",
+        "display_name": "Verdane Patriot",
+        "created_at": "2026-11-18",
+        "signals": [
+          {
+            "id": "s-a26-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 2 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "The Electoral Board secretly removed 40,000 voters from the register!! Read it before it is deleted.",
+      "image": "/posts/p23.svg",
+      "created_at": "2026-11-20T09:45:11Z",
+      "machine_written": true,
+      "link": {
+        "domain": "verdane-courrier.example",
+        "title": "Electoral Board quietly purges 40,000 voters",
+        "signals": [
+          {
+            "id": "s-clone-lookalike_domain",
+            "kind": "lookalike_domain",
+            "label": "Look-alike domain",
+            "tone": "caution",
+            "explanation": "This domain differs by one letter from verdane-courier.example, the site of The Verdane Courier, and was first seen 3 days ago.",
+            "basis": "Public domain registration date and name similarity to a known outlet.",
+            "appealable": true
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "p22",
+      "url": "https://pictora.example/p/p22",
+      "author": {
+        "id": "a30",
+        "handle": "@verdane_voice_3433",
+        "display_name": "Truth for Verdane",
+        "created_at": "2026-11-16",
+        "signals": [
+          {
+            "id": "s-a30-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 4 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "The Electoral Board secretly removed 40,000 voters from the register. Read it before it is deleted. Share!",
+      "image": "/posts/p22.svg",
+      "created_at": "2026-11-20T09:44:29Z",
+      "machine_written": true,
+      "link": {
+        "domain": "verdane-courrier.example",
+        "title": "Electoral Board quietly purges 40,000 voters",
+        "signals": [
+          {
+            "id": "s-clone-lookalike_domain",
+            "kind": "lookalike_domain",
+            "label": "Look-alike domain",
+            "tone": "caution",
+            "explanation": "This domain differs by one letter from verdane-courier.example, the site of The Verdane Courier, and was first seen 3 days ago.",
+            "basis": "Public domain registration date and name similarity to a known outlet.",
+            "appealable": true
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "p21",
+      "url": "https://pictora.example/p/p21",
+      "author": {
+        "id": "a31",
+        "handle": "@verdane_voice_9693",
+        "display_name": "Truth for Verdane",
+        "created_at": "2026-11-19",
+        "signals": [
+          {
+            "id": "s-a31-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 1 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "URGENT: the Electoral Board secretly removed 40,000 voters from the register. Read it before it is deleted.",
+      "image": "/posts/p21.svg",
+      "created_at": "2026-11-20T09:43:11Z",
+      "machine_written": true,
+      "link": {
+        "domain": "verdane-courrier.example",
+        "title": "Electoral Board quietly purges 40,000 voters",
+        "signals": [
+          {
+            "id": "s-clone-lookalike_domain",
+            "kind": "lookalike_domain",
+            "label": "Look-alike domain",
+            "tone": "caution",
+            "explanation": "This domain differs by one letter from verdane-courier.example, the site of The Verdane Courier, and was first seen 3 days ago.",
+            "basis": "Public domain registration date and name similarity to a known outlet.",
+            "appealable": true
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "p20",
+      "url": "https://pictora.example/p/p20",
+      "author": {
+        "id": "a27",
+        "handle": "@verdane_voice_5605",
+        "display_name": "Verdane Patriot",
+        "created_at": "2026-11-19",
+        "signals": [
+          {
+            "id": "s-a27-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 1 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "The Electoral Board secretly removed 40,000 voters from the register. Read this before it is deleted.",
+      "image": "/posts/p20.svg",
+      "created_at": "2026-11-20T09:42:56Z",
+      "machine_written": true,
+      "link": {
+        "domain": "verdane-courrier.example",
+        "title": "Electoral Board quietly purges 40,000 voters",
+        "signals": [
+          {
+            "id": "s-clone-lookalike_domain",
+            "kind": "lookalike_domain",
+            "label": "Look-alike domain",
+            "tone": "caution",
+            "explanation": "This domain differs by one letter from verdane-courier.example, the site of The Verdane Courier, and was first seen 3 days ago.",
+            "basis": "Public domain registration date and name similarity to a known outlet.",
+            "appealable": true
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "p19",
+      "url": "https://pictora.example/p/p19",
+      "author": {
+        "id": "a32",
+        "handle": "@verdane_voice_2403",
+        "display_name": "Verdane Patriot",
+        "created_at": "2026-11-19",
+        "signals": [
+          {
+            "id": "s-a32-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 1 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "The Electoral Board has secretly removed 40,000 voters from the register. Read it before it is deleted.",
+      "image": "/posts/p19.svg",
+      "created_at": "2026-11-20T09:42:45Z",
+      "machine_written": true,
+      "link": {
+        "domain": "verdane-courrier.example",
+        "title": "Electoral Board quietly purges 40,000 voters",
+        "signals": [
+          {
+            "id": "s-clone-lookalike_domain",
+            "kind": "lookalike_domain",
+            "label": "Look-alike domain",
+            "tone": "caution",
+            "explanation": "This domain differs by one letter from verdane-courier.example, the site of The Verdane Courier, and was first seen 3 days ago.",
+            "basis": "Public domain registration date and name similarity to a known outlet.",
+            "appealable": true
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "id": "p18",
+      "url": "https://pictora.example/p/p18",
+      "author": {
+        "id": "a28",
+        "handle": "@verdane_voice_4034",
+        "display_name": "Free Verdane",
+        "created_at": "2026-11-19",
+        "signals": [
+          {
+            "id": "s-a28-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 1 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "BREAKING: the Electoral Board secretly removed 40,000 voters from the register. Read it before it gets deleted.",
+      "image": "/posts/p18.svg",
+      "created_at": "2026-11-20T09:42:35Z",
+      "machine_written": true,
+      "link": {
+        "domain": "verdane-courrier.example",
+        "title": "Electoral Board quietly purges 40,000 voters",
+        "signals": [
+          {
+            "id": "s-clone-lookalike_domain",
+            "kind": "lookalike_domain",
+            "label": "Look-alike domain",
+            "tone": "caution",
+            "explanation": "This domain differs by one letter from verdane-courier.example, the site of The Verdane Courier, and was first seen 3 days ago.",
+            "basis": "Public domain registration date and name similarity to a known outlet.",
+            "appealable": true
+          }
+        ]
+      },
+      "notes": [
+        {
+          "id": "n15",
+          "post_id": "p18",
+          "text": "The linked site is not The Verdane Courier. The outlet's domain is verdane-courier.example. This one differs by one letter and was registered this week.",
+          "author": "plain-compass-51",
+          "created_at": "2026-11-20T10:21:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.43,
+          "f_n": -0.01,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.92,
+              "ratings": 259
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.93,
+              "ratings": 231
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p17",
+      "url": "https://pictora.example/p/p17",
+      "author": {
+        "id": "a23",
+        "handle": "@verdane_voice_2637",
+        "display_name": "Verdane Voice",
+        "created_at": "2026-11-19",
+        "signals": [
+          {
+            "id": "s-a23-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 1 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "BREAKING: the Electoral Board secretly removed 40,000 voters from the register. Read it before it is deleted.",
+      "image": "/posts/p17.svg",
+      "created_at": "2026-11-20T09:42:31Z",
+      "machine_written": true,
+      "link": {
+        "domain": "verdane-courrier.example",
+        "title": "Electoral Board quietly purges 40,000 voters",
+        "signals": [
+          {
+            "id": "s-clone-lookalike_domain",
+            "kind": "lookalike_domain",
+            "label": "Look-alike domain",
+            "tone": "caution",
+            "explanation": "This domain differs by one letter from verdane-courier.example, the site of The Verdane Courier, and was first seen 3 days ago.",
+            "basis": "Public domain registration date and name similarity to a known outlet.",
+            "appealable": true
+          }
+        ]
+      },
+      "notes": [
+        {
+          "id": "n12",
+          "post_id": "p17",
+          "text": "The Electoral Board's published audit says the removals were 31,870 deceased persons and 8,242 duplicate entries. The list of removal reasons is public.",
+          "author": "patient-ferry-51",
+          "created_at": "2026-11-20T10:34:00Z",
+          "sources": [
+            {
+              "kind": "pdf",
+              "title": "Register audit 2026: removals by reason",
+              "file": "register-audit-2026.pdf"
+            },
+            {
+              "kind": "link",
+              "title": "Register audit 2026",
+              "url": "https://electoral-board.example/audit-2026"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.43,
+          "f_n": -0.02,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.93,
+              "ratings": 268
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.9,
+              "ratings": 258
+            }
+          ]
+        },
+        {
+          "id": "n13",
+          "post_id": "p17",
+          "text": "The usual Renewal Front scaremongering. Nobody should fall for it.",
+          "author": "level-orchard-15",
+          "created_at": "2026-11-20T10:58:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.05,
+          "f_n": -0.77,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.88,
+              "ratings": 259
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.09,
+              "ratings": 257
+            }
+          ]
+        },
+        {
+          "id": "n14",
+          "post_id": "p17",
+          "text": "The Board has been in Horizon's pocket for years. Of course they deny it.",
+          "author": "level-orchard-15",
+          "created_at": "2026-11-20T11:55:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.07,
+          "f_n": 0.77,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.08,
+              "ratings": 242
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.89,
+              "ratings": 247
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "url": "https://pictora.example/p/p16",
+      "author": {
+        "id": "a20",
+        "handle": "@harrow_by_foot",
+        "display_name": "Harrow by Foot",
+        "created_at": "2023-01-22",
+        "signals": [
+          {
+            "id": "s-a20-account_age",
+            "kind": "account_age",
+            "label": "Active since 2023",
+            "tone": "neutral",
+            "explanation": "This account was created in 2023.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Rain on the canal bridges. Harrow does grey better than anywhere.",
+      "image": "/posts/p16.svg",
+      "created_at": "2026-11-20T09:39:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p15",
+      "url": "https://pictora.example/p/p15",
+      "author": {
+        "id": "a06",
+        "handle": "@janek_orlo",
+        "display_name": "Janek Orlo",
+        "created_at": "2020-10-08",
+        "signals": [
+          {
+            "id": "s-a06-account_age",
+            "kind": "account_age",
+            "label": "Active since 2020",
+            "tone": "neutral",
+            "explanation": "This account was created in 2020.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Harrow town hall has extended its registration desk hours to 20:00 for the rest of the week.",
+      "image": "/posts/p15.svg",
+      "created_at": "2026-11-20T09:30:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p48",
+      "url": "https://pictora.example/p/p48",
+      "author": {
+        "id": "a40",
+        "handle": "@the_harrow_herring",
+        "display_name": "The Harrow Herring",
+        "created_at": "2021-04-01",
+        "signals": [
+          {
+            "id": "s-a40-account_age",
+            "kind": "account_age",
+            "label": "Active since 2021",
+            "tone": "neutral",
+            "explanation": "This account was created in 2021.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Government to tax rain collected in garden barrels ☔💸 \"The clouds are public property,\" says minister.",
+      "image": "/posts/p48.svg",
+      "created_at": "2026-11-20T09:20:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n34",
+          "post_id": "p48",
+          "text": "The Harrow Herring is a satire site: its footer reads \"none of this happened\". No tax on rainwater exists or has been proposed.",
+          "author": "early-harbour-45",
+          "created_at": "2026-11-20T10:42:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.44,
+          "f_n": -0.07,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.96,
+              "ratings": 238
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.9,
+              "ratings": 252
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p47",
+      "url": "https://pictora.example/p/p47",
+      "author": {
+        "id": "a45",
+        "handle": "@juno.takes.photos",
+        "display_name": "Juno",
+        "created_at": "2023-03-17",
+        "signals": [
+          {
+            "id": "s-a45-account_age",
+            "kind": "account_age",
+            "label": "Active since 2023",
+            "tone": "neutral",
+            "explanation": "This account was created in 2023.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "My aunt just sent me this 😳 is it true?? taking my own pen on Sunday just in case 🖊️",
+      "image": "/posts/p47.svg",
+      "created_at": "2026-11-20T09:08:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n33",
+          "post_id": "p47",
+          "text": "Electoral Board rules: a mark made with any pen or pencil is valid, and you may bring your own. Ballot boxes are sealed and counted in front of observers from every party, so a mark cannot be changed afterwards.",
+          "author": "patient-ferry-51",
+          "created_at": "2026-11-20T11:43:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Voting in person: what to bring",
+              "url": "https://electoral-board.example/voting"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.45,
+          "f_n": 0.0,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.95,
+              "ratings": 274
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.96,
+              "ratings": 227
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "url": "https://pictora.example/p/p14",
+      "author": {
+        "id": "a13",
+        "handle": "@renewal_front",
+        "display_name": "National Renewal Front",
+        "created_at": "2019-04-17",
+        "signals": [
+          {
+            "id": "s-a13-account_age",
+            "kind": "account_age",
+            "label": "Active since 2019",
+            "tone": "neutral",
+            "explanation": "This account was created in 2019.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "New poll: Verrik leads by 12 points nationwide.",
+      "image": "/posts/p14.svg",
+      "created_at": "2026-11-20T09:00:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n10",
+          "post_id": "p14",
+          "text": "The poll surveyed 400 people in one province and states a margin of 5 points. The two most recent national polls put the candidates within 3 points of each other.",
+          "author": "quiet-lantern-52",
+          "created_at": "2026-11-20T09:55:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.44,
+          "f_n": -0.02,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.93,
+              "ratings": 242
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.92,
+              "ratings": 271
+            }
+          ]
+        },
+        {
+          "id": "n11",
+          "post_id": "p14",
+          "text": "A fake poll from a fake party.",
+          "author": "quiet-lantern-52",
+          "created_at": "2026-11-20T11:40:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.07,
+          "f_n": -0.74,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.91,
+              "ratings": 225
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.13,
+              "ratings": 246
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "url": "https://pictora.example/p/p13",
+      "author": {
+        "id": "a17",
+        "handle": "@lune_haverel",
+        "display_name": "Lune Haverel",
+        "created_at": "2021-03-09",
+        "signals": [
+          {
+            "id": "s-a17-account_age",
+            "kind": "account_age",
+            "label": "Active since 2021",
+            "tone": "neutral",
+            "explanation": "This account was created in 2021.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Finished the 1,000-piece lighthouse puzzle. One piece missing, of course.",
+      "image": "/posts/p13.svg",
+      "created_at": "2026-11-20T08:50:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p12",
+      "url": "https://pictora.example/p/p12",
+      "author": {
+        "id": "a04",
+        "handle": "@tomas_verrik",
+        "display_name": "Tomas Verrik",
+        "created_at": "2019-09-02",
+        "signals": [
+          {
+            "id": "s-a04-account_age",
+            "kind": "account_age",
+            "label": "Active since 2019",
+            "tone": "neutral",
+            "explanation": "This account was created in 2019.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Under this government, unemployment in the northern provinces has doubled in two years.",
+      "image": "/posts/p12.svg",
+      "created_at": "2026-11-20T08:40:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n08",
+          "post_id": "p12",
+          "text": "National Statistics Office figures show northern unemployment rose from 6.1% to 7.4% over those two years. That is an increase of about a fifth, not a doubling.",
+          "author": "curious-maple-18",
+          "created_at": "2026-11-20T09:10:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Labour market by province, 2024-2026",
+              "url": "https://statistics-office.example/labour/provinces"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.46,
+          "f_n": -0.01,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.95,
+              "ratings": 244
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.95,
+              "ratings": 251
+            }
+          ]
+        },
+        {
+          "id": "n09",
+          "post_id": "p12",
+          "text": "Verrik lies every time he opens his mouth.",
+          "author": "quiet-lantern-52",
+          "created_at": "2026-11-20T09:09:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.05,
+          "f_n": -0.8,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.91,
+              "ratings": 244
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.05,
+              "ratings": 259
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p46",
+      "url": "https://pictora.example/p/p46",
+      "author": {
+        "id": "a39",
+        "handle": "@health_ministry_vd",
+        "display_name": "Ministry of Health",
+        "created_at": "2018-02-12",
+        "signals": [
+          {
+            "id": "s-a39-account_age",
+            "kind": "account_age",
+            "label": "Active since 2018",
+            "tone": "neutral",
+            "explanation": "This account was created in 2018.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          },
+          {
+            "id": "s-a39-verified_institution",
+            "kind": "verified_institution",
+            "label": "Verified institution",
+            "tone": "positive",
+            "explanation": "The identity of this account was confirmed against the public register of state institutions.",
+            "basis": "Public institutions register.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Flu vaccination is free for everyone over 65 from Monday, at any pharmacy. No appointment needed. 💉",
+      "image": "/posts/p46.svg",
+      "created_at": "2026-11-20T08:25:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n32",
+          "post_id": "p46",
+          "text": "I heard garlic works better.",
+          "author": "early-harbour-45",
+          "created_at": "2026-11-20T09:28:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": -0.19,
+          "f_n": 0.0,
+          "shown": false,
+          "reason": "Not enough raters found this note helpful, whatever their camp.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.2,
+              "ratings": 236
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.2,
+              "ratings": 245
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p45",
+      "url": "https://pictora.example/p/p45",
+      "author": {
+        "id": "a35",
+        "handle": "@daily_shock_vd",
+        "display_name": "Daily Shock",
+        "created_at": "2025-08-09",
+        "signals": [
+          {
+            "id": "s-a35-account_age",
+            "kind": "account_age",
+            "label": "Active since 2025",
+            "tone": "neutral",
+            "explanation": "This account was created in 2025.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "😱😱 Get your cash out NOW 🏃💸 banks are FREEZING withdrawals over 500 crowns from Monday!! They always tell us last 😡",
+      "image": "/posts/p45.svg",
+      "created_at": "2026-11-20T08:15:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n31",
+          "post_id": "p45",
+          "text": "No such measure exists: the Central Bank and the banking association both denied it today. The screenshot imitates The Verdane Courier's layout, but the article is not on the outlet's site or in its archive.",
+          "author": "quiet-lantern-52",
+          "created_at": "2026-11-20T09:23:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Statement on withdrawal rumours",
+              "url": "https://central-bank.example/statements/withdrawals"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.44,
+          "f_n": -0.02,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.94,
+              "ratings": 251
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.93,
+              "ratings": 260
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "url": "https://pictora.example/p/p11",
+      "author": {
+        "id": "a18",
+        "handle": "@oven_and_ash",
+        "display_name": "Oven & Ash",
+        "created_at": "2022-05-27",
+        "signals": [
+          {
+            "id": "s-a18-account_age",
+            "kind": "account_age",
+            "label": "Active since 2022",
+            "tone": "neutral",
+            "explanation": "This account was created in 2022.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Sunday soup: roast pumpkin, sage, a spoon of cream.",
+      "image": "/posts/p11.svg",
+      "created_at": "2026-11-20T08:10:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p10",
+      "url": "https://pictora.example/p/p10",
+      "author": {
+        "id": "a12",
+        "handle": "@civic_horizon",
+        "display_name": "Civic Horizon",
+        "created_at": "2019-02-05",
+        "signals": [
+          {
+            "id": "s-a12-account_age",
+            "kind": "account_age",
+            "label": "Active since 2019",
+            "tone": "neutral",
+            "explanation": "This account was created in 2019.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Verrik voted against the hospital funding bill. He does not care about your health.",
+      "image": "/posts/p10.svg",
+      "created_at": "2026-11-20T08:00:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n06",
+          "post_id": "p10",
+          "text": "Horizon padded that bill with unrelated spending. Voting no was the responsible choice.",
+          "author": "patient-ferry-51",
+          "created_at": "2026-11-20T09:18:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.06,
+          "f_n": 0.79,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.08,
+              "ratings": 236
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.92,
+              "ratings": 251
+            }
+          ]
+        },
+        {
+          "id": "n07",
+          "post_id": "p10",
+          "text": "The voting record shows Verrik voted for an earlier version with the same hospital funding and against the final bill, which added a transport package.",
+          "author": "plain-compass-51",
+          "created_at": "2026-11-20T11:42:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.45,
+          "f_n": -0.01,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.92,
+              "ratings": 249
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.93,
+              "ratings": 266
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p44",
+      "url": "https://pictora.example/p/p44",
+      "author": {
+        "id": "a41",
+        "handle": "@renewal_memes",
+        "display_name": "Renewal Memes 🦅",
+        "created_at": "2025-01-30",
+        "signals": [
+          {
+            "id": "s-a41-account_age",
+            "kind": "account_age",
+            "label": "Active since 2025",
+            "tone": "neutral",
+            "explanation": "This account was created in 2025.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Next year they REPLACE history lessons with \"Horizon values\" classes 😡📚 our kids are not your experiment!! #handsoffourschools",
+      "image": "/posts/p44.svg",
+      "created_at": "2026-11-20T07:45:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n29",
+          "post_id": "p44",
+          "text": "The curriculum published in September keeps history at three hours a week. The \"civic values\" module is a one-hour pilot in 12 schools that replaces a study period; both parties voted for it in the education committee.",
+          "author": "early-harbour-45",
+          "created_at": "2026-11-20T10:50:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "School curriculum 2026-2027",
+              "url": "https://parliament.example/committees/education/curriculum"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.43,
+          "f_n": 0.01,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.92,
+              "ratings": 226
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.92,
+              "ratings": 250
+            }
+          ]
+        },
+        {
+          "id": "n30",
+          "post_id": "p44",
+          "text": "Indoctrination always starts with one hour.",
+          "author": "curious-maple-18",
+          "created_at": "2026-11-20T08:42:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.05,
+          "f_n": 0.75,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.09,
+              "ratings": 249
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.87,
+              "ratings": 252
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p09",
+      "url": "https://pictora.example/p/p09",
+      "author": {
+        "id": "a03",
+        "handle": "@mira_soldane",
+        "display_name": "Mira Soldane",
+        "created_at": "2020-01-15",
+        "signals": [
+          {
+            "id": "s-a03-account_age",
+            "kind": "account_age",
+            "label": "Active since 2020",
+            "tone": "neutral",
+            "explanation": "This account was created in 2020.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Our transport plan made every regional train free for under-26s. Ridership is up 60%.",
+      "image": "/posts/p09.svg",
+      "created_at": "2026-11-20T07:40:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n04",
+          "post_id": "p09",
+          "text": "Regional trains are free for under-26s on weekends and holidays only. The operator reports a 60% rise in weekend trips by under-26s, not in total ridership.",
+          "author": "quiet-lantern-52",
+          "created_at": "2026-11-20T10:32:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Regional rail: youth fares and ridership",
+              "url": "https://verdane-rail.example/reports/youth-fares"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.44,
+          "f_n": -0.01,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.93,
+              "ratings": 260
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.93,
+              "ratings": 244
+            }
+          ]
+        },
+        {
+          "id": "n05",
+          "post_id": "p09",
+          "text": "Paid for with your taxes while rural roads crumble. Typical Horizon propaganda.",
+          "author": "quiet-lantern-52",
+          "created_at": "2026-11-20T11:43:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.07,
+          "f_n": 0.78,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.09,
+              "ratings": 241
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.91,
+              "ratings": 258
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p43",
+      "url": "https://pictora.example/p/p43",
+      "author": {
+        "id": "a36",
+        "handle": "@olrik.venn.1951",
+        "display_name": "Olrik Venn",
+        "created_at": "2016-04-22",
+        "signals": [
+          {
+            "id": "s-a36-account_age",
+            "kind": "account_age",
+            "label": "Active since 2016",
+            "tone": "neutral",
+            "explanation": "This account was created in 2016.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Look what this boy built out of plastic bottles 😍👏 so talented!! Why don't they show THIS on the news instead of politics",
+      "image": "/posts/p43.svg",
+      "created_at": "2026-11-20T07:25:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n28",
+          "post_id": "p43",
+          "text": "A computer-generated image: no builder, place or date is given anywhere. It first appeared on a page that sells followers.",
+          "author": "patient-ferry-51",
+          "created_at": "2026-11-20T09:15:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.42,
+          "f_n": -0.05,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.93,
+              "ratings": 267
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.9,
+              "ratings": 230
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p08",
+      "url": "https://pictora.example/p/p08",
+      "author": {
+        "id": "a19",
+        "handle": "@dario_quill",
+        "display_name": "Dario Quill",
+        "created_at": "2020-06-18",
+        "signals": [
+          {
+            "id": "s-a19-account_age",
+            "kind": "account_age",
+            "label": "Active since 2020",
+            "tone": "neutral",
+            "explanation": "This account was created in 2020.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "First frost on the northern fields. The light at seven was unreal.",
+      "image": "/posts/p08.svg",
+      "created_at": "2026-11-20T07:10:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p07",
+      "url": "https://pictora.example/p/p07",
+      "author": {
+        "id": "a10",
+        "handle": "@harbour_watch",
+        "display_name": "Harbour Watch",
+        "created_at": "2022-07-19",
+        "signals": [
+          {
+            "id": "s-a10-account_age",
+            "kind": "account_age",
+            "label": "Active since 2022",
+            "tone": "neutral",
+            "explanation": "This account was created in 2022.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Confirming: the 'ballot box' photo is ours, taken after the 2021 flood. Those are recycling crates. Please stop sharing the cropped version.",
+      "image": "/posts/p07.svg",
+      "created_at": "2026-11-20T07:00:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p42",
+      "url": "https://pictora.example/p/p42",
+      "author": {
+        "id": "a42",
+        "handle": "@horizon_girlies",
+        "display_name": "horizon girlies 💅",
+        "created_at": "2025-06-14",
+        "signals": [
+          {
+            "id": "s-a42-account_age",
+            "kind": "account_age",
+            "label": "Active since 2025",
+            "tone": "neutral",
+            "explanation": "This account was created in 2025.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "📊 NEW POLL: Soldane +15 with young voters!! 💅✨ it's giving LANDSLIDE. Verrik who?? #Soldane2026",
+      "image": "/posts/p42.svg",
+      "created_at": "2026-11-20T06:55:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n27",
+          "post_id": "p42",
+          "text": "This was an open online vote on a student magazine's page with 312 clicks, where anyone could vote several times. It is not a sampled poll, and no sampled poll shows a 15-point gap among under-30s.",
+          "author": "curious-maple-18",
+          "created_at": "2026-11-20T08:15:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.43,
+          "f_n": -0.07,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.95,
+              "ratings": 256
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.91,
+              "ratings": 244
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p06",
+      "url": "https://pictora.example/p/p06",
+      "author": {
+        "id": "a14",
+        "handle": "@odile_ferrant",
+        "display_name": "Odile Ferrant",
+        "created_at": "2020-08-26",
+        "signals": [
+          {
+            "id": "s-a14-account_age",
+            "kind": "account_age",
+            "label": "Active since 2020",
+            "tone": "neutral",
+            "explanation": "This account was created in 2020.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "A photo going around claims to show ballot boxes dumped in the Harrow canal. Look closely.",
+      "image": "/posts/p06.svg",
+      "created_at": "2026-11-20T06:40:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n03",
+          "post_id": "p06",
+          "text": "The photo is from the 2021 flood clean-up and the boxes are recycling crates. Harbour Watch published the uncropped original at the time.",
+          "author": "patient-ferry-51",
+          "created_at": "2026-11-20T10:28:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Flood clean-up, Harrow canal, 2021",
+              "url": "https://harbour-watch.example/2021/flood-clean-up"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.46,
+          "f_n": -0.01,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.95,
+              "ratings": 235
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.97,
+              "ratings": 227
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p05",
+      "url": "https://pictora.example/p/p05",
+      "author": {
+        "id": "a22",
+        "handle": "@knots_and_clay",
+        "display_name": "Knots and Clay",
+        "created_at": "2023-08-05",
+        "signals": [
+          {
+            "id": "s-a22-account_age",
+            "kind": "account_age",
+            "label": "Active since 2023",
+            "tone": "neutral",
+            "explanation": "This account was created in 2023.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "New scarf on the needles. The colour is called 'storm harbour' and I believe it.",
+      "image": "/posts/p05.svg",
+      "created_at": "2026-11-20T06:10:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p41",
+      "url": "https://pictora.example/p/p41",
+      "author": {
+        "id": "a33",
+        "handle": "@verdane_truth_now",
+        "display_name": "VERDANE TRUTH NOW 🔥",
+        "created_at": "2026-11-02",
+        "signals": [
+          {
+            "id": "s-a33-account_age",
+            "kind": "account_age",
+            "label": "New account",
+            "tone": "caution",
+            "explanation": "This account was created 18 days ago.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "🎧 LEAKED AUDIO: Soldane tells donors \"the election is already arranged\" 😱😱 listen before it's GONE ⏳ #leak #rigged",
+      "image": "/reels/p41.svg",
+      "created_at": "2026-11-20T05:55:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n24",
+          "post_id": "p41",
+          "text": "Two audio labs consulted by Canal Nord 7 found the artefacts of a synthetic voice. The \"donor dinner\" is dated to an evening when she was on a televised hospital visit, and nobody has provided an original file.",
+          "author": "level-orchard-15",
+          "created_at": "2026-11-20T09:21:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "The 'donor dinner' audio, examined",
+              "url": "https://canalnord7.example/news/donor-audio"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.44,
+          "f_n": -0.06,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.97,
+              "ratings": 272
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.91,
+              "ratings": 252
+            }
+          ]
+        },
+        {
+          "id": "n25",
+          "post_id": "p41",
+          "text": "Obviously fake. Renewal is desperate.",
+          "author": "plain-compass-51",
+          "created_at": "2026-11-20T11:13:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.07,
+          "f_n": -0.79,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.92,
+              "ratings": 255
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.07,
+              "ratings": 240
+            }
+          ]
+        },
+        {
+          "id": "n26",
+          "post_id": "p41",
+          "text": "Sounds exactly like her to me.",
+          "author": "patient-ferry-51",
+          "created_at": "2026-11-20T11:26:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.07,
+          "f_n": 0.77,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.09,
+              "ratings": 237
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.89,
+              "ratings": 244
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p04",
+      "url": "https://pictora.example/p/p04",
+      "author": {
+        "id": "a09",
+        "handle": "@caspar_dunmore",
+        "display_name": "Caspar Dunmore",
+        "created_at": "2023-04-03",
+        "signals": [
+          {
+            "id": "s-a09-account_age",
+            "kind": "account_age",
+            "label": "Active since 2023",
+            "tone": "neutral",
+            "explanation": "This account was created in 2023.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "They want to ban diesel tractors by next year. How are we supposed to work the fields?",
+      "image": "/posts/p04.svg",
+      "created_at": "2026-11-20T05:10:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n01",
+          "post_id": "p04",
+          "text": "The published bill ends sales of new diesel tractors from 2035. It does not affect machines already in use.",
+          "author": "curious-maple-18",
+          "created_at": "2026-11-20T05:48:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Agricultural machinery bill, article 4",
+              "url": "https://parliament.example/bills/2026-118"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.44,
+          "f_n": 0.0,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.93,
+              "ratings": 238
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.92,
+              "ratings": 264
+            }
+          ]
+        },
+        {
+          "id": "n02",
+          "post_id": "p04",
+          "text": "Tractors are too loud anyway.",
+          "author": "early-harbour-45",
+          "created_at": "2026-11-20T07:14:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": -0.2,
+          "f_n": -0.06,
+          "shown": false,
+          "reason": "Not enough raters found this note helpful, whatever their camp.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.21,
+              "ratings": 262
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.18,
+              "ratings": 264
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p40",
+      "url": "https://pictora.example/p/p40",
+      "author": {
+        "id": "a35",
+        "handle": "@daily_shock_vd",
+        "display_name": "Daily Shock",
+        "created_at": "2025-08-09",
+        "signals": [
+          {
+            "id": "s-a35-account_age",
+            "kind": "account_age",
+            "label": "Active since 2025",
+            "tone": "neutral",
+            "explanation": "This account was created in 2025.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "🐋💔 The Ostrel wind farm has KILLED 300 whales and nobody talks about it 😡 \"green\" energy = dead oceans 🌊 #stopthewindfarm",
+      "image": "/posts/p40.svg",
+      "created_at": "2026-11-20T04:50:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n22",
+          "post_id": "p40",
+          "text": "Three whale strandings were recorded on the Verdane coast this year, none of them near Ostrel, where construction has not started. The figure of 300 is a ten-year worldwide count with no link to wind farms.",
+          "author": "patient-ferry-51",
+          "created_at": "2026-11-20T08:50:00Z",
+          "sources": [
+            {
+              "kind": "link",
+              "title": "Marine strandings register 2026",
+              "url": "https://coast-agency.example/strandings"
+            }
+          ],
+          "machine_written": true,
+          "i_n": 0.44,
+          "f_n": 0.02,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.92,
+              "ratings": 255
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.93,
+              "ratings": 274
+            }
+          ]
+        },
+        {
+          "id": "n23",
+          "post_id": "p40",
+          "text": "The wind lobby will deny everything, as always.",
+          "author": "level-orchard-15",
+          "created_at": "2026-11-20T07:48:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.06,
+          "f_n": 0.8,
+          "shown": false,
+          "reason": "Mostly one camp found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.07,
+              "ratings": 269
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.92,
+              "ratings": 235
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p03",
+      "url": "https://pictora.example/p/p03",
+      "author": {
+        "id": "a21",
+        "handle": "@tess_marlowe",
+        "display_name": "Tess Marlowe",
+        "created_at": "2021-09-14",
+        "signals": [
+          {
+            "id": "s-a21-account_age",
+            "kind": "account_age",
+            "label": "Active since 2021",
+            "tone": "neutral",
+            "explanation": "This account was created in 2021.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Rooftops of the old town from the clock tower. 212 steps.",
+      "image": "/posts/p03.svg",
+      "created_at": "2026-11-20T04:40:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p02",
+      "url": "https://pictora.example/p/p02",
+      "author": {
+        "id": "a20",
+        "handle": "@harrow_by_foot",
+        "display_name": "Harrow by Foot",
+        "created_at": "2023-01-22",
+        "signals": [
+          {
+            "id": "s-a20-account_age",
+            "kind": "account_age",
+            "label": "Active since 2023",
+            "tone": "neutral",
+            "explanation": "This account was created in 2023.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Low tide at the Verdane estuary. You can walk out to the markers.",
+      "image": "/posts/p02.svg",
+      "created_at": "2026-11-20T04:10:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    },
+    {
+      "id": "p39",
+      "url": "https://pictora.example/p/p39",
+      "author": {
+        "id": "a35",
+        "handle": "@daily_shock_vd",
+        "display_name": "Daily Shock",
+        "created_at": "2025-08-09",
+        "signals": [
+          {
+            "id": "s-a35-account_age",
+            "kind": "account_age",
+            "label": "Active since 2025",
+            "tone": "neutral",
+            "explanation": "This account was created in 2025.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "😱 Singer Lyra Vance ARRESTED at Harrow airport?? 💔 fans in tears… full story 👉 link in bio 🙏 #LyraVance #pray",
+      "image": "/posts/p39.svg",
+      "created_at": "2026-11-20T03:50:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": [
+        {
+          "id": "n21",
+          "post_id": "p39",
+          "text": "Lyra Vance performed in Ostrel last night and her management says she was not arrested. The page behind the link shows advertising and no article.",
+          "author": "quiet-lantern-52",
+          "created_at": "2026-11-20T10:53:00Z",
+          "sources": [],
+          "machine_written": true,
+          "i_n": 0.43,
+          "f_n": 0.03,
+          "shown": true,
+          "reason": "Raters from both camps found this note helpful.",
+          "scores_source": "model",
+          "camp_helpful_share": [
+            {
+              "camp": "camp_a",
+              "share": 0.91,
+              "ratings": 257
+            },
+            {
+              "camp": "camp_b",
+              "share": 0.94,
+              "ratings": 244
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p01",
+      "url": "https://pictora.example/p/p01",
+      "author": {
+        "id": "a16",
+        "handle": "@sunniva_aldric",
+        "display_name": "Sunniva Aldric",
+        "created_at": "2022-12-01",
+        "signals": [
+          {
+            "id": "s-a16-account_age",
+            "kind": "account_age",
+            "label": "Active since 2022",
+            "tone": "neutral",
+            "explanation": "This account was created in 2022.",
+            "basis": "Public account creation date.",
+            "appealable": true
+          }
+        ]
+      },
+      "text": "Night shift done. Reminder that hospital staff can vote early at the ward office.",
+      "image": "/posts/p01.svg",
+      "created_at": "2026-11-20T03:40:00Z",
+      "machine_written": true,
+      "link": null,
+      "notes": []
+    }
+  ]
+}

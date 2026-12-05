@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<rect width="600" height="600" fill="#0f4c5c"/>
+<text x="48" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="150" fill="#f1faee" opacity="0.25">“</text>
+<text font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#f1faee">
+<tspan x="56" y="262">Night shift done. Reminder</tspan>
+<tspan x="56" y="308">that hospital staff can</tspan>
+<tspan x="56" y="354">vote early at the ward</tspan>
+<tspan x="56" y="400">office.</tspan>
+</text>
+</svg>

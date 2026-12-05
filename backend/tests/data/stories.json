@@ -1,0 +1,85 @@
+[
+  {
+    "id": "s01",
+    "title": "STAND-IN: flood photo said to be from this week",
+    "claim": "STAND-IN: a photo shared as this week's flood in the city centre was taken in 2016",
+    "first_seen": "2026-12-01T09:12:00Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "STAND-IN Fact-check Desk",
+      "headline": "STAND-IN: no, this photo does not show this week's flood",
+      "url": "https://example.org/standin/factcheck-flood",
+      "verdict": "Faux"
+    },
+    "official": {
+      "service": "STAND-IN public service",
+      "headline": "STAND-IN: official flood information",
+      "url": "https://example.org/standin/official-flood"
+    }
+  },
+  {
+    "id": "s02",
+    "title": "STAND-IN: message about a changed voting date",
+    "claim": "STAND-IN: a forwarded message says the voting date has been moved by one week",
+    "first_seen": "2026-12-02T18:40:00Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": true
+    },
+    "factcheck": null,
+    "official": {
+      "service": "STAND-IN public service",
+      "headline": "STAND-IN: official voting calendar",
+      "url": "https://example.org/standin/official-voting"
+    }
+  },
+  {
+    "id": "s03",
+    "title": "STAND-IN: article on a look-alike news site announces a new tax",
+    "claim": "STAND-IN: an article on a site imitating a national newspaper announces a new tax on savings",
+    "first_seen": "2026-12-03T07:05:00Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": true,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null
+  },
+  {
+    "id": "s04",
+    "title": "STAND-IN: video said to show a protest abroad",
+    "claim": "STAND-IN: a video presented as yesterday's protest in a foreign capital was filmed years ago in another country",
+    "first_seen": "2026-12-02T11:20:00Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "STAND-IN Fact-check Desk",
+      "headline": "STAND-IN: this protest video is old and from elsewhere",
+      "url": "https://example.org/standin/factcheck-video",
+      "verdict": "Trompeur"
+    },
+    "official": null
+  },
+  {
+    "id": "s05",
+    "title": "STAND-IN: quote attributed to a scientist about a vaccine",
+    "claim": "STAND-IN: a quote attributed to a well-known scientist about a vaccine was never said",
+    "first_seen": "2026-12-01T15:00:00Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null
+  }
+]

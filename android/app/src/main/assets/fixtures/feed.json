@@ -1,0 +1,623 @@
+[
+ {
+  "story": {
+   "id": "s20",
+   "title": "Red snow alert: chain text message about Grenoble",
+   "claim": "A chain message claims: URGENT red snow alert in Grenoble tonight, do not take the car under any circumstances and keep your children at home.",
+   "status": "no_note",
+   "first_seen": "2026-12-03T09:06:39Z",
+   "reports": 2567,
+   "signals": {
+    "impersonation": false,
+    "copy_paste": true,
+    "voting": false,
+    "burst": 177.4,
+    "coordinated": false
+   }
+  },
+  "scope": "france",
+  "pick": "trending",
+  "notes": [],
+  "cards": [
+   {
+    "type": "none"
+   }
+  ],
+  "extra": {
+   "category": "chain message",
+   "region": "Auvergne-Rhône-Alpes",
+   "summary": "A forwarded message announces a red snow alert in Grenoble tonight and tells people not to take the car under any circumstances and to keep children at home. Near-identical copies are spreading fast."
+  }
+ },
+ {
+  "story": {
+   "id": "s01",
+   "title": "Imitation Courrier du Rhône article about tap water in Lyon",
+   "claim": "An article says Lyon's tap water is banned for consumption for ten days.",
+   "status": "noted",
+   "first_seen": "2026-12-03T09:05:11Z",
+   "reports": 2114,
+   "signals": {
+    "impersonation": true,
+    "copy_paste": false,
+    "voting": false,
+    "burst": 208.8,
+    "coordinated": false
+   }
+  },
+  "scope": "france",
+  "pick": "trending",
+  "notes": [
+   {
+    "note_id": "n01",
+    "text": "The address quoted in the posts is not that of the newspaper Le Courrier du Rhône, whose official site is different. The Lyon metropolitan water service had published no restriction on consumption as of 2 December. The site contains a single article and was registered a few days earlier.",
+    "sources": [
+     {
+      "title": "Statement from the Lyon metropolitan water service, 2 December",
+      "url": "https://concorde-app.vercel.app/source?story=s01&note=n01&i=1"
+     },
+     {
+      "title": "Official home page of Le Courrier du Rhône",
+      "url": "https://concorde-app.vercel.app/source?story=s01&note=n01&i=2"
+     }
+    ],
+    "status": "agreed",
+    "rated": false,
+    "released": {
+     "cells": {
+      "A_yes": 56,
+      "A_no": 1,
+      "B_yes": 71,
+      "B_no": 16,
+      "N_yes": 0,
+      "N_no": 0
+     },
+     "epsilon": null,
+     "n": 144
+    }
+   },
+   {
+    "note_id": "n02",
+    "text": "It seems the site is not the real newspaper. Better to check with your town hall.",
+    "sources": [
+     {
+      "title": "Observation by the editors of a local blog",
+      "url": "https://concorde-app.vercel.app/source?story=s01&note=n02&i=1"
+     }
+    ],
+    "status": "no_agreement",
+    "rated": false,
+    "released": {
+     "cells": {
+      "A_yes": 38,
+      "A_no": 33,
+      "B_yes": 25,
+      "B_no": 37,
+      "N_yes": 0,
+      "N_no": 0
+     },
+     "epsilon": null,
+     "n": 133
+    }
+   }
+  ],
+  "cards": [
+   {
+    "type": "note",
+    "note_id": "n01",
+    "text": "The address quoted in the posts is not that of the newspaper Le Courrier du Rhône, whose official site is different. The Lyon metropolitan water service had published no restriction on consumption as of 2 December. The site contains a single article and was registered a few days earlier.",
+    "sources": [
+     {
+      "title": "Statement from the Lyon metropolitan water service, 2 December",
+      "url": "https://concorde-app.vercel.app/source?story=s01&note=n01&i=1"
+     },
+     {
+      "title": "Official home page of Le Courrier du Rhône",
+      "url": "https://concorde-app.vercel.app/source?story=s01&note=n01&i=2"
+     }
+    ],
+    "badge": "cross_side",
+    "meta": "rated by 144 people"
+   },
+   {
+    "type": "factcheck",
+    "publisher": "Vérif Hebdo",
+    "headline": "No, tap water is not banned in Lyon: the article comes from a fake site",
+    "verdict": "False",
+    "url": "https://concorde-app.vercel.app/source?story=s01&fc=1"
+   }
+  ],
+  "extra": {
+   "category": "fake site",
+   "region": "Auvergne-Rhône-Alpes",
+   "summary": "A single-article site dressed as a Lyon newspaper says tap water is banned for ten days because of nitrate pollution. It carries the paper's logo, and several posts urge people to stock up on bottled water."
+  }
+ },
+ {
+  "story": {
+   "id": "s03",
+   "title": "Rumour of a vote postponed by a week because of a strike",
+   "claim": "Messages claim that Sunday's vote is postponed by a week because of a strike.",
+   "status": "noted",
+   "first_seen": "2026-12-03T09:46:05Z",
+   "reports": 2016,
+   "signals": {
+    "impersonation": false,
+    "copy_paste": true,
+    "voting": true,
+    "burst": 270.7,
+    "coordinated": false
+   }
+  },
+  "scope": "france",
+  "pick": "trending",
+  "notes": [
+   {
+    "note_id": "n04",
+    "text": "No election date has been changed: the official calendar is set by decree and remains unchanged. Polling stations open on Sunday at the usual times, according to the official elections site. The message circulates in identical form on several platforms, which is typical of chain messages.",
+    "sources": [
+     {
+      "title": "Electoral calendar published by the Ministry of the Interior",
+      "url": "https://concorde-app.vercel.app/source?story=s03&note=n04&i=1"
+     },
+     {
+      "title": "Statement from the Villeurbanne town hall, 1 December",
+      "url": "https://concorde-app.vercel.app/source?story=s03&note=n04&i=2"
+     }
+    ],
+    "status": "agreed",
+    "rated": false,
+    "released": {
+     "cells": {
+      "A_yes": 52,
+      "A_no": 8,
+      "B_yes": 47,
+      "B_no": 11,
+      "N_yes": 0,
+      "N_no": 0
+     },
+     "epsilon": null,
+     "n": 118
+    }
+   }
+  ],
+  "cards": [
+   {
+    "type": "note",
+    "note_id": "n04",
+    "text": "No election date has been changed: the official calendar is set by decree and remains unchanged. Polling stations open on Sunday at the usual times, according to the official elections site. The message circulates in identical form on several platforms, which is typical of chain messages.",
+    "sources": [
+     {
+      "title": "Electoral calendar published by the Ministry of the Interior",
+      "url": "https://concorde-app.vercel.app/source?story=s03&note=n04&i=1"
+     },
+     {
+      "title": "Statement from the Villeurbanne town hall, 1 December",
+      "url": "https://concorde-app.vercel.app/source?story=s03&note=n04&i=2"
+     }
+    ],
+    "badge": "cross_side",
+    "meta": "rated by 118 people"
+   },
+   {
+    "type": "official",
+    "service": "Ministry of the Interior · Elections",
+    "headline": "Official dates, times and places for voting",
+    "url": "https://www.elections.interieur.gouv.fr"
+   }
+  ],
+  "extra": {
+   "category": "voting procedure",
+   "region": "France",
+   "summary": "The same sentence, almost word for word, says Sunday's vote is postponed by a week because of a strike and tells people not to go. It circulates in near-identical form on four platforms."
+  }
+ },
+ {
+  "story": {
+   "id": "s24",
+   "title": "Image of a giant jellyfish on the Promenade des Anglais",
+   "claim": "An image shows a giant jellyfish washed up on the beach by the Promenade des Anglais in Nice.",
+   "status": "under_review",
+   "first_seen": "2026-11-30T23:44:16Z",
+   "reports": 514,
+   "signals": {
+    "impersonation": false,
+    "copy_paste": false,
+    "voting": false,
+    "burst": 0.0,
+    "coordinated": false
+   }
+  },
+  "scope": "france",
+  "pick": "trending",
+  "notes": [
+   {
+    "note_id": "n26",
+    "text": "The image shows the typical flaws of artificial intelligence generation: the shadows don't match and the passers-by's hands are deformed. No report or beach closure has been recorded in Nice. A giant jellyfish of this size is unknown on French coasts.",
+    "sources": [
+     {
+      "title": "Image analysis by the Pixel Vérité laboratory, 2 December 2026",
+      "url": "https://concorde-app.vercel.app/source?story=s24&note=n26&i=1"
+     },
+     {
+      "title": "Municipal bathing order, Nice, 1 December 2026",
+      "url": "https://concorde-app.vercel.app/source?story=s24&note=n26&i=2"
+     }
+    ],
+    "status": "open",
+    "rated": false
+   },
+   {
+    "note_id": "n27",
+    "text": "Seaside towns have every reason to stay quiet about anything that frightens tourists, so the absence of an official report proves little. The image should still be treated with caution.",
+    "sources": [
+     {
+      "title": "Comment thread in a local group, 3 December 2026",
+      "url": "https://concorde-app.vercel.app/source?story=s24&note=n27&i=1"
+     }
+    ],
+    "status": "open",
+    "rated": false
+   }
+  ],
+  "cards": [
+   {
+    "type": "under_review",
+    "count": 2,
+    "ratings": 0,
+    "needed": 1000
+   },
+   {
+    "type": "factcheck",
+    "publisher": "Décrypte",
+    "headline": "This giant jellyfish is an AI-generated image",
+    "verdict": "False",
+    "url": "https://concorde-app.vercel.app/source?story=s24&fc=1"
+   }
+  ],
+  "extra": {
+   "category": "ai image",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "summary": "An image shows a giant jellyfish washed up on the beach by the Promenade des Anglais in Nice, with passers-by around it. It is shared as a photo taken this week."
+  }
+ },
+ {
+  "story": {
+   "id": "s04",
+   "title": "Rumour of a new mandatory voter card to be able to vote",
+   "claim": "Posts say a new voter card is required, to be requested online, or people won't be able to vote.",
+   "status": "under_review",
+   "first_seen": "2026-12-01T01:37:37Z",
+   "reports": 452,
+   "signals": {
+    "impersonation": false,
+    "copy_paste": false,
+    "voting": true,
+    "burst": 0.0,
+    "coordinated": false
+   }
+  },
+  "scope": "france",
+  "pick": "trending",
+  "notes": [
+   {
+    "note_id": "n05",
+    "text": "To vote, you must be on the electoral roll and show ID; the voter card is not mandatory at a polling station. No new card to request before the election has been announced. You can check your registration on the official public service website.",
+    "sources": [
+     {
+      "title": "Practical guide \"Voting\", official government website",
+      "url": "https://concorde-app.vercel.app/source?story=s04&note=n05&i=1"
+     },
+     {
+      "title": "Besançon town hall page on registrations, November",
+      "url": "https://concorde-app.vercel.app/source?story=s04&note=n05&i=2"
+     }
+    ],
+    "status": "open",
+    "rated": false
+   }
+  ],
+  "cards": [
+   {
+    "type": "under_review",
+    "count": 1,
+    "ratings": 0,
+    "needed": 1000
+   }
+  ],
+  "extra": {
+   "category": "voting procedure",
+   "region": "France",
+   "summary": "Posts say a new voter card must be requested online before the election, and that without it nobody will be allowed to vote. Some carry a link to a request form."
+  }
+ },
+ {
+  "story": {
+   "id": "s06",
+   "title": "Old flood photo presented as recent in Bordeaux",
+   "claim": "A photo of a street under a metre of water is presented as taken in Bordeaux this week.",
+   "status": "noted",
+   "first_seen": "2026-11-28T20:13:43Z",
+   "reports": 116,
+   "signals": {
+    "impersonation": false,
+    "copy_paste": false,
+    "voting": false,
+    "burst": 0.0,
+    "coordinated": false
+   }
+  },
+  "scope": "france",
+  "pick": "trending",
+  "notes": [
+   {
+    "note_id": "n06",
+    "text": "The photo has been circulating since at least 2018 and was taken during a flood in another town, as shown by the visible sign and a reverse image search. The flood forecasting service reports no red alert level in Bordeaux this week. Water levels of rivers can be checked live on the official site.",
+    "sources": [
+     {
+      "title": "Regional daily newspaper archives, 2018 gallery",
+      "url": "https://concorde-app.vercel.app/source?story=s06&note=n06&i=1"
+     },
+     {
+      "title": "Flood forecasting service bulletin, 2 December",
+      "url": "https://concorde-app.vercel.app/source?story=s06&note=n06&i=2"
+     }
+    ],
+    "status": "agreed",
+    "rated": false,
+    "released": {
+     "cells": {
+      "A_yes": 78,
+      "A_no": 6,
+      "B_yes": 46,
+      "B_no": 20,
+      "N_yes": 0,
+      "N_no": 0
+     },
+     "epsilon": null,
+     "n": 150
+    }
+   }
+  ],
+  "cards": [
+   {
+    "type": "note",
+    "note_id": "n06",
+    "text": "The photo has been circulating since at least 2018 and was taken during a flood in another town, as shown by the visible sign and a reverse image search. The flood forecasting service reports no red alert level in Bordeaux this week. Water levels of rivers can be checked live on the official site.",
+    "sources": [
+     {
+      "title": "Regional daily newspaper archives, 2018 gallery",
+      "url": "https://concorde-app.vercel.app/source?story=s06&note=n06&i=1"
+     },
+     {
+      "title": "Flood forecasting service bulletin, 2 December",
+      "url": "https://concorde-app.vercel.app/source?story=s06&note=n06&i=2"
+     }
+    ],
+    "badge": "cross_side",
+    "meta": "rated by 150 people"
+   },
+   {
+    "type": "factcheck",
+    "publisher": "Vérif Hebdo",
+    "headline": "This flood photo was not taken in Bordeaux this week",
+    "verdict": "Out of context",
+    "url": "https://concorde-app.vercel.app/source?story=s06&fc=1"
+   },
+   {
+    "type": "official",
+    "service": "Vigicrues",
+    "headline": "Water levels and flood alerts in real time",
+    "url": "https://www.vigicrues.gouv.fr"
+   }
+  ],
+  "extra": {
+   "category": "old footage",
+   "region": "Nouvelle-Aquitaine",
+   "summary": "A photo of a street under a metre of water is shared as taken in Bordeaux this week, after several days of rain. A shop sign visible in the picture has led readers to question where it was taken."
+  }
+ },
+ {
+  "story": {
+   "id": "p17",
+   "title": "Electoral Board quietly purges 40,000 voters",
+   "claim": "BREAKING: the Electoral Board secretly removed 40,000 voters from the register. Read it before it is deleted.",
+   "status": "noted",
+   "first_seen": "2026-11-20T10:30:35Z",
+   "reports": 4,
+   "signals": {
+    "impersonation": false,
+    "copy_paste": false,
+    "voting": false,
+    "burst": 0.0,
+    "coordinated": false
+   }
+  },
+  "scope": "world",
+  "pick": "trending",
+  "notes": [
+   {
+    "note_id": "seed-n12",
+    "text": "The Electoral Board's published audit says the removals were 31,870 deceased persons and 8,242 duplicate entries. The list of removal reasons is public.",
+    "sources": [
+     {
+      "title": "Register audit 2026",
+      "url": "https://electoral-board.example/audit-2026"
+     }
+    ],
+    "status": "agreed",
+    "rated": false,
+    "released": {
+     "cells": {
+      "A_yes": 258,
+      "A_no": 14,
+      "B_yes": 232,
+      "B_no": 22,
+      "N_yes": 0,
+      "N_no": 0
+     },
+     "epsilon": null,
+     "n": 526
+    }
+   },
+   {
+    "note_id": "seed-n13",
+    "text": "The usual Renewal Front scaremongering. Nobody should fall for it.",
+    "sources": [],
+    "status": "no_agreement",
+    "rated": false,
+    "released": {
+     "cells": {
+      "A_yes": 228,
+      "A_no": 24,
+      "B_yes": 23,
+      "B_no": 241,
+      "N_yes": 0,
+      "N_no": 0
+     },
+     "epsilon": null,
+     "n": 516
+    }
+   },
+   {
+    "note_id": "seed-n14",
+    "text": "The Board has been in Horizon's pocket for years. Of course they deny it.",
+    "sources": [],
+    "status": "no_agreement",
+    "rated": false,
+    "released": {
+     "cells": {
+      "A_yes": 25,
+      "A_no": 214,
+      "B_yes": 225,
+      "B_no": 25,
+      "N_yes": 0,
+      "N_no": 0
+     },
+     "epsilon": null,
+     "n": 489
+    }
+   }
+  ],
+  "cards": [
+   {
+    "type": "note",
+    "note_id": "seed-n12",
+    "text": "The Electoral Board's published audit says the removals were 31,870 deceased persons and 8,242 duplicate entries. The list of removal reasons is public.",
+    "sources": [
+     {
+      "title": "Register audit 2026",
+      "url": "https://electoral-board.example/audit-2026"
+     }
+    ],
+    "badge": "cross_side",
+    "meta": "rated by 526 people"
+   }
+  ],
+  "extra": {
+   "layer": "seed",
+   "simulated": true,
+   "machine_written": true,
+   "link": {
+    "domain": "verdane-courrier.example",
+    "title": "Electoral Board quietly purges 40,000 voters",
+    "signals": [
+     {
+      "id": "s-clone-lookalike_domain",
+      "kind": "lookalike_domain",
+      "label": "Look-alike domain",
+      "tone": "caution",
+      "explanation": "This domain differs by one letter from verdane-courier.example, the site of The Verdane Courier, and was first seen 3 days ago.",
+      "basis": "Public domain registration date and name similarity to a known outlet.",
+      "appealable": true
+     }
+    ]
+   }
+  }
+ },
+ {
+  "story": {
+   "id": "p09",
+   "title": "Our transport plan made every regional train free for under-26s. Ridership is up 60%.",
+   "claim": "Our transport plan made every regional train free for under-26s. Ridership is up 60%.",
+   "status": "noted",
+   "first_seen": "2026-11-20T08:28:04Z",
+   "reports": 1,
+   "signals": {
+    "impersonation": false,
+    "copy_paste": false,
+    "voting": false,
+    "burst": 0.0,
+    "coordinated": false
+   }
+  },
+  "scope": "world",
+  "pick": "trending",
+  "notes": [
+   {
+    "note_id": "seed-n04",
+    "text": "Regional trains are free for under-26s on weekends and holidays only. The operator reports a 60% rise in weekend trips by under-26s, not in total ridership.",
+    "sources": [
+     {
+      "title": "Regional rail: youth fares and ridership",
+      "url": "https://verdane-rail.example/reports/youth-fares"
+     }
+    ],
+    "status": "agreed",
+    "rated": false,
+    "released": {
+     "cells": {
+      "A_yes": 256,
+      "A_no": 21,
+      "B_yes": 201,
+      "B_no": 26,
+      "N_yes": 0,
+      "N_no": 0
+     },
+     "epsilon": null,
+     "n": 504
+    }
+   },
+   {
+    "note_id": "seed-n05",
+    "text": "Paid for with your taxes while rural roads crumble. Typical Horizon propaganda.",
+    "sources": [],
+    "status": "no_agreement",
+    "rated": false,
+    "released": {
+     "cells": {
+      "A_yes": 27,
+      "A_no": 212,
+      "B_yes": 239,
+      "B_no": 21,
+      "N_yes": 0,
+      "N_no": 0
+     },
+     "epsilon": null,
+     "n": 499
+    }
+   }
+  ],
+  "cards": [
+   {
+    "type": "note",
+    "note_id": "seed-n04",
+    "text": "Regional trains are free for under-26s on weekends and holidays only. The operator reports a 60% rise in weekend trips by under-26s, not in total ridership.",
+    "sources": [
+     {
+      "title": "Regional rail: youth fares and ridership",
+      "url": "https://verdane-rail.example/reports/youth-fares"
+     }
+    ],
+    "badge": "cross_side",
+    "meta": "rated by 504 people"
+   }
+  ],
+  "extra": {
+   "layer": "seed",
+   "simulated": true,
+   "machine_written": true,
+   "link": null
+  }
+ }
+]

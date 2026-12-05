@@ -1,0 +1,447 @@
+{
+ "settings": {
+  "K": 150,
+  "C": 3.0,
+  "delta": 1e-06,
+  "noise_seeds": [
+   0,
+   1,
+   2
+  ],
+  "neighbouring": "replace one user",
+  "note": "simulated users; epsilon is for the simulation's parameters, not for a deployment"
+ },
+ "seeds": [
+  {
+   "seed": 1,
+   "agreement_with_seed_1": 1.0,
+   "vs_truth": 1.0,
+   "margin": 0.1282
+  },
+  {
+   "seed": 2,
+   "agreement_with_seed_1": 1.0,
+   "vs_truth": 1.0,
+   "margin": 0.1326
+  },
+  {
+   "seed": 3,
+   "agreement_with_seed_1": 1.0,
+   "vs_truth": 1.0,
+   "margin": 0.1117
+  },
+  {
+   "seed": 4,
+   "agreement_with_seed_1": 1.0,
+   "vs_truth": 1.0,
+   "margin": 0.1128
+  },
+  {
+   "seed": 5,
+   "agreement_with_seed_1": 1.0,
+   "vs_truth": 1.0,
+   "margin": 0.1191
+  }
+ ],
+ "campaign": [
+  {
+   "share": 0.0,
+   "target_score": 0.538,
+   "target_shown": true,
+   "target_shown_noisy": [
+    false,
+    true,
+    true
+   ],
+   "others_vs_truth": 1.0
+  },
+  {
+   "share": 0.02,
+   "target_score": 0.468,
+   "target_shown": true,
+   "target_shown_noisy": [
+    false,
+    true,
+    true
+   ],
+   "others_vs_truth": 1.0
+  },
+  {
+   "share": 0.05,
+   "target_score": 0.384,
+   "target_shown": false,
+   "target_shown_noisy": [
+    false,
+    false,
+    true
+   ],
+   "others_vs_truth": 1.0
+  },
+  {
+   "share": 0.1,
+   "target_score": 0.283,
+   "target_shown": false,
+   "target_shown_noisy": [
+    false,
+    false,
+    false
+   ],
+   "others_vs_truth": 1.0
+  },
+  {
+   "share": 0.2,
+   "target_score": 0.139,
+   "target_shown": false,
+   "target_shown_noisy": [
+    false,
+    false,
+    false
+   ],
+   "others_vs_truth": 1.0
+  }
+ ],
+ "density": [
+  {
+   "n": 2000,
+   "N": 60,
+   "ratings_per_note": 500,
+   "eps": 8.0,
+   "sigma": 2.753,
+   "agreement": 0.9333,
+   "worst": 0.9333,
+   "base_vs_truth": 1.0
+  },
+  {
+   "n": 2000,
+   "N": 120,
+   "ratings_per_note": 250,
+   "eps": 8.0,
+   "sigma": 2.753,
+   "agreement": 0.8028,
+   "worst": 0.7917,
+   "base_vs_truth": 1.0
+  },
+  {
+   "n": 2000,
+   "N": 240,
+   "ratings_per_note": 125,
+   "eps": 8.0,
+   "sigma": 2.753,
+   "agreement": 0.7472,
+   "worst": 0.7417,
+   "base_vs_truth": 1.0
+  },
+  {
+   "n": 2000,
+   "N": 480,
+   "ratings_per_note": 62,
+   "eps": 8.0,
+   "sigma": 2.753,
+   "agreement": 0.7299,
+   "worst": 0.7208,
+   "base_vs_truth": 1.0
+  }
+ ],
+ "users": [
+  {
+   "n": 500,
+   "variant": "central",
+   "eps": 2.0,
+   "sigma": 10.78,
+   "agreement": 0.6611,
+   "worst": 0.6167,
+   "base_vs_truth": 1.0,
+   "chance": 0.6833
+  },
+  {
+   "n": 500,
+   "variant": "central",
+   "eps": 8.0,
+   "sigma": 3.197,
+   "agreement": 0.7167,
+   "worst": 0.6833,
+   "base_vs_truth": 1.0,
+   "chance": 0.6833
+  },
+  {
+   "n": 500,
+   "variant": "network",
+   "eps": 2.0,
+   "sigma": 13.731,
+   "agreement": 0.6778,
+   "worst": 0.65,
+   "base_vs_truth": 1.0,
+   "chance": 0.6833
+  },
+  {
+   "n": 500,
+   "variant": "network",
+   "eps": 8.0,
+   "sigma": 4.239,
+   "agreement": 0.7167,
+   "worst": 0.7,
+   "base_vs_truth": 1.0,
+   "chance": 0.6833
+  },
+  {
+   "n": 500,
+   "variant": "local",
+   "eps": 2.0,
+   "sigma": 166.369,
+   "agreement": 0.6778,
+   "worst": 0.6667,
+   "base_vs_truth": 1.0,
+   "chance": 0.6833
+  },
+  {
+   "n": 500,
+   "variant": "local",
+   "eps": 8.0,
+   "sigma": 48.948,
+   "agreement": 0.6556,
+   "worst": 0.6333,
+   "base_vs_truth": 1.0,
+   "chance": 0.6833
+  },
+  {
+   "n": 1000,
+   "variant": "central",
+   "eps": 2.0,
+   "sigma": 7.625,
+   "agreement": 0.7444,
+   "worst": 0.7167,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 1000,
+   "variant": "central",
+   "eps": 8.0,
+   "sigma": 2.261,
+   "agreement": 0.8944,
+   "worst": 0.8167,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 1000,
+   "variant": "network",
+   "eps": 2.0,
+   "sigma": 10.157,
+   "agreement": 0.7444,
+   "worst": 0.7,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 1000,
+   "variant": "network",
+   "eps": 8.0,
+   "sigma": 3.334,
+   "agreement": 0.8333,
+   "worst": 0.7833,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 1000,
+   "variant": "local",
+   "eps": 2.0,
+   "sigma": 166.372,
+   "agreement": 0.8,
+   "worst": 0.7833,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 1000,
+   "variant": "local",
+   "eps": 8.0,
+   "sigma": 48.949,
+   "agreement": 0.7444,
+   "worst": 0.7167,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 2000,
+   "variant": "central",
+   "eps": 2.0,
+   "sigma": 5.392,
+   "agreement": 0.7833,
+   "worst": 0.75,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 2000,
+   "variant": "central",
+   "eps": 8.0,
+   "sigma": 1.599,
+   "agreement": 0.9833,
+   "worst": 0.9667,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 2000,
+   "variant": "network",
+   "eps": 2.0,
+   "sigma": 7.804,
+   "agreement": 0.7667,
+   "worst": 0.7167,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 2000,
+   "variant": "network",
+   "eps": 8.0,
+   "sigma": 2.753,
+   "agreement": 0.9333,
+   "worst": 0.9333,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 2000,
+   "variant": "local",
+   "eps": 2.0,
+   "sigma": 166.374,
+   "agreement": 0.7722,
+   "worst": 0.7667,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 2000,
+   "variant": "local",
+   "eps": 8.0,
+   "sigma": 48.95,
+   "agreement": 0.7833,
+   "worst": 0.7667,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 4000,
+   "variant": "central",
+   "eps": 2.0,
+   "sigma": 3.813,
+   "agreement": 0.9389,
+   "worst": 0.9333,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 4000,
+   "variant": "central",
+   "eps": 8.0,
+   "sigma": 1.131,
+   "agreement": 1.0,
+   "worst": 1.0,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 4000,
+   "variant": "network",
+   "eps": 2.0,
+   "sigma": 6.093,
+   "agreement": 0.8444,
+   "worst": 0.8333,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 4000,
+   "variant": "network",
+   "eps": 8.0,
+   "sigma": 2.311,
+   "agreement": 0.9889,
+   "worst": 0.9833,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 4000,
+   "variant": "local",
+   "eps": 2.0,
+   "sigma": 166.374,
+   "agreement": 0.7944,
+   "worst": 0.7833,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 4000,
+   "variant": "local",
+   "eps": 8.0,
+   "sigma": 48.95,
+   "agreement": 0.7833,
+   "worst": 0.7167,
+   "base_vs_truth": 1.0,
+   "chance": 0.8
+  },
+  {
+   "n": 8000,
+   "variant": "central",
+   "eps": 2.0,
+   "sigma": 2.7,
+   "agreement": 0.9833,
+   "worst": 0.9667,
+   "base_vs_truth": 1.0,
+   "chance": 0.7667
+  },
+  {
+   "n": 8000,
+   "variant": "central",
+   "eps": 8.0,
+   "sigma": 0.801,
+   "agreement": 1.0,
+   "worst": 1.0,
+   "base_vs_truth": 1.0,
+   "chance": 0.7667
+  },
+  {
+   "n": 8000,
+   "variant": "network",
+   "eps": 2.0,
+   "sigma": 4.675,
+   "agreement": 0.9333,
+   "worst": 0.9167,
+   "base_vs_truth": 1.0,
+   "chance": 0.7667
+  },
+  {
+   "n": 8000,
+   "variant": "network",
+   "eps": 8.0,
+   "sigma": 1.912,
+   "agreement": 0.9944,
+   "worst": 0.9833,
+   "base_vs_truth": 1.0,
+   "chance": 0.7667
+  },
+  {
+   "n": 8000,
+   "variant": "local",
+   "eps": 2.0,
+   "sigma": 166.374,
+   "agreement": 0.7444,
+   "worst": 0.7333,
+   "base_vs_truth": 1.0,
+   "chance": 0.7667
+  },
+  {
+   "n": 8000,
+   "variant": "local",
+   "eps": 8.0,
+   "sigma": 48.95,
+   "agreement": 0.7333,
+   "worst": 0.7167,
+   "base_vs_truth": 1.0,
+   "chance": 0.7667
+  }
+ ]
+}

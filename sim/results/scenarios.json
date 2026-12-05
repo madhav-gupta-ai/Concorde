@@ -1,0 +1,662 @@
+{
+ "settings": {
+  "K": 150,
+  "C": 3.0,
+  "delta": 1e-06,
+  "variant": "network",
+  "noise_seeds": [
+   0,
+   1,
+   2
+  ],
+  "n_sim": 8000,
+  "adoption": 0.1,
+  "note": "scenario calculation by rescaled noise on resampled Polis data; no run has millions of users; epsilon was not computed for the scenario sizes; see the file header of sim/scenarios.py for the assumptions"
+ },
+ "rows": [
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "check: 64000 resampled users (really run)",
+   "check": true,
+   "users": 64000,
+   "participation": 0.274875,
+   "participation_label": "as in the data",
+   "raters_per_note": 17592,
+   "noise_multiplier": 0.3536,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "check: 64000 resampled users (really run)",
+   "check": true,
+   "users": 64000,
+   "participation": 0.274875,
+   "participation_label": "as in the data",
+   "raters_per_note": 17592,
+   "noise_multiplier": 0.3536,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "Instagram, France, 10% adoption",
+   "check": false,
+   "users": 2820000,
+   "participation": 6e-05,
+   "participation_label": "0.006% (X Community Notes today: about 72 ratings per note, 1.15 million contributors)",
+   "raters_per_note": 169,
+   "noise_multiplier": 244.0082,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    1,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "Instagram, France, 10% adoption",
+   "check": false,
+   "users": 2820000,
+   "participation": 6e-05,
+   "participation_label": "0.006% (X Community Notes today: about 72 ratings per note, 1.15 million contributors)",
+   "raters_per_note": 169,
+   "noise_multiplier": 244.0082,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    1,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    3,
+    2,
+    0
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "Instagram, France, 10% adoption",
+   "check": false,
+   "users": 2820000,
+   "participation": 0.001,
+   "participation_label": "0.1%",
+   "raters_per_note": 2820,
+   "noise_multiplier": 14.6405,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    0,
+    1,
+    0
+   ],
+   "wrongly_shown": [
+    8,
+    3,
+    5
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "Instagram, France, 10% adoption",
+   "check": false,
+   "users": 2820000,
+   "participation": 0.001,
+   "participation_label": "0.1%",
+   "raters_per_note": 2820,
+   "noise_multiplier": 14.6405,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    1,
+    1,
+    0
+   ],
+   "wrongly_shown": [
+    14,
+    6,
+    12
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "Instagram, France, 10% adoption",
+   "check": false,
+   "users": 2820000,
+   "participation": 0.01,
+   "participation_label": "1%",
+   "raters_per_note": 28200,
+   "noise_multiplier": 1.464,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    2,
+    2,
+    0
+   ],
+   "wrongly_shown": [
+    14,
+    11,
+    6
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "Instagram, France, 10% adoption",
+   "check": false,
+   "users": 2820000,
+   "participation": 0.01,
+   "participation_label": "1%",
+   "raters_per_note": 28200,
+   "noise_multiplier": 1.464,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    6,
+    5,
+    9
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "Instagram, worldwide, 10% adoption",
+   "check": false,
+   "users": 300000000,
+   "participation": 6e-05,
+   "participation_label": "0.006% (X Community Notes today: about 72 ratings per note, 1.15 million contributors)",
+   "raters_per_note": 18000,
+   "noise_multiplier": 23.6575,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    0,
+    1,
+    0
+   ],
+   "wrongly_shown": [
+    8,
+    0,
+    7
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "Instagram, worldwide, 10% adoption",
+   "check": false,
+   "users": 300000000,
+   "participation": 6e-05,
+   "participation_label": "0.006% (X Community Notes today: about 72 ratings per note, 1.15 million contributors)",
+   "raters_per_note": 18000,
+   "noise_multiplier": 23.6575,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    1,
+    1,
+    0
+   ],
+   "wrongly_shown": [
+    6,
+    8,
+    6
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "Instagram, worldwide, 10% adoption",
+   "check": false,
+   "users": 300000000,
+   "participation": 0.001,
+   "participation_label": "0.1%",
+   "raters_per_note": 300000,
+   "noise_multiplier": 1.4194,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    2,
+    2,
+    0
+   ],
+   "wrongly_shown": [
+    14,
+    10,
+    7
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "Instagram, worldwide, 10% adoption",
+   "check": false,
+   "users": 300000000,
+   "participation": 0.001,
+   "participation_label": "0.1%",
+   "raters_per_note": 300000,
+   "noise_multiplier": 1.4194,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    6,
+    5,
+    8
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "Instagram, worldwide, 10% adoption",
+   "check": false,
+   "users": 300000000,
+   "participation": 0.01,
+   "participation_label": "1%",
+   "raters_per_note": 3000000,
+   "noise_multiplier": 0.1419,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "scenario": "Instagram, worldwide, 10% adoption",
+   "check": false,
+   "users": 300000000,
+   "participation": 0.01,
+   "participation_label": "1%",
+   "raters_per_note": 3000000,
+   "noise_multiplier": 0.1419,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 4,
+   "statements": 99,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "check: 64000 resampled users (really run)",
+   "check": true,
+   "users": 64000,
+   "participation": 0.08025,
+   "participation_label": "as in the data",
+   "raters_per_note": 5136,
+   "noise_multiplier": 0.3536,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    7,
+    5,
+    6
+   ],
+   "wrongly_shown": [
+    27,
+    21,
+    18
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "check: 64000 resampled users (really run)",
+   "check": true,
+   "users": 64000,
+   "participation": 0.08025,
+   "participation_label": "as in the data",
+   "raters_per_note": 5136,
+   "noise_multiplier": 0.3536,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    10,
+    10,
+    8
+   ],
+   "wrongly_shown": [
+    6,
+    2,
+    2
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "Instagram, France, 10% adoption",
+   "check": false,
+   "users": 2820000,
+   "participation": 6e-05,
+   "participation_label": "0.006% (X Community Notes today: about 72 ratings per note, 1.15 million contributors)",
+   "raters_per_note": 169,
+   "noise_multiplier": 71.2384,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    1,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    9,
+    7,
+    5
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "Instagram, France, 10% adoption",
+   "check": false,
+   "users": 2820000,
+   "participation": 6e-05,
+   "participation_label": "0.006% (X Community Notes today: about 72 ratings per note, 1.15 million contributors)",
+   "raters_per_note": 169,
+   "noise_multiplier": 71.2384,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    0,
+    0,
+    1
+   ],
+   "wrongly_shown": [
+    18,
+    19,
+    12
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "Instagram, France, 10% adoption",
+   "check": false,
+   "users": 2820000,
+   "participation": 0.001,
+   "participation_label": "0.1%",
+   "raters_per_note": 2820,
+   "noise_multiplier": 4.2743,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    1,
+    1,
+    2
+   ],
+   "wrongly_shown": [
+    48,
+    60,
+    54
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "Instagram, France, 10% adoption",
+   "check": false,
+   "users": 2820000,
+   "participation": 0.001,
+   "participation_label": "0.1%",
+   "raters_per_note": 2820,
+   "noise_multiplier": 4.2743,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    2,
+    0,
+    1
+   ],
+   "wrongly_shown": [
+    61,
+    51,
+    42
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "Instagram, France, 10% adoption",
+   "check": false,
+   "users": 2820000,
+   "participation": 0.01,
+   "participation_label": "1%",
+   "raters_per_note": 28200,
+   "noise_multiplier": 0.4274,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    6,
+    2,
+    2
+   ],
+   "wrongly_shown": [
+    41,
+    28,
+    23
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "Instagram, France, 10% adoption",
+   "check": false,
+   "users": 2820000,
+   "participation": 0.01,
+   "participation_label": "1%",
+   "raters_per_note": 28200,
+   "noise_multiplier": 0.4274,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    10,
+    9,
+    8
+   ],
+   "wrongly_shown": [
+    9,
+    2,
+    3
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "Instagram, worldwide, 10% adoption",
+   "check": false,
+   "users": 300000000,
+   "participation": 6e-05,
+   "participation_label": "0.006% (X Community Notes today: about 72 ratings per note, 1.15 million contributors)",
+   "raters_per_note": 18000,
+   "noise_multiplier": 6.9068,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    1,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    49,
+    42,
+    49
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "Instagram, worldwide, 10% adoption",
+   "check": false,
+   "users": 300000000,
+   "participation": 6e-05,
+   "participation_label": "0.006% (X Community Notes today: about 72 ratings per note, 1.15 million contributors)",
+   "raters_per_note": 18000,
+   "noise_multiplier": 6.9068,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    0,
+    0,
+    2
+   ],
+   "wrongly_shown": [
+    58,
+    60,
+    59
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "Instagram, worldwide, 10% adoption",
+   "check": false,
+   "users": 300000000,
+   "participation": 0.001,
+   "participation_label": "0.1%",
+   "raters_per_note": 300000,
+   "noise_multiplier": 0.4144,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    6,
+    2,
+    4
+   ],
+   "wrongly_shown": [
+    39,
+    27,
+    23
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "Instagram, worldwide, 10% adoption",
+   "check": false,
+   "users": 300000000,
+   "participation": 0.001,
+   "participation_label": "0.1%",
+   "raters_per_note": 300000,
+   "noise_multiplier": 0.4144,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    10,
+    9,
+    8
+   ],
+   "wrongly_shown": [
+    9,
+    2,
+    3
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "Instagram, worldwide, 10% adoption",
+   "check": false,
+   "users": 300000000,
+   "participation": 0.01,
+   "participation_label": "1%",
+   "raters_per_note": 3000000,
+   "noise_multiplier": 0.0414,
+   "sigma_for_eps_at_8000_users": 2.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    11,
+    10,
+    11
+   ],
+   "wrongly_shown": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "scenario": "Instagram, worldwide, 10% adoption",
+   "check": false,
+   "users": 300000000,
+   "participation": 0.01,
+   "participation_label": "1%",
+   "raters_per_note": 3000000,
+   "noise_multiplier": 0.0414,
+   "sigma_for_eps_at_8000_users": 8.0,
+   "shown_without_noise": 12,
+   "statements": 609,
+   "kept": [
+    11,
+    11,
+    11
+   ],
+   "wrongly_shown": [
+    1,
+    1,
+    1
+   ]
+  }
+ ]
+}

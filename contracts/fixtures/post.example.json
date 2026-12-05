@@ -1,0 +1,86 @@
+{
+  "id": "p60",
+  "url": "https://pictora.example/p/p60",
+  "author": {
+    "id": "a35",
+    "handle": "@daily_shock_vd",
+    "display_name": "Daily Shock",
+    "created_at": "2025-08-09",
+    "signals": [
+      {
+        "id": "s-a35-account_age",
+        "kind": "account_age",
+        "label": "Active since 2025",
+        "tone": "neutral",
+        "explanation": "This account was created in 2025.",
+        "basis": "Public account creation date.",
+        "appealable": true
+      }
+    ]
+  },
+  "text": "🚨🚨 BREAKING: Harrow tap water CONTAMINATED — do NOT drink!! 💧☠️ The council is hiding it 😡 SHARE before they take this down ⬇️⬇️ #Harrow #wakeup",
+  "image": "/posts/p60.svg",
+  "created_at": "2026-11-20T11:52:00Z",
+  "machine_written": true,
+  "link": null,
+  "notes": [
+    {
+      "id": "n50",
+      "post_id": "p60",
+      "text": "Harrow Water's notice from this morning covers three streets (Quay Street, Mill Lane, Dock Row) after a pipe repair: boil water there until 18:00. The rest of the network is not affected.",
+      "author": "curious-maple-18",
+      "created_at": "2026-11-20T11:59:00Z",
+      "sources": [
+        {
+          "kind": "link",
+          "title": "Service notice: Quay Street pipe repair",
+          "url": "https://harrow-water.example/notices/quay-street"
+        }
+      ],
+      "machine_written": true,
+      "i_n": 0.45,
+      "f_n": 0.04,
+      "shown": true,
+      "reason": "Raters from both camps found this note helpful.",
+      "scores_source": "model",
+      "camp_helpful_share": [
+        {
+          "camp": "camp_a",
+          "share": 0.93,
+          "ratings": 235
+        },
+        {
+          "camp": "camp_b",
+          "share": 0.95,
+          "ratings": 257
+        }
+      ]
+    },
+    {
+      "id": "n51",
+      "post_id": "p60",
+      "text": "A Renewal-run council that cannot even keep the water clean. Remember that on election day.",
+      "author": "level-orchard-15",
+      "created_at": "2026-11-20T11:54:00Z",
+      "sources": [],
+      "machine_written": true,
+      "i_n": 0.08,
+      "f_n": -0.78,
+      "shown": false,
+      "reason": "Mostly one camp found this note helpful.",
+      "scores_source": "model",
+      "camp_helpful_share": [
+        {
+          "camp": "camp_a",
+          "share": 0.88,
+          "ratings": 281
+        },
+        {
+          "camp": "camp_b",
+          "share": 0.12,
+          "ratings": 230
+        }
+      ]
+    }
+  ]
+}

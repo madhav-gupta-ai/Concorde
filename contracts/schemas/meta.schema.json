@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://concorde.invalid/schemas/meta.schema.json",
+  "title": "Demo metadata",
+  "description": "Facts about the simulated world that every view needs: the fixed 'now', the publication thresholds, the camp labels.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["simulated", "seed", "demo_now", "scores_source", "thresholds", "camps"],
+  "properties": {
+    "simulated": { "const": true },
+    "seed": { "type": "integer" },
+    "demo_now": { "type": "string", "description": "Fixed 'now' of the demo world, so relative times never change." },
+    "scores_source": { "enum": ["mock", "model", "token"] },
+    "thresholds": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["i_n_min", "f_n_abs_max"],
+      "properties": {
+        "i_n_min": { "type": "number" },
+        "f_n_abs_max": { "type": "number" }
+      }
+    },
+    "camps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "label"],
+        "properties": { "id": { "type": "string" }, "label": { "type": "string" } }
+      }
+    }
+  }
+}

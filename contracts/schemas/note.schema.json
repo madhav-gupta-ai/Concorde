@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://concorde.invalid/schemas/note.schema.json",
+  "title": "Community note",
+  "description": "A note under a post with its public bridging parameters. Shown if i_n >= 0.40 and abs(f_n) < 0.5.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "post_id", "text", "author", "created_at", "sources", "machine_written", "i_n", "f_n", "shown", "reason", "scores_source", "camp_helpful_share"],
+  "properties": {
+    "id": { "type": "string" },
+    "post_id": { "type": "string" },
+    "text": { "type": "string" },
+    "author": { "type": "string", "description": "The note writer's alias. Never a real name or a host-platform handle." },
+    "created_at": { "type": "string", "format": "date-time" },
+    "sources": {
+      "description": "What the note cites. Optional for the writer, so the list may be empty.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "title"],
+        "properties": {
+          "kind": { "enum": ["link", "pdf", "image"] },
+          "title": { "type": "string" },
+          "url": { "type": "string", "description": "A web address." },
+          "file": { "type": "string", "description": "Name of a document Concorde holds (extension/data/sources/)." }
+        }
+      }
+    },
+    "machine_written": { "type": "boolean", "description": "True if a language model drafted the text. The interface must label it." },
+    "i_n": { "type": "number", "description": "Note score: helpfulness not explained by viewpoint. Public." },
+    "f_n": { "type": "number", "description": "Note side. Public." },
+    "shown": { "type": "boolean" },
+    "reason": { "type": "string", "description": "One sentence explaining the decision." },
+    "scores_source": { "enum": ["mock", "model", "token"], "description": "mock = seeded placeholder, model = piece 2, token = piece 3." },
+    "camp_helpful_share": {
+      "description": "Share of 'helpful' ratings per camp. A simulated aggregate for the demo; never per user.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["camp", "share", "ratings"],
+        "properties": {
+          "camp": { "type": "string" },
+          "share": { "type": "number", "minimum": 0, "maximum": 1 },
+          "ratings": { "type": "integer", "minimum": 0, "description": "Number of ratings behind the share." }
+        }
+      }
+    }
+  }
+}

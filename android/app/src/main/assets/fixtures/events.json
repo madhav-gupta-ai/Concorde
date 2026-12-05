@@ -1,0 +1,416 @@
+[
+ {
+  "id": "e07",
+  "title": "Disinformation and Democratic Sovereignty Hackathon",
+  "kind": "conference",
+  "speaker_org": "Artefact",
+  "speaker": "Organised by Artefact at the Adopt AI summit",
+  "circle": "All circles",
+  "circle_id": null,
+  "city": "Paris",
+  "place": "Grand Palais, Adopt AI summit",
+  "format": "In person",
+  "starts": "2026-12-02T13:00:00+01:00",
+  "ends": "2026-12-04T18:00:00+01:00",
+  "host": "Team LIXIES",
+  "open_to": "members",
+  "seats": 140,
+  "going": 140,
+  "topics": [
+   "democratic sovereignty",
+   "citizen-led",
+   "monitoring network"
+  ],
+  "description": "Three days at the Grand Palais on democratic resilience against influence campaigns. Concorde answers Challenge 4: how to build a sustainable, year-round network of vigilant citizens that resists political infiltration and amplifies government services nationwide.",
+  "agenda": [
+   "Wednesday: opening ceremony and first build",
+   "Thursday: talks, mentors and pitch coaching",
+   "Friday: semi-final at the tables, final pitches, closing ceremony"
+  ]
+ },
+ {
+  "id": "e08",
+  "title": "Soirée Concorde: December evening",
+  "kind": "soiree",
+  "circle": "Cercle Paris-Est",
+  "circle_id": "c01",
+  "city": "Paris",
+  "place": "Café associatif Le Passe-Temps, Paris 11e",
+  "format": "In person",
+  "starts": "2026-12-03T19:00:00+01:00",
+  "ends": "2026-12-03T20:00:00+01:00",
+  "host": "Yanis B.",
+  "open_to": "everyone",
+  "seats": 40,
+  "going": 38,
+  "topics": [
+   "rating",
+   "writing"
+  ],
+  "description": "The monthly hour: rate ten notes with people you have never met, write on the week's stories, and talk through one story the room did not agree on. Nobody's politics is asked or recorded.",
+  "agenda": [
+   "Rate together: 10 notes drawn for the room",
+   "Write a note on a story from this week's Watchlist",
+   "One story we did not agree on"
+  ]
+ },
+ {
+  "id": "e09",
+  "title": "Platforms in an election year: what the Digital Services Act asks",
+  "kind": "talk",
+  "series": "Concorde Talks",
+  "speaker_org": "Arcom",
+  "speaker": "Speaker from Arcom",
+  "circle": "Cercle des lecteurs du Sillon",
+  "circle_id": "c04",
+  "city": "Rennes",
+  "place": "Newsroom of Les Nouvelles du Sillon, and live stream",
+  "format": "In person and live stream",
+  "starts": "2026-12-09T18:30:00+01:00",
+  "ends": "2026-12-09T20:00:00+01:00",
+  "host": "Maëlle G.",
+  "open_to": "everyone",
+  "seats": 80,
+  "going": 64,
+  "topics": [
+   "platform regulation",
+   "elections",
+   "systemic risk"
+  ],
+  "description": "What very large platforms owe the public before an election: risk assessments, transparency on recommender systems, access for researchers. And what a citizen can do with a notice-and-action button.",
+  "agenda": [
+   "Systemic risk, in plain words",
+   "What a platform must publish, and where to read it",
+   "Questions from the room and from the stream"
+  ]
+ },
+ {
+  "id": "e10",
+  "title": "Soirée Concorde: chain messages in winter",
+  "kind": "soiree",
+  "circle": "Cercle Croix-Rousse",
+  "circle_id": "c03",
+  "city": "Lyon",
+  "place": "Médiathèque des Pentes, auditorium",
+  "format": "In person",
+  "starts": "2026-12-10T19:00:00+01:00",
+  "ends": "2026-12-10T20:00:00+01:00",
+  "host": "Inès M.",
+  "open_to": "everyone",
+  "seats": 50,
+  "going": 33,
+  "topics": [
+   "chain messages",
+   "alerts"
+  ],
+  "description": "Snow alerts, school closures and train strikes arrive by forwarded message every December. What a real alert looks like, and who publishes it.",
+  "agenda": [
+   "What an official alert always contains",
+   "Rate together: 12 notes drawn for the room",
+   "One story we did not agree on"
+  ]
+ },
+ {
+  "id": "e11",
+  "title": "Democratic sovereignty: who gets to say what is false?",
+  "kind": "panel",
+  "series": "Concorde Talks",
+  "speaker_org": "Artefact, CNIL",
+  "speaker": "Speakers from Artefact and the CNIL, with the editor of Les Nouvelles du Sillon",
+  "circle": "Cercle Paris-Est",
+  "circle_id": "c01",
+  "city": "Paris",
+  "place": "Café associatif Le Passe-Temps, Paris 11e, and live stream",
+  "format": "In person and live stream",
+  "starts": "2026-12-15T18:30:00+01:00",
+  "ends": "2026-12-15T20:15:00+01:00",
+  "host": "Camille R.",
+  "open_to": "everyone",
+  "seats": 90,
+  "going": 77,
+  "topics": [
+   "democratic sovereignty",
+   "trust",
+   "regulation"
+  ],
+  "description": "The State does not rule on what is true, and a platform owner can change its rules overnight. A panel on where judgment should sit instead, and on what a citizen-led network must prove before anyone trusts it.",
+  "agenda": [
+   "Three views in ten minutes each",
+   "The room votes on the hardest question, then asks it",
+   "What Concorde should publish next year"
+  ]
+ },
+ {
+  "id": "e12",
+  "title": "Soirée Concorde: scams that use a public logo",
+  "kind": "soiree",
+  "circle": "Cercle Lille-Moulins",
+  "circle_id": "c06",
+  "city": "Lille",
+  "place": "Maison de quartier de Moulins, main hall",
+  "format": "In person",
+  "starts": "2026-12-16T19:00:00+01:00",
+  "ends": "2026-12-16T20:00:00+01:00",
+  "host": "Margaux V.",
+  "open_to": "everyone",
+  "seats": 40,
+  "going": 21,
+  "topics": [
+   "scams",
+   "official information"
+  ],
+  "description": "Refunds, bonuses and parcel fees that ask for a card number. When the right answer is a public service, the card points to it; the circle walks through where to report.",
+  "agenda": [
+   "Three messages, one pattern",
+   "Rate together: 12 notes drawn for the room",
+   "Where to report, and what happens next"
+  ]
+ },
+ {
+  "id": "e13",
+  "title": "First evening in Oloron",
+  "kind": "soiree",
+  "circle": "Cercle du Piémont",
+  "circle_id": "c14",
+  "city": "Oloron-Sainte-Marie",
+  "place": "Salle des fêtes, small room",
+  "format": "In person",
+  "starts": "2026-12-17T18:30:00+01:00",
+  "ends": "2026-12-17T19:30:00+01:00",
+  "host": "Pierre E.",
+  "open_to": "everyone",
+  "seats": 25,
+  "going": 12,
+  "topics": [
+   "new circle"
+  ],
+  "description": "The youngest circle meets outside Pau for the first time. No account needed to come: an hour to see how a note is rated and to decide whether this is for you.",
+  "agenda": [
+   "What Concorde is, in ten minutes",
+   "Rate together: 8 notes drawn for the room",
+   "Who wants to host the next one"
+  ]
+ },
+ {
+  "id": "e14",
+  "title": "Welcome evening for new members",
+  "kind": "welcome",
+  "circle": "Cercle de l'Île",
+  "circle_id": "c09",
+  "city": "Nantes",
+  "place": "Café associatif La Passerelle",
+  "format": "In person",
+  "starts": "2027-01-07T19:00:00+01:00",
+  "ends": "2027-01-07T20:00:00+01:00",
+  "host": "Chloé T.",
+  "open_to": "everyone",
+  "seats": 30,
+  "going": 9,
+  "topics": [
+   "getting started"
+  ],
+  "description": "For people in their first two weeks. Two Animateurs welcome you in person, which is also the first step for anyone who wants to write notes later.",
+  "agenda": [
+   "Share a post to Concorde, on your own phone",
+   "Five practice ratings, discussed aloud",
+   "The charter, point by point"
+  ]
+ },
+ {
+  "id": "e15",
+  "title": "Writing workshop: one claim, one source",
+  "kind": "workshop",
+  "circle": "Cercle Arnaud-Bernard",
+  "circle_id": "c08",
+  "city": "Toulouse",
+  "place": "Maison de quartier Arnaud-Bernard, first floor",
+  "format": "In person",
+  "starts": "2027-01-12T18:30:00+01:00",
+  "ends": "2027-01-12T20:00:00+01:00",
+  "host": "Nora S.",
+  "open_to": "members",
+  "seats": 16,
+  "going": 7,
+  "topics": [
+   "writing",
+   "sources"
+  ],
+  "description": "The workshop a member takes to become a Rédacteur: a note cites a source, is about the post and not the person, and states facts.",
+  "agenda": [
+   "What a note may be about: facts and provenance",
+   "Write a note in 500 characters with one source",
+   "Swap, criticise, rewrite"
+  ]
+ },
+ {
+  "id": "e16",
+  "title": "Spotting copy-paste campaigns with open-source tools",
+  "kind": "masterclass",
+  "series": "Concorde Talks",
+  "speaker_org": "VIGINUM",
+  "speaker": "Speaker from VIGINUM",
+  "circle": "All circles",
+  "circle_id": null,
+  "city": "Online",
+  "place": "Live stream, with a shared notebook",
+  "format": "Online",
+  "starts": "2027-01-13T18:30:00+01:00",
+  "ends": "2027-01-13T20:00:00+01:00",
+  "host": "Olivier C.",
+  "open_to": "everyone",
+  "seats": 500,
+  "going": 204,
+  "topics": [
+   "copy-paste",
+   "open source",
+   "coordination"
+  ],
+  "description": "Many accounts posting near-identical text is a fact about content, not an accusation. A hands-on session on detecting duplicated text across posts with open-source tooling, and on what the signal can and cannot tell you.",
+  "agenda": [
+   "Near-identical text: rewording, translation, emoji",
+   "Running the detection on a public sample",
+   "Coordination is not proof of bad faith"
+  ]
+ },
+ {
+  "id": "e17",
+  "title": "Privacy by design in civic technology",
+  "kind": "talk",
+  "series": "Concorde Talks",
+  "speaker_org": "CNIL",
+  "speaker": "Speaker from the CNIL",
+  "circle": "Cercle Croix-Rousse",
+  "circle_id": "c03",
+  "city": "Lyon",
+  "place": "Médiathèque des Pentes, auditorium, and live stream",
+  "format": "In person and live stream",
+  "starts": "2027-01-20T18:30:00+01:00",
+  "ends": "2027-01-20T20:00:00+01:00",
+  "host": "Inès M.",
+  "open_to": "everyone",
+  "seats": 110,
+  "going": 58,
+  "topics": [
+   "privacy",
+   "on-device",
+   "civic tech"
+  ],
+  "description": "Keeping personal computation on the device, counting instead of collecting, and writing an impact assessment before the first user. What a volunteer project should get right from its first line of code.",
+  "agenda": [
+   "Local processing and minimisation",
+   "An impact assessment a small team can write",
+   "Questions from the room and from the stream"
+  ]
+ },
+ {
+  "id": "e18",
+  "title": "Training day for Animateurs",
+  "kind": "training",
+  "circle": "All circles",
+  "circle_id": null,
+  "city": "Lyon",
+  "place": "Médiathèque des Pentes, auditorium",
+  "format": "In person",
+  "starts": "2027-01-23T10:00:00+01:00",
+  "ends": "2027-01-23T16:30:00+01:00",
+  "host": "Inès M. and Camille R.",
+  "open_to": "members",
+  "seats": 36,
+  "going": 22,
+  "topics": [
+   "running a circle",
+   "balance"
+  ],
+  "description": "A day for the people who run circles, and for those about to start one: holding a room where people disagree, welcoming newcomers in person, and keeping a circle balanced.",
+  "agenda": [
+   "Morning: running the hour, from door to goodbye",
+   "Afternoon: when the room splits in two",
+   "Recruiting beyond people like us"
+  ]
+ },
+ {
+  "id": "e19",
+  "title": "From one circle to a nationwide network",
+  "kind": "talk",
+  "series": "Concorde Talks",
+  "speaker_org": "Artefact",
+  "speaker": "Speaker from Artefact",
+  "circle": "Cercle Lille-Moulins",
+  "circle_id": "c06",
+  "city": "Lille",
+  "place": "Maison de quartier de Moulins, main hall, and live stream",
+  "format": "In person and live stream",
+  "starts": "2027-01-27T18:30:00+01:00",
+  "ends": "2027-01-27T20:00:00+01:00",
+  "host": "Margaux V.",
+  "open_to": "everyone",
+  "seats": 100,
+  "going": 37,
+  "topics": [
+   "scaling",
+   "sustainability",
+   "nationwide"
+  ],
+  "description": "What it takes for a volunteer network to last all year and reach every region: light infrastructure, clear roles, and numbers published honestly. Lessons from scaling data projects, applied to a citizen-led one.",
+  "agenda": [
+   "What breaks first when a network grows",
+   "Costs, roles and rhythm that last",
+   "Questions from the room and from the stream"
+  ]
+ },
+ {
+  "id": "e20",
+  "title": "Election periods: procedure, provenance and nothing else",
+  "kind": "panel",
+  "series": "Concorde Talks",
+  "speaker_org": "Arcom, VIGINUM",
+  "speaker": "Speakers from Arcom and VIGINUM, with two Concorde Rédacteurs",
+  "circle": "Cercle des Deux Rives",
+  "circle_id": "c07",
+  "city": "Strasbourg",
+  "place": "Maison des associations, main room, and live stream",
+  "format": "In person and live stream",
+  "starts": "2027-02-03T18:30:00+01:00",
+  "ends": "2027-02-03T20:15:00+01:00",
+  "host": "Léa W.",
+  "open_to": "everyone",
+  "seats": 120,
+  "going": 45,
+  "topics": [
+   "elections",
+   "voting procedure",
+   "political infiltration"
+  ],
+  "description": "How a citizen network stays useful and out of the campaign: no notes on what candidates say, only on fabricated media, cloned mastheads, recycled images and false voting instructions. And how it resists being captured by one camp.",
+  "agenda": [
+   "What public services watch for before a vote",
+   "The election rule, tested on four real cases",
+   "How a network resists political infiltration"
+  ]
+ },
+ {
+  "id": "e21",
+  "title": "Annual assembly and council draw",
+  "kind": "assembly",
+  "circle": "All circles",
+  "circle_id": null,
+  "city": "Paris",
+  "place": "Café associatif Le Passe-Temps, Paris 11e, and online",
+  "format": "In person and online",
+  "starts": "2027-02-06T14:00:00+01:00",
+  "ends": "2027-02-06T17:00:00+01:00",
+  "host": "The Conseil",
+  "open_to": "members",
+  "seats": 120,
+  "going": 48,
+  "topics": [
+   "governance"
+  ],
+  "description": "Members vote on the accounts and elect six council seats. The other six are drawn by lot among active members, in the room, with the draw shown on screen.",
+  "agenda": [
+   "The year's accounts and the balance report",
+   "Election of six council seats",
+   "Public draw of the six other seats"
+  ]
+ }
+]

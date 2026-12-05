@@ -1,0 +1,16 @@
+[
+  {
+    "id": "s01",
+    "title": "FIXTURE: flood photo said to be from this week",
+    "claim": "FIXTURE: a photo shared as this week's flood was taken in 2016.",
+    "status": "noted",
+    "first_seen": "2026-12-01T09:12:00Z",
+    "reports": 42,
+    "signals": {
+      "impersonation": false,
+      "copy_paste": true,
+      "voting": false,
+      "burst": 3.4
+    }
+  }
+]

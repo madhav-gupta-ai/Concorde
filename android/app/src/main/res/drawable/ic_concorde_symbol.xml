@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Concorde symbol (brand/concorde-symbol-on-light.svg), on a square canvas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <group android:translateX="10" android:translateY="10">
+        <path
+            android:pathData="M34.38,38.53 A20,20 0 1,0 34.38,61.47"
+            android:strokeColor="#FF3B2F"
+            android:strokeWidth="11" />
+        <path
+            android:pathData="M65.62,38.53 A20,20 0 1,1 65.62,61.47"
+            android:strokeColor="#0C0B14"
+            android:strokeWidth="11" />
+        <path
+            android:pathData="M50,12 L50,88"
+            android:strokeColor="#9A97AE"
+            android:strokeWidth="5" />
+    </group>
+</vector>

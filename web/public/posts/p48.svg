@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<rect width="600" height="600" fill="#f3ecd9"/>
+<text text-anchor="middle" font-size="52" font-family="'Old English Text MT', 'Lucida Blackletter', Georgia, serif" font-weight="700" fill="#1a1a1a"><tspan x="300" y="82">The Harrow Herring</tspan></text>
+<rect x="40" y="100" width="520" height="4" fill="#1a1a1a"/><rect x="40" y="108" width="520" height="1.5" fill="#1a1a1a"/>
+<text text-anchor="middle" font-size="13" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#3a3a3a" letter-spacing="1"><tspan x="300" y="130">FRIDAY 20 NOVEMBER 2026  ·  PRICE: YOUR TRUST  ·  LATE EDITION</tspan></text>
+<rect x="40" y="140" width="520" height="1.5" fill="#1a1a1a"/>
+<text text-anchor="middle" font-size="46" font-family="Georgia, 'Times New Roman', serif" font-weight="700" fill="#1a1a1a"><tspan x="300" y="200">Government to tax</tspan><tspan x="300" y="252">rain collected in</tspan><tspan x="300" y="304">garden barrels</tspan></text>
+<rect x="40" y="336" width="250" height="204" fill="#e2d8bd" stroke="#1a1a1a" stroke-width="1.5"/><text x="165" y="488" font-size="140" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" >☔</text>
+<rect x="310" y="342" width="214" height="8" fill="#b9ae93"/>
+<rect x="310" y="362" width="196" height="8" fill="#b9ae93"/>
+<rect x="310" y="382" width="245" height="8" fill="#b9ae93"/>
+<rect x="310" y="402" width="220" height="8" fill="#b9ae93"/>
+<rect x="310" y="422" width="210" height="8" fill="#b9ae93"/>
+<rect x="310" y="442" width="227" height="8" fill="#b9ae93"/>
+<rect x="310" y="462" width="170" height="8" fill="#b9ae93"/>
+<rect x="310" y="482" width="222" height="8" fill="#b9ae93"/>
+<rect x="310" y="502" width="204" height="8" fill="#b9ae93"/>
+<rect x="310" y="522" width="245" height="8" fill="#b9ae93"/>
+<text text-anchor="middle" font-size="11" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#a89f88"><tspan x="300" y="578">Satire. None of this happened.</tspan></text>
+</svg>

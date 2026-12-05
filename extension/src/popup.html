@@ -1,0 +1,59 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Concorde</title>
+<style>
+  /* Same look as the panel (src/content.js) and the site: pale paper, white fields, warm greys, Ink for the
+     words and the one filled button, the reader's own system font. */
+  :root { --ground: #fbfaf6; --card: #fff; --fill: #f2efe8; --fill2: #e7e3da; --ink: #0c0b14; --muted: #676570; --line: #e9e5dc; --field: #cfcabd; --red: #ff3b2f;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif; color-scheme: light; }
+  * { box-sizing: border-box; }
+  ::selection { background: #f0dfa8; color: var(--ink); }
+  body { width: 340px; margin: 0; padding: 0 16px 16px; font: 13px/1.45 var(--sans); background: var(--ground); color: var(--ink); -webkit-font-smoothing: antialiased; }
+  h1 { display: flex; align-items: center; margin: 0 -16px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+  h1 img { height: 20px; display: block; }
+  h2 { margin: 18px 0 6px; font: 700 14px/1.2 var(--sans); }
+  label.switch { margin-left: auto; display: flex; align-items: center; gap: 8px; font: 500 13px/1 var(--sans); color: var(--muted); cursor: pointer; }
+  /* The switch: a track with a knob, Ink when the notes are on. */
+  input[type="checkbox"] { appearance: none; position: relative; width: 36px; height: 22px; margin: 0; border-radius: 999px; background: var(--field); cursor: pointer; transition: background-color .15s ease-out; }
+  input[type="checkbox"]::after { content: ""; position: absolute; left: 2px; top: 2px; width: 18px; height: 18px; border-radius: 50%; background: #fff; transition: transform .15s ease-out; }
+  input[type="checkbox"]:checked { background: var(--ink); }
+  input[type="checkbox"]:checked::after { transform: translateX(14px); }
+  select, button { font: inherit; color: var(--ink); }
+  select { width: 100%; margin: 6px 0 0; padding: 7px 10px; background: var(--card); border: 1px solid var(--field); border-radius: 10px; }
+  input[type="url"] { flex: 1; min-width: 0; padding: 6px 10px; font: 12px/1.4 var(--sans); color: var(--ink); background: var(--card); border: 1px solid var(--field); border-radius: 10px; caret-color: var(--red); }
+  input[type="url"]::placeholder { color: var(--muted); opacity: 1; }
+  select:hover, input[type="url"]:hover { border-color: var(--muted); }
+  select:focus-visible, input[type="url"]:focus-visible { border-color: var(--ink); outline-offset: 0; }
+  .row { display: flex; gap: 6px; margin-bottom: 6px; }
+  button { min-height: 32px; padding: 5px 14px; border: 0; border-radius: 999px; background: var(--fill); font-weight: 600; cursor: pointer; transition: background-color .15s ease-out; }
+  button:hover { background: var(--fill2); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  code { font: 12px/1.4 ui-monospace, Consolas, monospace; word-break: break-all; }
+  ul { margin: 0; padding: 0 12px; list-style: none; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+  ul:empty { display: none; }
+  li { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+  li:last-child { border-bottom: 0; }
+  p { margin: 0; }
+  .dim { color: var(--muted); font-size: 12px; }
+  button + .dim { margin-top: 12px; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+<h1><img src="../icons/logo.svg" alt="Concorde"><label class="switch"><input type="checkbox" id="enabled"> notes on</label></h1>
+<h2>This post</h2>
+<div id="here"></div>
+<h2>Bindings</h2>
+<ul id="list"></ul>
+<h2>Notes from</h2>
+<form class="row" id="server-form">
+  <input type="url" id="server" aria-label="Address of the Concorde server" placeholder="empty: only the list that ships with the extension">
+  <button>Refresh</button>
+</form>
+<p class="dim" id="server-status" role="status"></p>
+<h2>My activity</h2>
+<button id="reset">Clear my ratings and notes</button>
+<p class="dim">One request only: the whole list of noted posts, the same for everyone. It never says which post you read. Ratings and notes stay in this browser.</p>
+<script src="../data/noted-posts.js"></script>
+<script src="../bindings.js"></script>
+<script src="urls.js"></script>
+<script src="server.js"></script>
+<script src="popup.js"></script>

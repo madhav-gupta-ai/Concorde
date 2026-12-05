@@ -1,0 +1,50 @@
+[
+  {
+    "id": "n01",
+    "story_id": "s01",
+    "text": "STAND-IN: this photo was published in June 2016. The city's press release for this week shows different streets.",
+    "sources": [
+      {
+        "title": "STAND-IN: city press release",
+        "url": "https://example.org/standin/press-release"
+      }
+    ],
+    "author": "team"
+  },
+  {
+    "id": "n02",
+    "story_id": "s02",
+    "text": "STAND-IN: the voting date has not changed. The official calendar is linked below.",
+    "sources": [
+      {
+        "title": "STAND-IN: official calendar",
+        "url": "https://example.org/standin/official-voting"
+      }
+    ],
+    "author": "team"
+  },
+  {
+    "id": "n03",
+    "story_id": "s04",
+    "text": "STAND-IN: the video was first posted in 2019 and shows a different country. The original upload is linked.",
+    "sources": [
+      {
+        "title": "STAND-IN: original upload",
+        "url": "https://example.org/standin/original-video"
+      }
+    ],
+    "author": "team"
+  },
+  {
+    "id": "n04",
+    "story_id": "s05",
+    "text": "STAND-IN: no record of this quote exists in the scientist's interviews or publications.",
+    "sources": [
+      {
+        "title": "STAND-IN: interview archive",
+        "url": "https://example.org/standin/archive"
+      }
+    ],
+    "author": "team"
+  }
+]

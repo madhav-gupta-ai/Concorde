@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "simulated": true,
+    "seed": 42,
+    "demo_now": "2026-11-20T12:00:00Z",
+    "scores_source": "model",
+    "thresholds": {
+      "i_n_min": 0.4,
+      "f_n_abs_max": 0.5
+    },
+    "camps": [
+      {
+        "id": "camp_a",
+        "label": "Camp 1"
+      },
+      {
+        "id": "camp_b",
+        "label": "Camp 2"
+      }
+    ]
+  },
+  "url": "https://pictora.example/p/p17",
+  "link": {
+    "domain": "verdane-courrier.example",
+    "title": "Electoral Board quietly purges 40,000 voters",
+    "signals": [
+      {
+        "id": "s-clone-lookalike_domain",
+        "kind": "lookalike_domain",
+        "label": "Look-alike domain",
+        "tone": "caution",
+        "explanation": "This domain differs by one letter from verdane-courier.example, the site of The Verdane Courier, and was first seen 3 days ago.",
+        "basis": "Public domain registration date and name similarity to a known outlet.",
+        "appealable": true
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "n12",
+      "post_id": "p17",
+      "text": "The Electoral Board's published audit says the removals were 31,870 deceased persons and 8,242 duplicate entries. The list of removal reasons is public.",
+      "author": "patient-ferry-51",
+      "created_at": "2026-11-20T10:34:00Z",
+      "sources": [
+        {
+          "kind": "pdf",
+          "title": "Register audit 2026: removals by reason",
+          "file": "register-audit-2026.pdf"
+        },
+        {
+          "kind": "link",
+          "title": "Register audit 2026",
+          "url": "https://electoral-board.example/audit-2026"
+        }
+      ],
+      "machine_written": true,
+      "i_n": 0.43,
+      "f_n": -0.02,
+      "shown": true,
+      "reason": "Raters from both camps found this note helpful.",
+      "scores_source": "model",
+      "camp_helpful_share": [
+        {
+          "camp": "camp_a",
+          "share": 0.93,
+          "ratings": 268
+        },
+        {
+          "camp": "camp_b",
+          "share": 0.9,
+          "ratings": 258
+        }
+      ]
+    },
+    {
+      "id": "n13",
+      "post_id": "p17",
+      "text": "The usual Renewal Front scaremongering. Nobody should fall for it.",
+      "author": "level-orchard-15",
+      "created_at": "2026-11-20T10:58:00Z",
+      "sources": [],
+      "machine_written": true,
+      "i_n": 0.05,
+      "f_n": -0.77,
+      "shown": false,
+      "reason": "Mostly one camp found this note helpful.",
+      "scores_source": "model",
+      "camp_helpful_share": [
+        {
+          "camp": "camp_a",
+          "share": 0.88,
+          "ratings": 259
+        },
+        {
+          "camp": "camp_b",
+          "share": 0.09,
+          "ratings": 257
+        }
+      ]
+    },
+    {
+      "id": "n14",
+      "post_id": "p17",
+      "text": "The Board has been in Horizon's pocket for years. Of course they deny it.",
+      "author": "level-orchard-15",
+      "created_at": "2026-11-20T11:55:00Z",
+      "sources": [],
+      "machine_written": true,
+      "i_n": 0.07,
+      "f_n": 0.77,
+      "shown": false,
+      "reason": "Mostly one camp found this note helpful.",
+      "scores_source": "model",
+      "camp_helpful_share": [
+        {
+          "camp": "camp_a",
+          "share": 0.08,
+          "ratings": 242
+        },
+        {
+          "camp": "camp_b",
+          "share": 0.89,
+          "ratings": 247
+        }
+      ]
+    }
+  ]
+}

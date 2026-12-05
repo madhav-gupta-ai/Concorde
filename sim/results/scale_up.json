@@ -1,0 +1,312 @@
+{
+ "settings": {
+  "K": 150,
+  "C": 3.0,
+  "delta": 1e-06,
+  "variant": "network",
+  "noise_seeds": [
+   0,
+   1,
+   2
+  ],
+  "sigma_from_n": 8000,
+  "source": "Polis openData, CC BY 4.0, https://github.com/compdemocracy/openData",
+  "note": "resampled real participants, not bigger real data; epsilon was NOT computed for these sizes: sigma is the one for 8000 users, assumed to be more than needed"
+ },
+ "rows": [
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 16000,
+   "real_participants": 1797,
+   "statements": 99,
+   "votes_per_statement": 4422,
+   "eps_at_8000_users": 2.0,
+   "sigma": 4.675,
+   "shown_without_noise": 4,
+   "kept": [
+    4,
+    4,
+    2
+   ],
+   "wrongly_shown": [
+    10,
+    6,
+    6
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 16000,
+   "real_participants": 1797,
+   "statements": 99,
+   "votes_per_statement": 4422,
+   "eps_at_8000_users": 8.0,
+   "sigma": 1.912,
+   "shown_without_noise": 4,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    4,
+    2,
+    2
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 32000,
+   "real_participants": 1797,
+   "statements": 99,
+   "votes_per_statement": 8818,
+   "eps_at_8000_users": 2.0,
+   "sigma": 4.675,
+   "shown_without_noise": 4,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 32000,
+   "real_participants": 1797,
+   "statements": 99,
+   "votes_per_statement": 8818,
+   "eps_at_8000_users": 8.0,
+   "sigma": 1.912,
+   "shown_without_noise": 4,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 64000,
+   "real_participants": 1797,
+   "statements": 99,
+   "votes_per_statement": 17697,
+   "eps_at_8000_users": 2.0,
+   "sigma": 4.675,
+   "shown_without_noise": 4,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    5,
+    2,
+    2
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 64000,
+   "real_participants": 1797,
+   "statements": 99,
+   "votes_per_statement": 17697,
+   "eps_at_8000_users": 8.0,
+   "sigma": 1.912,
+   "shown_without_noise": 4,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 128000,
+   "real_participants": 1797,
+   "statements": 99,
+   "votes_per_statement": 35227,
+   "eps_at_8000_users": 2.0,
+   "sigma": 4.675,
+   "shown_without_noise": 4,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    5,
+    1,
+    4
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 128000,
+   "real_participants": 1797,
+   "statements": 99,
+   "votes_per_statement": 35227,
+   "eps_at_8000_users": 8.0,
+   "sigma": 1.912,
+   "shown_without_noise": 4,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    3,
+    1,
+    1
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 16000,
+   "real_participants": 1920,
+   "statements": 609,
+   "votes_per_statement": 1282,
+   "eps_at_8000_users": 2.0,
+   "sigma": 4.675,
+   "shown_without_noise": 13,
+   "kept": [
+    4,
+    1,
+    1
+   ],
+   "wrongly_shown": [
+    57,
+    37,
+    49
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 16000,
+   "real_participants": 1920,
+   "statements": 609,
+   "votes_per_statement": 1282,
+   "eps_at_8000_users": 8.0,
+   "sigma": 1.912,
+   "shown_without_noise": 13,
+   "kept": [
+    10,
+    8,
+    8
+   ],
+   "wrongly_shown": [
+    18,
+    17,
+    13
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 32000,
+   "real_participants": 1920,
+   "statements": 609,
+   "votes_per_statement": 2564,
+   "eps_at_8000_users": 2.0,
+   "sigma": 4.675,
+   "shown_without_noise": 13,
+   "kept": [
+    5,
+    3,
+    5
+   ],
+   "wrongly_shown": [
+    44,
+    27,
+    33
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 32000,
+   "real_participants": 1920,
+   "statements": 609,
+   "votes_per_statement": 2564,
+   "eps_at_8000_users": 8.0,
+   "sigma": 1.912,
+   "shown_without_noise": 13,
+   "kept": [
+    10,
+    9,
+    9
+   ],
+   "wrongly_shown": [
+    9,
+    5,
+    3
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 64000,
+   "real_participants": 1920,
+   "statements": 609,
+   "votes_per_statement": 5173,
+   "eps_at_8000_users": 2.0,
+   "sigma": 4.675,
+   "shown_without_noise": 12,
+   "kept": [
+    6,
+    4,
+    6
+   ],
+   "wrongly_shown": [
+    26,
+    22,
+    15
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 64000,
+   "real_participants": 1920,
+   "statements": 609,
+   "votes_per_statement": 5173,
+   "eps_at_8000_users": 8.0,
+   "sigma": 1.912,
+   "shown_without_noise": 12,
+   "kept": [
+    9,
+    8,
+    8
+   ],
+   "wrongly_shown": [
+    6,
+    3,
+    3
+   ]
+  }
+ ]
+}

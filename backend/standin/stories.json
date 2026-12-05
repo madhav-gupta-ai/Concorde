@@ -1,0 +1,1195 @@
+[
+  {
+    "id": "s01",
+    "title": "Imitation Courrier du Rhône article about tap water in Lyon",
+    "claim": "An article says Lyon's tap water is banned for consumption for ten days.",
+    "first_seen": "2026-12-03T10:22:33Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": true,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "Vérif Hebdo",
+      "headline": "No, tap water is not banned in Lyon: the article comes from a fake site",
+      "verdict": "False",
+      "url": "/source?story=s01&fc=1"
+    },
+    "official": null,
+    "category": "fake site",
+    "region": "Auvergne-Rhône-Alpes",
+    "summary": "A single-article site dressed as a Lyon newspaper says tap water is banned for ten days because of nitrate pollution. It carries the paper's logo, and several posts urge people to stock up on bottled water.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@remi.v_1003",
+      "text": "Did you see the Courrier du Rhône article? Tap water banned in Lyon for 10 days!! I'm running out to buy packs of water"
+    }
+  },
+  {
+    "id": "s02",
+    "title": "Fake health insurance fund site promising a refund",
+    "claim": "A message links to a site promising a 287 euro refund to be claimed with your bank details.",
+    "first_seen": "2026-12-02T20:57:06Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": true,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": {
+      "service": "Cybermalveillance.gouv.fr",
+      "headline": "Recognise and report a phishing message",
+      "url": "https://www.cybermalveillance.gouv.fr"
+    },
+    "category": "scam",
+    "region": "France",
+    "summary": "A message in a health insurance fund's colours promises a refund of 287 euros and links to a form that asks for bank details. It arrives by text and email, and is reposted by people warning their relatives.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@sarah.t_3454",
+      "text": "I got a text from my health insurance fund: refund of €287 pending. The site looks official, I almost entered my card"
+    }
+  },
+  {
+    "id": "s03",
+    "title": "Rumour of a vote postponed by a week because of a strike",
+    "claim": "Messages claim that Sunday's vote is postponed by a week because of a strike.",
+    "first_seen": "2026-12-03T11:03:27Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": true
+    },
+    "factcheck": null,
+    "official": {
+      "service": "Ministry of the Interior · Elections",
+      "headline": "Official dates, times and places for voting",
+      "url": "https://www.elections.interieur.gouv.fr"
+    },
+    "category": "voting procedure",
+    "region": "France",
+    "summary": "The same sentence, almost word for word, says Sunday's vote is postponed by a week because of a strike and tells people not to go. It circulates in near-identical form on four platforms.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@chloe_c_1097",
+      "text": "Urgent: Sunday's vote is postponed by a week because of the strike, don't go!"
+    }
+  },
+  {
+    "id": "s04",
+    "title": "Rumour of a new mandatory voter card to be able to vote",
+    "claim": "Posts say a new voter card is required, to be requested online, or people won't be able to vote.",
+    "first_seen": "2026-12-01T02:54:59Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": true
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "voting procedure",
+    "region": "France",
+    "summary": "Posts say a new voter card must be requested online before the election, and that without it nobody will be allowed to vote. Some carry a link to a request form.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@manon_f_8589",
+      "text": "Apparently you need a new voter card this year or you get turned away at the polling station. Does anyone know how to request it?"
+    }
+  },
+  {
+    "id": "s05",
+    "title": "Chain message about a white van outside schools in Nantes",
+    "claim": "Messages warn of a white van said to be trying to abduct children outside schools in Nantes.",
+    "first_seen": "2026-12-02T19:27:11Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "chain message",
+    "region": "Pays de la Loire",
+    "summary": "A forwarded message warns parents about a white van said to be waiting outside schools in Nantes. It names no school, no date and no source, and is forwarded between parents' groups.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@theo.p_5547",
+      "text": "Parents in Nantes, be careful: a white van is prowling outside the schools, share this as much as possible!"
+    }
+  },
+  {
+    "id": "s06",
+    "title": "Old flood photo presented as recent in Bordeaux",
+    "claim": "A photo of a street under a metre of water is presented as taken in Bordeaux this week.",
+    "first_seen": "2026-11-28T21:31:05Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "Vérif Hebdo",
+      "headline": "This flood photo was not taken in Bordeaux this week",
+      "verdict": "Out of context",
+      "url": "/source?story=s06&fc=1"
+    },
+    "official": {
+      "service": "Vigicrues",
+      "headline": "Water levels and flood alerts in real time",
+      "url": "https://www.vigicrues.gouv.fr"
+    },
+    "category": "old footage",
+    "region": "Nouvelle-Aquitaine",
+    "summary": "A photo of a street under a metre of water is shared as taken in Bordeaux this week, after several days of rain. A shop sign visible in the picture has led readers to question where it was taken.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@ines.r_7760",
+      "text": "Bordeaux under water this morning, look at this photo, it's impressive. Stay home!",
+      "image": "/static/pictures/s06.svg"
+    }
+  },
+  {
+    "id": "s07",
+    "title": "Fake quote from a prefect about closing schools",
+    "claim": "A text attributes to an unnamed prefect the announcement that schools will close for three weeks.",
+    "first_seen": "2026-11-30T21:10:59Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "Décrypte",
+      "headline": "No prefect announced schools closing for three weeks",
+      "verdict": "False",
+      "url": "/source?story=s07&fc=1"
+    },
+    "official": null,
+    "category": "fabricated quote",
+    "region": "France",
+    "summary": "A text quotes “a prefect” announcing that schools will close for three weeks. It gives no name, no department and no date, and is shared as a screenshot of a message.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@sarah.g_8532",
+      "text": "The prefect just said all schools will be closed for three weeks. I need to sort out childcare!"
+    }
+  },
+  {
+    "id": "s08",
+    "title": "AI-generated image of a collapsed bridge in Rouen",
+    "claim": "An image shows a bridge collapsed into the Seine in Rouen with cars in the water.",
+    "first_seen": "2026-12-02T14:05:05Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "Décrypte",
+      "headline": "The collapsed bridge in Rouen is an AI-generated image",
+      "verdict": "False",
+      "url": "/source?story=s08&fc=1"
+    },
+    "official": null,
+    "category": "ai image",
+    "region": "Normandie",
+    "summary": "An image shows a bridge collapsed into the Seine in Rouen, with cars in the water. It is shared as breaking news, without a link to any report.",
+    "origin": {
+      "platform": "x",
+      "poster": "@camille.m_3668",
+      "text": "The Rouen bridge collapsed overnight, cars in the Seine, it's dramatic",
+      "image": "/static/pictures/s08.svg"
+    }
+  },
+  {
+    "id": "s09",
+    "title": "Rumour about paper ID cards ceasing to be valid",
+    "claim": "Posts claim paper ID cards will no longer be valid from Monday.",
+    "first_seen": "2026-11-27T00:30:44Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": {
+      "service": "Service-Public.fr",
+      "headline": "Validity of the ID card and procedures",
+      "url": "https://www.service-public.fr"
+    },
+    "category": "paperwork rumour",
+    "region": "France",
+    "summary": "Posts say paper identity cards stop being valid on Monday and advise people to book a town hall appointment at once. Several posts mention long waits for town hall appointments.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@hugo_p_3063",
+      "text": "Apparently from Monday the old paper ID cards are worthless. Do I have to redo mine urgently?"
+    }
+  },
+  {
+    "id": "s10",
+    "title": "Chain post claims schools nationwide shut Monday for snow storm",
+    "claim": "A chain message says all schools in the country will close on Monday because of a snow storm.",
+    "first_seen": "2026-12-03T09:57:48Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "chain message",
+    "region": "Worldwide",
+    "summary": "A chain message says every school in the country will close on Monday because of a snow storm. It names no authority and asks to be forwarded to all parents.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@ines.d_9806",
+      "text": "BREAKING: all schools will be closed Monday due to the snow storm, please share with every parent you know!"
+    }
+  },
+  {
+    "id": "s11",
+    "title": "Fireworks video shared as an explosion at a port",
+    "claim": "A night video of bright flashes over a harbour is shared as a deadly explosion at a port city.",
+    "first_seen": "2026-11-29T01:06:25Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "The Proof Desk",
+      "headline": "This harbour video shows fireworks, not a deadly explosion",
+      "verdict": "Out of context",
+      "url": "/source?story=s11&fc=1"
+    },
+    "official": null,
+    "category": "old footage",
+    "region": "Worldwide",
+    "summary": "A night video of bright flashes over a harbour is shared as a deadly explosion at a port city. The clip is short and carries no location.",
+    "origin": {
+      "platform": "x",
+      "poster": "@remi_d_7222",
+      "text": "Massive explosion at the harbour tonight, you can see the whole sky lit up. Pray for the dock workers.",
+      "image": "/static/pictures/s11.svg"
+    }
+  },
+  {
+    "id": "s12",
+    "title": "Rumour that raw garlic prevents all winter colds",
+    "claim": "Posts claim eating raw garlic every morning prevents all winter colds and that doctors hide it.",
+    "first_seen": "2026-11-27T11:28:11Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "health rumour",
+    "region": "Worldwide",
+    "summary": "Posts say that eating raw garlic every morning prevents all winter colds, and that doctors hide it. It circulates in several languages.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@karim.d_5587",
+      "text": "My grandma swears by raw garlic every morning and she's never had a cold. Doctors don't want you to know."
+    }
+  },
+  {
+    "id": "s13",
+    "title": "AI-generated image of a giant shark in a flooded street",
+    "claim": "An image shows a large shark swimming down a flooded city street after a storm.",
+    "first_seen": "2026-12-01T00:30:54Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "The Proof Desk",
+      "headline": "The shark in a flooded street is an AI-generated image",
+      "verdict": "False",
+      "url": "/source?story=s13&fc=1"
+    },
+    "official": null,
+    "category": "ai image",
+    "region": "Worldwide",
+    "summary": "An image of a large shark swimming down a flooded city street is shared after a storm. It carries no location and no source.",
+    "origin": {
+      "platform": "x",
+      "poster": "@lea.f_2533",
+      "text": "A shark in the street after the flood?! Nature is wild right now",
+      "image": "/static/pictures/s13.svg"
+    }
+  },
+  {
+    "id": "s14",
+    "title": "Fake quote from ministry spokesperson on bank withdrawal limits",
+    "claim": "A graphic quotes an unnamed finance ministry spokesperson announcing limits on cash withdrawals from Friday.",
+    "first_seen": "2026-11-28T18:53:29Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "fabricated quote",
+    "region": "Worldwide",
+    "summary": "A graphic in official-looking colours quotes an unnamed finance ministry spokesperson announcing limits on cash withdrawals from Friday. It carries no date and no link to a statement.",
+    "origin": {
+      "platform": "x",
+      "poster": "@karim.t_3769",
+      "text": "Finance ministry spokesperson confirms cash withdrawals limited from Friday. Go to the bank now."
+    }
+  },
+  {
+    "id": "s15",
+    "title": "Photo of a giant wave on the Vieux-Port in Marseille",
+    "claim": "A photo shows a giant wave crashing this weekend on the Vieux-Port in Marseille.",
+    "first_seen": "2026-11-30T20:23:03Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "Vérif Hebdo",
+      "headline": "This wave photo was not taken this week",
+      "verdict": "Out of context",
+      "url": "/source?story=s15&fc=1"
+    },
+    "official": null,
+    "category": "old footage",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "summary": "A photo of a giant wave breaking over the Vieux-Port in Marseille is shared as taken this weekend. It carries no date and no photographer's name.",
+    "origin": {
+      "platform": "x",
+      "poster": "@manon_c_2892",
+      "text": "Look what's happening at the Vieux-Port this morning 😳 never seen this in Marseille #storm",
+      "image": "/static/pictures/s15.svg"
+    }
+  },
+  {
+    "id": "s16",
+    "title": "Poster announcing a total shutdown of the Lille metro on Monday",
+    "claim": "A poster announces a complete shutdown of the Lille metro and tram on Monday because of a strike.",
+    "first_seen": "2026-11-30T23:50:11Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "transport rumour",
+    "region": "Hauts-de-France",
+    "summary": "A poster said to have been seen in a station announces a complete shutdown of the Lille metro and tram on Monday because of a strike. Commuters are asking each other whether to plan for it.",
+    "origin": {
+      "platform": "instagram",
+      "poster": "@yanis.l_9981",
+      "text": "Plan on biking Monday, the Lille metro is at a total standstill, unlimited strike 😤"
+    }
+  },
+  {
+    "id": "s17",
+    "title": "Recall of flour containing glass shards",
+    "claim": "A message claims Moulin Doré flour is being recalled because it allegedly contains glass shards.",
+    "first_seen": "2026-11-30T05:50:05Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "product recall",
+    "region": "France",
+    "summary": "A message says Moulin Doré flour is being recalled because it contains glass shards, and asks people to warn everyone who bakes. It gives no batch number and no date.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@nico.m_1207",
+      "text": "WARNING Moulin Doré flour recalled, pieces of glass in the packs! Throw it all away"
+    }
+  },
+  {
+    "id": "s18",
+    "title": "Strasbourg polling station moved, according to an email",
+    "claim": "An email claims a Strasbourg neighbourhood's polling station has been moved and the old location is closed on election day.",
+    "first_seen": "2026-12-03T04:48:50Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": true
+    },
+    "factcheck": null,
+    "official": {
+      "service": "Ministry of the Interior · Elections",
+      "headline": "Find your polling station and check your details",
+      "url": "https://www.elections.interieur.gouv.fr"
+    },
+    "category": "voting procedure",
+    "region": "Grand Est",
+    "summary": "An email tells voters in one Strasbourg neighbourhood that their polling station has moved and that the old one will be closed on election day. Screenshots of it are shared in neighbourhood groups.",
+    "origin": {
+      "platform": "tiktok",
+      "poster": "@theo.r_3854",
+      "text": "Guys in Strasbourg, the Meinau polling station has been moved, we got an email. Don't go to the wrong place"
+    }
+  },
+  {
+    "id": "s19",
+    "title": "Site imitating a Breton newspaper announces a tax on bicycles",
+    "claim": "A fake news site announces a €90 annual tax on all bicycles in Rennes.",
+    "first_seen": "2026-11-30T23:09:18Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": true,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "Décrypte",
+      "headline": "No, there is no bicycle tax in Rennes",
+      "verdict": "False",
+      "url": "/source?story=s19&fc=1"
+    },
+    "official": null,
+    "category": "fake site",
+    "region": "Bretagne",
+    "summary": "A site that looks like a Breton daily announces a 90 euro annual tax on every bicycle in Rennes. The article is shared with angry comments, mostly as a screenshot of its headline.",
+    "origin": {
+      "platform": "x",
+      "poster": "@sarah.p_1997",
+      "text": "Unbelievable: €90 tax per bike in Rennes from January, read the Courrier Armoricain article"
+    }
+  },
+  {
+    "id": "s20",
+    "title": "Red snow alert: chain text message about Grenoble",
+    "claim": "A chain message claims: URGENT red snow alert in Grenoble tonight, do not take the car under any circumstances and keep your children at home.",
+    "first_seen": "2026-12-03T10:24:01Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "chain message",
+    "region": "Auvergne-Rhône-Alpes",
+    "summary": "A forwarded message announces a red snow alert in Grenoble tonight and tells people not to take the car under any circumstances and to keep children at home. Near-identical copies are spreading fast.",
+    "origin": {
+      "platform": "x",
+      "poster": "@ines.p_3033",
+      "text": "URGENT red snow alert in Grenoble tonight, do not take the car under any circumstances and keep your children at home."
+    }
+  },
+  {
+    "id": "s21",
+    "title": "Text message demanding urgent delivery fees",
+    "claim": "A text message asks for 1.99 euros in fees for a parcel waiting in Dijon, via a link.",
+    "first_seen": "2026-11-28T21:53:46Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": {
+      "service": "Cybermalveillance.gouv.fr",
+      "headline": "Recognise and report a phishing text message",
+      "url": "https://www.cybermalveillance.gouv.fr"
+    },
+    "category": "scam",
+    "region": "Bourgogne-Franche-Comté",
+    "summary": "A text message says a parcel is waiting in Dijon and asks for 1.99 euros in fees through a link. People are posting screenshots to ask whether it is real.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@lea.m_8486",
+      "text": "Did you get a text about a blocked parcel with €1.99 to pay? Whatever you do, don't click"
+    }
+  },
+  {
+    "id": "s22",
+    "title": "300% rise in burglaries in Clermont-Ferrand?",
+    "claim": "Posts claim burglaries have risen 300% in Clermont-Ferrand in one year.",
+    "first_seen": "2026-11-29T19:51:20Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "Vérif Hebdo",
+      "headline": "Burglaries: the \"+300%\" rests on very small numbers",
+      "verdict": "Misleading",
+      "url": "/source?story=s22&fc=1"
+    },
+    "official": null,
+    "category": "misread figure",
+    "region": "Auvergne-Rhône-Alpes",
+    "summary": "Posts say burglaries rose 300% in Clermont-Ferrand in one year. One post traces the figure to a single neighbourhood, where burglaries went from two to eight.",
+    "origin": {
+      "platform": "tiktok",
+      "poster": "@manon_l_9431",
+      "text": "+300% burglaries in Clermont-Ferrand, we're getting robbed blind 😡"
+    }
+  },
+  {
+    "id": "s23",
+    "title": "Internet voting: a link to vote from home",
+    "claim": "A message in Montpellier invites people to vote online via a link to avoid going to the polling station.",
+    "first_seen": "2026-12-03T03:01:15Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": true
+    },
+    "factcheck": null,
+    "official": {
+      "service": "Ministry of the Interior · Elections",
+      "headline": "The only ways to vote: polling station or proxy vote",
+      "url": "https://www.elections.interieur.gouv.fr"
+    },
+    "category": "voting procedure",
+    "region": "Occitanie",
+    "summary": "A message in Montpellier invites people to vote online through a link, to avoid going to the polling station. The link asks for a voter number.",
+    "origin": {
+      "platform": "x",
+      "poster": "@camille_p_9247",
+      "text": "No need to go out on Sunday in Montpellier, vote online with the link you received 👍"
+    }
+  },
+  {
+    "id": "s24",
+    "title": "Image of a giant jellyfish on the Promenade des Anglais",
+    "claim": "An image shows a giant jellyfish washed up on the beach by the Promenade des Anglais in Nice.",
+    "first_seen": "2026-12-01T01:01:38Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "Décrypte",
+      "headline": "This giant jellyfish is an AI-generated image",
+      "verdict": "False",
+      "url": "/source?story=s24&fc=1"
+    },
+    "official": null,
+    "category": "ai image",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "summary": "An image shows a giant jellyfish washed up on the beach by the Promenade des Anglais in Nice, with passers-by around it. It is shared as a photo taken this week.",
+    "origin": {
+      "platform": "instagram",
+      "poster": "@bastien.g_9574",
+      "text": "The jellyfish washed up this morning in Nice, it's the size of a bus 😱🪼",
+      "image": "/static/pictures/s24.svg"
+    }
+  },
+  {
+    "id": "s25",
+    "title": "A satirical article about banning seagulls in Brest",
+    "claim": "A satirical article announcing a ban on seagulls in Brest is taken at face value.",
+    "first_seen": "2026-11-29T03:34:58Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "satire",
+    "region": "Bretagne",
+    "summary": "A humorous article announcing a ban on seagulls in Brest is being shared as real news. Most posts show only the headline, without the site's satire label.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@chloe_t_2586",
+      "text": "Brest is going to ban seagulls in the city centre, finally 😂 or not?"
+    }
+  },
+  {
+    "id": "s26",
+    "title": "Paracetamol reimbursement ending Monday in Reims?",
+    "claim": "A message announces that pharmacies will stop reimbursing paracetamol from Monday.",
+    "first_seen": "2026-11-29T02:35:44Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "health rumour",
+    "region": "Grand Est",
+    "summary": "A message says pharmacies will stop reimbursing paracetamol from Monday . It is shared in Reims and cites no source.",
+    "origin": {
+      "platform": "tiktok",
+      "poster": "@jules.c_7264",
+      "text": "Pharmacist in Reims: Monday no more reimbursement for paracetamol, stock up"
+    }
+  },
+  {
+    "id": "s27",
+    "title": "Fake town hall notice about registering dogs in Tours",
+    "claim": "A fake notice posted on doors demands 45 euros to register your dog with the Tours town hall.",
+    "first_seen": "2026-11-28T18:23:48Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "scam",
+    "region": "Centre-Val de Loire",
+    "summary": "A notice stuck on doors in Tours, with a town hall letterhead, demands 45 euros to register a dog. The notice gives a number to call back, and residents are asking whether to pay.",
+    "origin": {
+      "platform": "x",
+      "poster": "@chloe.g_7641",
+      "text": "Paper found on my door in Tours: you have to pay €45 to register your dog before Friday"
+    }
+  },
+  {
+    "id": "s28",
+    "title": "Hailstorm video presented as recent in Limoges",
+    "claim": "A video of hail destroying cars is presented as filmed yesterday in Limoges.",
+    "first_seen": "2026-11-27T11:27:13Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "Vérif Hebdo",
+      "headline": "This hail video does not come from Limoges",
+      "verdict": "Out of context",
+      "url": "/source?story=s28&fc=1"
+    },
+    "official": null,
+    "category": "old footage",
+    "region": "Nouvelle-Aquitaine",
+    "summary": "A video of hail smashing car windscreens is shared as filmed yesterday in Limoges. The number plates and road signs in it have made some viewers doubt the place.",
+    "origin": {
+      "platform": "instagram",
+      "poster": "@nico_d_6952",
+      "text": "Limoges last night, the hail smashed the windscreens of the whole neighbourhood 🧊",
+      "image": "/static/pictures/s28.svg"
+    }
+  },
+  {
+    "id": "s29",
+    "title": "Voice message alert about a chemical fire in Ajaccio",
+    "claim": "A chain message claims: ALERT Ajaccio: fire at a chemical plant, stay indoors and close all your windows.",
+    "first_seen": "2026-12-03T12:13:49Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "chain message",
+    "region": "Corse",
+    "summary": "A voice message, transcribed and forwarded as text, announces a fire at a chemical plant in Ajaccio and tells people to stay indoors and close all windows.",
+    "origin": {
+      "platform": "x",
+      "poster": "@remi.d_1518",
+      "text": "ALERT Ajaccio: fire at a chemical plant, stay indoors and close all your windows."
+    }
+  },
+  {
+    "id": "s30",
+    "title": "Proxy votes cancelled unless a new online request is made",
+    "claim": "A message claims all proxy votes in Paris are cancelled without a new online request.",
+    "first_seen": "2026-12-01T16:27:24Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": true
+    },
+    "factcheck": null,
+    "official": {
+      "service": "Ministry of the Interior · Elections",
+      "headline": "Check and manage a proxy vote",
+      "url": "https://www.elections.interieur.gouv.fr"
+    },
+    "category": "voting procedure",
+    "region": "Île-de-France",
+    "summary": "A message says every proxy vote in Paris is cancelled unless a new request is made online. It links to a form.",
+    "origin": {
+      "platform": "tiktok",
+      "poster": "@elodie.v_2484",
+      "text": "If you set up a proxy vote you have to redo it online before Thursday or it's cancelled"
+    }
+  },
+  {
+    "id": "s31",
+    "title": "Screenshot of a water cut alert in Perpignan from a fake site",
+    "claim": "A fake news site announces a 72-hour water cut in Perpignan from tonight.",
+    "first_seen": "2026-12-02T11:17:04Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": true,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "Décrypte",
+      "headline": "This fake site announces a water cut that doesn't exist",
+      "verdict": "False",
+      "url": "/source?story=s31&fc=1"
+    },
+    "official": null,
+    "category": "fake site",
+    "region": "Occitanie",
+    "summary": "A screenshot of a news site nobody recognises announces a 72-hour water cut in Perpignan from tonight. The site's address is not visible in most shares.",
+    "origin": {
+      "platform": "x",
+      "poster": "@karim.c_5329",
+      "text": "Water cut for 3 days in Perpignan starting tonight, fill your bathtubs!"
+    }
+  },
+  {
+    "id": "s32",
+    "title": "Fake Family Benefits Fund site: exceptional bonus",
+    "claim": "A site imitating a benefits fund invents an exceptional 450 euro bonus in Metz.",
+    "first_seen": "2026-12-01T13:11:13Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": true,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": {
+      "service": "Cybermalveillance.gouv.fr",
+      "headline": "What to do about a fake bonus or fake benefits site",
+      "url": "https://www.cybermalveillance.gouv.fr"
+    },
+    "category": "scam",
+    "region": "Grand Est",
+    "summary": "A site that copies a family benefits fund announces an exceptional bonus of 450 euros in Metz, to be claimed through a form. The form asks for bank details and a social security number.",
+    "origin": {
+      "platform": "instagram",
+      "poster": "@margot.l_7035",
+      "text": "Exceptional €450 bonus for families in Metz, fill in the form"
+    }
+  },
+  {
+    "id": "s33",
+    "title": "All trains cancelled on Friday in Nancy",
+    "claim": "A chain message claims: Surprise strike on Friday: all trains are cancelled in Nancy, don't go to the station.",
+    "first_seen": "2026-12-02T21:49:34Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "transport rumour",
+    "region": "Grand Est",
+    "summary": "A chain message announces a surprise strike on Friday with every train cancelled in Nancy, and tells people not to go to the station. It names no union and no operator notice.",
+    "origin": {
+      "platform": "x",
+      "poster": "@hugo.l_5606",
+      "text": "Surprise strike on Friday: all trains are cancelled in Nancy, don't go to the station."
+    }
+  },
+  {
+    "id": "s34",
+    "title": "Caen dam flood: old video presented as current",
+    "claim": "A video of a dam giving way is presented as happening tonight near Caen.",
+    "first_seen": "2026-12-03T12:09:38Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "Vérif Hebdo",
+      "headline": "No dam has given way near Caen",
+      "verdict": "False",
+      "url": "/source?story=s34&fc=1"
+    },
+    "official": {
+      "service": "Vigicrues",
+      "headline": "Check live flood alerts",
+      "url": "https://www.vigicrues.gouv.fr"
+    },
+    "category": "old footage",
+    "region": "Normandie",
+    "summary": "A video of a dam giving way is shared as happening tonight near Caen. It spreads with calls to leave low-lying streets.",
+    "origin": {
+      "platform": "tiktok",
+      "poster": "@remi_f_9182",
+      "text": "The dam just burst near Caen, evacuation under way 😨",
+      "image": "/static/pictures/s34.svg"
+    }
+  },
+  {
+    "id": "s35",
+    "title": "Recall of Tendrelune baby food jars",
+    "claim": "A message claims Tendrelune baby food jars are being recalled because they are contaminated.",
+    "first_seen": "2026-12-03T05:45:32Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "product recall",
+    "region": "France",
+    "summary": "A message says Tendrelune baby food jars are being recalled because they are contaminated. It names the brand and the danger, and nothing else.",
+    "origin": {
+      "platform": "x",
+      "poster": "@hugo_m_9239",
+      "text": "Urgent recall on Tendrelune jars, don't give them to your babies 🍼"
+    }
+  },
+  {
+    "id": "s36",
+    "title": "Image of a bear in a village street near Pau",
+    "claim": "An image shows a brown bear crossing a street in a village near Pau.",
+    "first_seen": "2026-11-29T01:09:59Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "Décrypte",
+      "headline": "No bear in this street: the image is AI-generated",
+      "verdict": "False",
+      "url": "/source?story=s36&fc=1"
+    },
+    "official": null,
+    "category": "ai image",
+    "region": "Nouvelle-Aquitaine",
+    "summary": "An image shows a brown bear crossing a street in a village near Pau, in daylight. It is shared in local groups as a photo taken by a resident.",
+    "origin": {
+      "platform": "instagram",
+      "poster": "@manon.p_3188",
+      "text": "A bear in our village near Pau! Photo taken last night by a neighbour 🐻",
+      "image": "/static/pictures/s36.svg"
+    }
+  },
+  {
+    "id": "s37",
+    "title": "Unemployment up 40% in Saint-Étienne: a misread figure",
+    "claim": "Posts claim unemployment rose 40% in Saint-Étienne in one year.",
+    "first_seen": "2026-11-27T01:55:00Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "misread figure",
+    "region": "Auvergne-Rhône-Alpes",
+    "summary": "Posts say unemployment rose 40% in Saint-Étienne in one year. It is attributed to employment agency figures, without a link.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@remi.d_4023",
+      "text": "Unemployment has jumped 40% in Saint-Étienne, it's a disaster 😔"
+    }
+  },
+  {
+    "id": "s38",
+    "title": "Fake quote from a \"senior official\" about the driving licence",
+    "claim": "A post attributes to an anonymous senior official the idea of mandatory annual driving licence renewal.",
+    "first_seen": "2026-11-27T06:11:47Z",
+    "scope": "france",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "fabricated quote",
+    "region": "France",
+    "summary": "A post attributes to “a senior official” a plan to make drivers renew their licence every year. No name, institution or document is given.",
+    "origin": {
+      "platform": "tiktok",
+      "poster": "@remi_p_7932",
+      "text": "According to a senior ministry official, the driving licence will have to be renewed every year from 2027 🚗"
+    }
+  },
+  {
+    "id": "s39",
+    "title": "Old subway flooding video shared as current",
+    "claim": "A video of a flooded metro station is shared as footage from this week's storm in a European capital.",
+    "first_seen": "2026-12-01T16:05:09Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "The Proof Desk",
+      "headline": "This metro flood video is several years old",
+      "verdict": "Out of context",
+      "url": "/source?story=s39&fc=1"
+    },
+    "official": null,
+    "category": "old footage",
+    "region": "Worldwide",
+    "summary": "A video of water pouring down the stairs of a metro station is shared as footage from this week's storm in a European capital. The station signs are hard to read at the shared resolution.",
+    "origin": {
+      "platform": "x",
+      "poster": "@hugo_p_8828",
+      "text": "Metro station completely underwater tonight, this storm is insane 🌧️",
+      "image": "/static/pictures/s39.svg"
+    }
+  },
+  {
+    "id": "s40",
+    "title": "AI image of a volcano erupting over a city skyline",
+    "claim": "An image shows a volcano erupting behind a large city skyline and is shared as real breaking news.",
+    "first_seen": "2026-12-03T02:56:59Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "The Proof Desk",
+      "headline": "No volcano is erupting over a city: the image is AI-made",
+      "verdict": "False",
+      "url": "/source?story=s40&fc=1"
+    },
+    "official": null,
+    "category": "ai image",
+    "region": "Worldwide",
+    "summary": "An image of a volcano erupting behind a large city skyline is shared as breaking news. It has no caption, no agency credit and no location.",
+    "origin": {
+      "platform": "instagram",
+      "poster": "@yanis.p_9784",
+      "text": "A volcano just erupted right behind the city?? This is unreal 🌋",
+      "image": "/static/pictures/s40.svg"
+    }
+  },
+  {
+    "id": "s41",
+    "title": "Cloned news site claims an airline is grounding all flights",
+    "claim": "A site imitating a news outlet says a national airline is grounding all flights for a week.",
+    "first_seen": "2026-12-01T06:54:37Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": true,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "fake site",
+    "region": "Worldwide",
+    "summary": "A site with the layout of a news outlet says a national airline is grounding all flights for a week. Travellers are sharing the link to ask about their bookings.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@nico_r_2107",
+      "text": "All flights grounded for a week! Check the Global Daybreak Post article 😡"
+    }
+  },
+  {
+    "id": "s42",
+    "title": "Satirical article on banning Mondays shared as policy news",
+    "claim": "A humour article about a country banning Mondays is shared as if it were real government policy.",
+    "first_seen": "2026-11-26T23:59:17Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "satire",
+    "region": "Worldwide",
+    "summary": "A humour article about a country banning Mondays is shared as if it were government policy. The joke lost its label somewhere between the site and the screenshot.",
+    "origin": {
+      "platform": "tiktok",
+      "poster": "@ines.d_8535",
+      "text": "Finally, a country is banning Mondays 😂 who's moving there?"
+    }
+  },
+  {
+    "id": "s43",
+    "title": "Tsunami warning chain message",
+    "claim": "A chain message claims: TSUNAMI WARNING for the whole coast tonight, move inland now and tell everyone you know.",
+    "first_seen": "2026-12-03T09:58:02Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "chain message",
+    "region": "Worldwide",
+    "summary": "A chain message announces a tsunami warning for the whole coast tonight and tells people to move inland and warn everyone they know. It names no agency and no time.",
+    "origin": {
+      "platform": "x",
+      "poster": "@remi_f_9907",
+      "text": "TSUNAMI WARNING for the whole coast tonight, move inland now and tell everyone you know."
+    }
+  },
+  {
+    "id": "s44",
+    "title": "Rumour that imported bananas spread a new virus",
+    "claim": "Posts claim that a new virus is spreading through imported bananas sold in supermarkets.",
+    "first_seen": "2026-11-28T21:16:26Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "health rumour",
+    "region": "Worldwide",
+    "summary": "Posts say a new virus is spreading through imported bananas sold in supermarkets. Some add that supermarkets are quietly removing the fruit.",
+    "origin": {
+      "platform": "instagram",
+      "poster": "@yanis_p_3171",
+      "text": "New virus found on imported bananas, don't buy them 🍌😷"
+    }
+  },
+  {
+    "id": "s45",
+    "title": "Fake recall of Pip-Pop toy for choking hazards",
+    "claim": "A message claims a toy called Pip-Pop is recalled worldwide due to a choking hazard.",
+    "first_seen": "2026-11-30T04:58:06Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "product recall",
+    "region": "Worldwide",
+    "summary": "A message says a toy called Pip-Pop is recalled worldwide for a choking hazard, and asks parents to share. It carries no notice number and no manufacturer statement.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@hugo_l_3027",
+      "text": "URGENT: Pip-Pop toys recalled everywhere, check your kids' toy box 🧸"
+    }
+  },
+  {
+    "id": "s46",
+    "title": "Half of the country's bees disappeared in a year: a misread statistic",
+    "claim": "Posts claim that half of a country's bees died in just one year.",
+    "first_seen": "2026-11-26T20:29:34Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "The Proof Desk",
+      "headline": "Bee losses were far smaller than the viral claim",
+      "verdict": "Misleading",
+      "url": "/source?story=s46&fc=1"
+    },
+    "official": null,
+    "category": "misread figure",
+    "region": "Worldwide",
+    "summary": "Posts say half of a country's bees died in a single year. It is attributed to a new study, with no link to it.",
+    "origin": {
+      "platform": "tiktok",
+      "poster": "@hugo_c_8920",
+      "text": "50% of our bees gone in a year, we are doomed 🐝"
+    }
+  },
+  {
+    "id": "s47",
+    "title": "Fabricated quote from an unnamed airport official on liquids",
+    "claim": "A post cites an unnamed airport official saying all liquids will be banned from hand luggage next month.",
+    "first_seen": "2026-11-27T18:13:11Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "fabricated quote",
+    "region": "Worldwide",
+    "summary": "A post cites an unnamed airport official saying every liquid will be banned from hand luggage next month. It is shared in travel groups ahead of the holidays.",
+    "origin": {
+      "platform": "x",
+      "poster": "@theo_r_6506",
+      "text": "An airport insider says all liquids banned in hand luggage next month ✈️"
+    }
+  },
+  {
+    "id": "s48",
+    "title": "Lottery winnings text from a fake prize board",
+    "claim": "A chain message claims: Congratulations, you won 50,000 in the Continental Prize Board draw, reply with your bank details to claim.",
+    "first_seen": "2026-12-03T00:38:13Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "scam",
+    "region": "Worldwide",
+    "summary": "A chain message congratulates the reader on winning 50,000 in a “Continental Prize Board” draw and asks for bank details to claim. It arrives by text and by private message.",
+    "origin": {
+      "platform": "x",
+      "poster": "@ines.t_3108",
+      "text": "Congratulations, you won 50,000 in the Continental Prize Board draw, reply with your bank details to claim."
+    }
+  },
+  {
+    "id": "s49",
+    "title": "Old protest crowd photo shared as this week's march",
+    "claim": "An old photo of a large crowd is shared as a march that happened this week.",
+    "first_seen": "2026-11-26T23:35:18Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": null,
+    "official": null,
+    "category": "old footage",
+    "region": "Worldwide",
+    "summary": "A photo of a very large crowd is shared as a march that took place this week. One reader points out that the cars in it look old.",
+    "origin": {
+      "platform": "facebook",
+      "poster": "@hugo.m_9859",
+      "text": "Look at the crowds in the capital today! Thousands marching 🔥",
+      "image": "/static/pictures/s49.svg"
+    }
+  },
+  {
+    "id": "s50",
+    "title": "AI image of a sinkhole swallowing a bus",
+    "claim": "An image shows a huge sinkhole swallowing a city bus and is shared as a real accident.",
+    "first_seen": "2026-11-30T23:00:06Z",
+    "scope": "world",
+    "signals_manual": {
+      "impersonation": false,
+      "voting": false
+    },
+    "factcheck": {
+      "publisher": "The Proof Desk",
+      "headline": "The sinkhole bus image is AI-generated",
+      "verdict": "False",
+      "url": "/source?story=s50&fc=1"
+    },
+    "official": null,
+    "category": "ai image",
+    "region": "Worldwide",
+    "summary": "An image of a huge sinkhole swallowing a city bus is shared as a real accident. It circulates without a place, a date or a source.",
+    "origin": {
+      "platform": "tiktok",
+      "poster": "@camille_t_6051",
+      "text": "A sinkhole just ate a bus, rescue teams on site 😱",
+      "image": "/static/pictures/s50.svg"
+    }
+  }
+]

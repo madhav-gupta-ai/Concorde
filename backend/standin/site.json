@@ -1,0 +1,490 @@
+{
+  "name": "Concorde",
+  "tagline": "People who disagree, agreeing on facts.",
+  "one_line": "A citizen-led network of vigilant citizens. A note appears only when people who usually disagree both find it helpful.",
+  "challenge": "A sustainable, year-round network of vigilant citizens that resists political infiltration and amplifies government services nationwide.",
+
+  "pages": {
+    "/": {
+      "title": "Stories citizens are checking",
+      "lead": "Each story groups the posts that carry one claim. A note is shown as agreed only when people who usually disagree both find it helpful.",
+      "foot": "About seven stories in ten are the most reported; the rest are drawn at random, so less visible stories get rated too.",
+      "empty": "No story matches this filter right now."
+    },
+    "/rate": {
+      "title": "Rate a note",
+      "lead": "Read the post and the proposed note, then say whether the note is helpful. Nobody asks or records your politics.",
+      "help": "Helpful means: it is about the post, it states facts, and its sources say what it says they say. You do not have to agree with where it leads.",
+      "done": "That was the last one. Thank you.",
+      "empty": "Nothing to rate right now. New notes arrive during the day."
+    },
+    "/watchlist": {
+      "title": "Watchlist",
+      "lead": "The stories citizens reported this week, grouped by claim. Stories with a note agreed or under review are listed live.",
+      "rising_title": "Rising, without a note",
+      "rising_lead": "Listed only 48 hours after they were first seen, so this page is neither a megaphone for un-noted stories nor a scoreboard for whoever launched them. No counts are shown.",
+      "empty": "Nothing here right now."
+    },
+    "/card": {
+      "title": "Check a post",
+      "lead": "Paste a link or the text of a post to see what citizens have said about it.",
+      "none_title": "No context yet.",
+      "none_lead": "What does it claim? One line is enough. Your answer creates the story, and counts as a request for context.",
+      "tip": "On a phone, use the share menu of the app you are in and choose Concorde. Links are cleaned of the sharer's identifier before anything is sent."
+    },
+    "/events": {
+      "title": "Talks and evenings",
+      "lead": "Expert talks on disinformation and democratic sovereignty, open to everyone, and the monthly evenings where circles rate and write together.",
+      "upcoming_title": "Coming up",
+      "evenings_title": "Evenings and workshops",
+      "past_title": "Earlier this season",
+      "talks_lead": "Concorde Talks bring a practitioner into a circle for ninety minutes: forty of talk, fifty of questions. Every talk is streamed, and the room always gets the last word.",
+      "evenings_lead": "A Soirée Concorde lasts one hour: rate together, write notes on the week's stories, and discuss one story people did not agree on.",
+      "empty": "No event is scheduled right now."
+    },
+    "/circles": {
+      "title": "Circles",
+      "lead": "Concorde lives in its circles: people of one city, campus or readers' club who meet once a month to rate and write together.",
+      "start_title": "No circle near you?",
+      "start_text": "Two members and a room are enough to start one. An Animateur from the nearest circle comes to your first evening, and the online hour welcomes members who live far from any circle."
+    },
+    "/notifications": {
+      "title": "Notifications",
+      "lead": "Three kinds, and no more than a few a week: a story is spreading fast, your rating is needed, a note you rated was decided.",
+      "empty": "Nothing yet. You will hear from us when a story spreads or a panel needs you."
+    },
+    "/partners": {
+      "title": "Watchlist: partner view",
+      "lead": "Every story with its report count, signals and status, for the published list of partner readers. Story-level counts only; nothing about who reported."
+    },
+    "/privacy": {
+      "title": "What an observer sees",
+      "lead": "Everything the counting side receives for each rating, newest last."
+    },
+    "/about": {
+      "title": "How Concorde works",
+      "lead": "A citizen-led network for democratic sovereignty: an assistant in your share menu, a watchlist of stories, and circles of people who meet."
+    },
+    "/charter": {
+      "title": "The charter",
+      "lead": "Seven commitments every member accepts. They can be changed only by two thirds of the council."
+    },
+    "/faq": {
+      "title": "Questions and answers",
+      "lead": "What Concorde does, what it refuses to do, and what it cannot do yet."
+    }
+  },
+
+  "about": [
+    {
+      "id": "mission",
+      "heading": "Why Concorde exists",
+      "paragraphs": [
+        "Disinformation divides citizens and weakens democratic life. The usual answers ask people to trust someone: a platform, a newsroom, a detector, the State. Many people no longer do, and the State's own doctrine is that it does not rule on what is true or false.",
+        "Concorde starts from the other end. Detectors find; only citizens can legitimise. A correction means something when people who usually disagree both stand behind it. So the judgment rests with organised citizens, under rules its members own.",
+        "That is what the challenge of democratic sovereignty asks for: a sustainable, year-round network of vigilant citizens that resists political infiltration and amplifies government services nationwide."
+      ]
+    },
+    {
+      "id": "three-bodies",
+      "heading": "Three bodies, one network",
+      "items": [
+        {
+          "title": "The assistant",
+          "text": "Share a post to Concorde from the app you are in. A card slides up with what citizens agreed, a professional fact-check when one exists, and the official page when a public service has the answer. Two taps, without leaving your feed."
+        },
+        {
+          "title": "The Watchlist",
+          "text": "Every share is a report. Posts are grouped into stories, and stories are ranked by how fast they spread. The Watchlist holds story-level counts only: what is spreading, on which platforms, with which signals. Never who reported."
+        },
+        {
+          "title": "The circles",
+          "text": "The people who write, rate, recruit and meet. A circle gathers once a month for an hour. This is the part that lasts: an app can be copied, blocked or bought, and a network of citizens cannot."
+        }
+      ]
+    },
+    {
+      "id": "keywords",
+      "heading": "What the network is built to be",
+      "items": [
+        { "title": "Citizen-led", "text": "Notes are written and rated by members. The council is half elected, half drawn by lot among active members." },
+        { "title": "Sustainable, year-round", "text": "An association, monthly evenings, a handful of small servers. No model to rent and nothing to retrain, so it runs between elections as well as during them." },
+        { "title": "Vigilant citizens", "text": "Ten minutes a week is the individual ask: a few requested ratings, and a share when something looks wrong." },
+        { "title": "Resists political infiltration", "text": "Only ratings requested from a random panel decide, and a note needs both sides. A group can flood a card; it cannot choose to sit on a panel." },
+        { "title": "Amplifies government services", "text": "Signals on impersonation, copy-paste spread and voting procedure go to partner readers. In return, the card routes citizens to the right official page at the moment they need it." },
+        { "title": "Nationwide", "text": "Any phone with a share menu, and circles by city, campus and readers' club, including outside the big cities." }
+      ]
+    }
+  ],
+
+  "how_it_works": [
+    {
+      "step": 1,
+      "title": "You see a post and you are not sure",
+      "text": "Open the share menu of the app you are in and choose Concorde. Nothing else about you or your feed is read: Concorde sees only what you share."
+    },
+    {
+      "step": 2,
+      "title": "A card shows what citizens agreed",
+      "text": "If a note has been agreed, you read it with its sources. If notes are still under review, you can help decide. If nobody has looked yet, one line from you creates the story."
+    },
+    {
+      "step": 3,
+      "title": "A random panel decides",
+      "text": "The app asks about a hundred members, drawn at random, to rate each proposed note. A note is agreed only when a clear majority of each side of the usual disagreement finds it helpful."
+    },
+    {
+      "step": 4,
+      "title": "The Watchlist warns the right people",
+      "text": "Stories that spread fast, imitate a real site or concern voting procedure go to partner readers at once. The public Watchlist lists noted stories live."
+    }
+  ],
+
+  "rule": {
+    "heading": "The rule: agreement across the divide",
+    "summary": "A note is shown only if people who usually disagree both rate it helpful. Numbers from one side cannot lift it.",
+    "points": [
+      "Each proposed note goes to a random panel of about a hundred members. Ratings given freely on a card are signals; only the panel's ratings decide.",
+      "At least six panel members in ten must answer. Then each side must find the note helpful by a clear majority: the mark is drawn on every tally.",
+      "When one side approves and the other does not, the note is closed as “no agreement” and the story is marked “do not label”. Saying nothing is better than a one-sided label.",
+      "Totals are released once, when the note closes. Who rated is never shown."
+    ],
+    "statuses": [
+      { "key": "noted", "label": "Citizens added context", "text": "A note was agreed across the divide and is shown to everyone." },
+      { "key": "under_review", "label": "Notes under review", "text": "Notes are proposed and a panel is rating them." },
+      { "key": "no_note", "label": "No context yet", "text": "The story is known and nobody has written a note." },
+      { "key": "no_agreement", "label": "No agreement: do not label", "text": "A panel looked and people did not agree. No note is shown." }
+    ],
+    "signals": [
+      { "key": "impersonation", "label": "imitates a real site", "text": "The link copies the look or the address of a real media outlet or institution." },
+      { "key": "copy_paste", "label": "copy-paste", "text": "Many distinct posts carry near-identical text. A fact about the content, not an accusation." },
+      { "key": "voting", "label": "voting procedure", "text": "The story is about how, when or where to vote." },
+      { "key": "burst", "label": "burst", "text": "Reports in the last six hours against the story's own rate over the week before." }
+    ]
+  },
+
+  "notes_scope": {
+    "heading": "What a note may be about",
+    "allowed": ["Is it real?", "Is it recent?", "Is it from where it says?", "What do the sources say?"],
+    "refused": ["Opinions", "Predictions", "People", "Rating a media outlet or an account"],
+    "text": "A note is about the post and not the person. It cites at least one source, states facts, and fits in 500 characters.",
+    "election_rule": "Until the 2027 electoral cycle is over, Concorde publishes no note on what candidates say or propose. Only provenance (fabricated or AI-generated media, cloned mastheads, recycled images) and voting procedure."
+  },
+
+  "charter": [
+    { "n": 1, "title": "Facts and provenance, never opinions", "text": "We check whether something is real, recent and from where it says. We do not rate opinions, predictions or people." },
+    { "n": 2, "title": "Sources, and agreement across the divide", "text": "A note needs sources, and the agreement of people who usually disagree." },
+    { "n": 3, "title": "No political profile on any server", "text": "No political profile of anyone, on any server. What my phone learns about me stays on my phone." },
+    { "n": 4, "title": "Owned by its members", "text": "No party, no government and no platform owns Concorde." },
+    { "n": 5, "title": "Open by default", "text": "The code, the rules and the accounts are open." },
+    { "n": 6, "title": "We talk with people we disagree with", "text": "In the app, where the notes that people unlike us approved come first, and in person, at the monthly evening." },
+    { "n": 7, "title": "The election rule", "text": "During elections we annotate provenance and voting procedure only, never candidates' words." }
+  ],
+
+  "roles": [
+    { "name": "Lecteur", "who": "Anyone, no account", "can": "Read, share to Concorde, ask for context." },
+    { "name": "Membre", "who": "An account, past the 14-day warm-up and its 20 practice ratings", "can": "Rate. Reports count fully toward the Watchlist." },
+    { "name": "Rédacteur", "who": "A member who finished the warm-up and a writing workshop", "can": "Write notes." },
+    { "name": "Animateur", "who": "A member welcomed in person, who runs a circle", "can": "Organise evenings, welcome newcomers, train writers." },
+    { "name": "Conseil", "who": "Twelve people: six elected by members, six drawn by lot among active members", "can": "Owns the rules, the thresholds and the budget. A rule change needs two thirds." },
+    { "name": "Garants", "who": "Five outside people from different political families and professions", "can": "Audit the balance and the rules each year, in public." }
+  ],
+
+  "governance": {
+    "heading": "Who owns the rules",
+    "paragraphs": [
+      "Concorde is an association of its members. Its statutes refuse money from parties and candidates, and its officers hold no party or campaign role. Public money comes only through open calls with published criteria and results. The accounts are public.",
+      "The council has twelve seats: six elected at the annual assembly and six drawn by lot among active members, in the room, with the draw on screen. A group that turns up in numbers at an assembly can win a vote; it cannot win a draw.",
+      "A national balance gauge is counted the same private way as ratings. If the pool of raters leans past 70 to 30, notes pause until recruiting has fixed it. The Watchlist, the fact-check cards and the official-information cards keep working."
+    ],
+    "next_assembly_event_id": "e21"
+  },
+
+  "infiltration": {
+    "heading": "What an attacker faces",
+    "rows": [
+      { "attack": "Brigade a note from a group chat", "defence": "Ratings on a card do not decide. Random panels do." },
+      { "attack": "Flood the Watchlist with fake reports", "defence": "Only members' reports count toward “rising”, and they are rate-limited." },
+      { "attack": "Create many fake accounts", "defence": "A 14-day warm-up, caps per device, and a welcome in person for writers and organisers." },
+      { "attack": "Enrol real supporters of one camp", "defence": "Seats are drawn in proportion to numbers, nobody picks a panel, and the balance gauge pauses notes when the pool tilts." },
+      { "attack": "Take over the association at an assembly", "defence": "Half the council is drawn by lot, and rule changes need two thirds." },
+      { "attack": "Forge a note as a screenshot", "defence": "Every note has a short address and a check code." },
+      { "attack": "Harass raters", "defence": "No public rater identities and no public rating histories." }
+    ],
+    "limit": "Blocking a good note is always easier than pushing a bad one through, and a patient, funded group can still do some of both. We publish what our simulations show, and their assumptions."
+  },
+
+  "privacy": {
+    "heading": "Vigilance without surveillance",
+    "summary": "A notes system has to learn where each rater stands. Concorde is designed so that this is learned on your phone and stays there.",
+    "points": [
+      { "title": "Your profile is two numbers", "text": "How lenient you are, and how your ratings differ from other people's along the main line of disagreement. They are fitted on your phone from your own ratings, with your separate and explicit consent, and are never uploaded." },
+      { "title": "If you refuse, you still count", "text": "Without a profile your ratings count toward the quorum and the total, on neither side." },
+      { "title": "A rating leaves as a split ballot", "text": "In the design, the phone cuts each rating into two random pieces and sends each to a different counting body. Each piece alone is random numbers. The two are combined once, with noise, when the note closes." },
+      { "title": "What servers hold", "text": "Stories, notes and totals. A report is stored as a story, an hour and a platform. There is no table of votes, no rating history and no political profile on any server." },
+      { "title": "What Concorde sees of your feed", "text": "Only what you share. Links are cleaned of the sharer's identifier on your phone before anything is sent." }
+    ],
+    "observer_link": { "label": "See what the counting side receives", "href": "/privacy" }
+  },
+
+  "limits": {
+    "heading": "Limits we state plainly",
+    "items": [
+      "The formal privacy guarantee is weak while the network is small. It grows with the number of members, and we publish it as it does.",
+      "Split ballots protect a rating only if the two counting bodies do not collude. The second body has to be an independent organisation.",
+      "One line of disagreement is a simplification. France has at least three political blocs.",
+      "Concorde sees only what its members share. A campaign that never reaches a member is invisible to it, and its size is always underestimated.",
+      "Coordination is not proof of bad faith. Activists posting the same text at the same time is legitimate. The copy-paste signal describes a pattern and does not judge.",
+      "Citizens surface stories and signals. Deciding what is foreign interference stays with VIGINUM.",
+      "On iPhone the share menu is the only way in. A floating button is possible on Android only."
+    ]
+  },
+
+  "receivers": {
+    "heading": "Who receives what",
+    "rows": [
+      { "who": "Every user", "what": "Stories with a note agreed or under review", "when": "Live" },
+      { "who": "The public", "what": "The Watchlist page: noted stories, then the rising list", "when": "Rising list after 48 hours" },
+      { "who": "Partner readers", "what": "Every story with counts, signals and status; export as CSV", "when": "Live, and at once for impersonation and voting-procedure stories" },
+      { "who": "The impersonated body", "what": "An alert that its name or look is being imitated", "when": "At once" }
+    ],
+    "note": "One list of partner readers, published. No private channel for anyone. No data about members; public post links are given only for impersonation and copy-paste stories."
+  },
+
+  "partner_readers": {
+    "heading": "Partner readers",
+    "lead": "The newsrooms, fact-checking desks, associations and research groups that read the partner view. The list is public, and pluralist by rule.",
+    "groups": [
+      {
+        "type": "Regional newsrooms",
+        "members": [
+          { "name": "Les Nouvelles du Sillon", "place": "Rennes", "since": "2026-03-19" },
+          { "name": "La Gazette du Ponant", "place": "Brest", "since": "2026-09-10" },
+          { "name": "Le Courrier du Rhône", "place": "Lyon", "since": "2026-05-14" },
+          { "name": "Le Carnet de Garonne", "place": "Bordeaux", "since": "2026-10-22" }
+        ]
+      },
+      {
+        "type": "Fact-checking desks",
+        "members": [
+          { "name": "Vérif Hebdo", "place": "Paris", "since": "2026-04-02" },
+          { "name": "Décrypte", "place": "Lyon", "since": "2026-04-30" },
+          { "name": "The Proof Desk", "place": "Brussels", "since": "2026-06-11" }
+        ]
+      },
+      {
+        "type": "Associations and libraries",
+        "members": [
+          { "name": "Atelier Médias Citoyens", "place": "Lille", "since": "2026-05-28" },
+          { "name": "Réseau des médiathèques des Pentes", "place": "Lyon", "since": "2026-03-05" },
+          { "name": "Cafés associatifs de l'Ouest", "place": "Nantes", "since": "2026-06-04" }
+        ]
+      },
+      {
+        "type": "Research groups",
+        "members": [
+          { "name": "Observatoire des usages numériques", "place": "Université du Ponant", "since": "2026-09-17" }
+        ]
+      }
+    ],
+    "how_to_join": "A newsroom, association or public service asks the council in writing. The council answers in public, and a refusal is explained."
+  },
+
+  "official_services": {
+    "heading": "Where the cards point",
+    "lead": "When a public service has the answer, the card carries its page, under its name. Concorde routes; it does not speak for the State and is not affiliated with these services.",
+    "items": [
+      { "service": "Ministry of the Interior · Elections", "for": "Dates, times and places for voting; proxies; the electoral roll", "url": "https://www.elections.interieur.gouv.fr" },
+      { "service": "Cybermalveillance.gouv.fr", "for": "Phishing, fake refunds, parcel-fee and prize messages", "url": "https://www.cybermalveillance.gouv.fr" },
+      { "service": "Vigicrues", "for": "River levels and flood alerts, live", "url": "https://www.vigicrues.gouv.fr" },
+      { "service": "Service-Public.fr", "for": "Identity documents, driving licence, administrative procedures", "url": "https://www.service-public.fr" }
+    ]
+  },
+
+  "notification_kinds": [
+    { "kind": "spreading", "title": "A story is spreading fast", "text": "Sent when a young story gathers many reports for its age. It opens the story, and the notes waiting for a rating." },
+    { "kind": "rating_needed", "title": "Your rating is needed", "text": "Sent when the app drew you for a panel. It opens a batch of three or four notes: about ten minutes a week in all." },
+    { "kind": "decided", "title": "A note you rated was decided", "text": "Sent when a note you rated closes, agreed or not. It opens the released tally." }
+  ],
+
+  "home": {
+    "headline": "People who disagree, agreeing on facts.",
+    "text": "Share a post to Concorde and see what citizens agreed about it. A note appears only when people who usually disagree both find it helpful.",
+    "actions": [
+      { "label": "Check a post", "href": "/card" },
+      { "label": "Rate a note", "href": "/rate" },
+      { "label": "How it works", "href": "/about" }
+    ]
+  },
+
+  "watchlist_brief": {
+    "heading": "This week on the Watchlist",
+    "week_of": "2026-11-30",
+    "byline": "Written by the week's duty Rédacteurs, from the stories below.",
+    "paragraphs": [
+      "Weather and water lead the week. Four of the fastest stories are alerts nobody issued: a red snow alert in Grenoble, a tap water ban in Lyon, a tsunami warning, schools closed for snow. None names an authority, and each asks to be forwarded.",
+      "Voting procedure comes second. With a vote on Sunday, messages about a postponed ballot, a moved polling station, cancelled proxies and a link to vote online spread in near-identical copies. Each went to partner readers at once, and the cards point to the official elections page.",
+      "Three stories closed without agreement: a burglary figure in Clermont-Ferrand, an unemployment figure in Saint-Étienne and a recall of baby food. Panels rated the notes and the two sides did not meet, so no label is shown."
+    ],
+    "patterns": [
+      { "title": "Alerts nobody issued", "text": "Chain messages in capital letters, with no agency, no time and a request to forward.", "story_ids": ["s20", "s43", "s10", "s29", "s33"] },
+      { "title": "Cloned mastheads", "text": "Sites a few days old that borrow a newspaper's look for a single article.", "story_ids": ["s01", "s19", "s31", "s41"] },
+      { "title": "Before the vote", "text": "False instructions on how, when and where to vote. Always sent to partner readers at once.", "story_ids": ["s03", "s18", "s23", "s30", "s04"] },
+      { "title": "Old pictures, new dates", "text": "Real footage of a real event, shared as this week's.", "story_ids": ["s06", "s15", "s28", "s34", "s39"] },
+      { "title": "Made by a machine", "text": "Generated images shared as photographs, with no place, date or source.", "story_ids": ["s08", "s24", "s36", "s13", "s40", "s50"] }
+    ]
+  },
+
+  "categories": [
+    { "key": "fake site", "text": "A site that imitates a media outlet or an institution." },
+    { "key": "scam", "text": "A message built to collect money or bank details." },
+    { "key": "voting procedure", "text": "A claim about how, when or where to vote." },
+    { "key": "chain message", "text": "A forwarded alert with no named source." },
+    { "key": "old footage", "text": "A real photo or video shared with the wrong date or place." },
+    { "key": "ai image", "text": "A generated image shared as a photograph." },
+    { "key": "fabricated quote", "text": "Words attributed to an unnamed or misnamed official." },
+    { "key": "misread figure", "text": "A real number quoted for something it does not measure." },
+    { "key": "satire", "text": "A joke that lost its label on the way." },
+    { "key": "product recall", "text": "A recall notice that no authority published." },
+    { "key": "health rumour", "text": "A health claim with no published source." },
+    { "key": "paperwork rumour", "text": "A false change to an administrative rule." },
+    { "key": "transport rumour", "text": "A strike or closure that no operator announced." }
+  ],
+
+  "milestones": [
+    { "date": "2026-01-22", "text": "First circle, on the Plateau de Saclay campus. Eleven people and a borrowed room." },
+    { "date": "2026-03-19", "text": "First circle hosted by a regional newspaper's reader club, in Rennes." },
+    { "date": "2026-05-07", "text": "The council sits for the first time: six elected seats, six drawn by lot." },
+    { "date": "2026-06-18", "text": "Tenth circle, in Clermont-Ferrand. The writing workshop becomes a monthly fixture." },
+    { "date": "2026-09-10", "text": "The share-menu assistant reaches every member on Android." },
+    { "date": "2026-11-05", "text": "First circle outside a city, around Pau. First Concorde Talk the day before, in Paris." },
+    { "date": "2026-12-02", "text": "Concorde at the Disinformation and Democratic Sovereignty Hackathon, Adopt AI, Grand Palais." }
+  ],
+
+  "changelog": [
+    { "version": "1.8", "date": "2026-11-30", "text": "High-risk stories open the partner view, with the reasons for the level." },
+    { "version": "1.7", "date": "2026-11-16", "text": "A page per story: reports over the week, signals, notes and their released tallies." },
+    { "version": "1.6", "date": "2026-10-26", "text": "Write a note from any card. A source link is required before it can be proposed." },
+    { "version": "1.5", "date": "2026-10-05", "text": "Short links from the main platforms are followed before a post is matched to a story." },
+    { "version": "1.4", "date": "2026-09-10", "text": "Share to Concorde from any Android app, and a paste box for everything else." }
+  ],
+
+  "faq": [
+    {
+      "group": "Using Concorde",
+      "q": "Do I need an account to check a post?",
+      "a": "No. Anyone can read, share a post to Concorde and ask for context. An account is needed to rate, and a workshop to write."
+    },
+    {
+      "group": "Using Concorde",
+      "q": "How do I share a post to Concorde?",
+      "a": "Open the share menu of the app you are in and choose Concorde. Instagram and TikTok hide the system share sheet behind “More”. Anywhere else, paste the link or the text on the Check a post page."
+    },
+    {
+      "group": "Using Concorde",
+      "q": "The card says “No context yet”. What now?",
+      "a": "Say in one line what the post claims. That creates the story and counts as a request for context. No counter is shown on an empty card: a number there would advertise the post."
+    },
+    {
+      "group": "Using Concorde",
+      "q": "How much time does being a member take?",
+      "a": "About ten minutes a week: three or four requested ratings at a time, at most three notifications a week, and one evening a month if you can come."
+    },
+    {
+      "group": "Notes and the rule",
+      "q": "Who decides whether a note is shown?",
+      "a": "A random panel of about a hundred members. The note is agreed only when a clear majority of each side of the usual disagreement finds it helpful. Nobody at Concorde, and no partner, can overrule a panel."
+    },
+    {
+      "group": "Notes and the rule",
+      "q": "Why do some stories say “No agreement: do not label”?",
+      "a": "A panel looked and the two sides did not agree. Showing a note there would mean taking a side, so none is shown. The marker tells partner readers that a label would not be accepted either."
+    },
+    {
+      "group": "Notes and the rule",
+      "q": "Does an AI write or judge the notes?",
+      "a": "No. No generative AI writes or judges anything. Small, open models do two jobs: grouping duplicate posts into stories, and keeping your profile on your phone."
+    },
+    {
+      "group": "Notes and the rule",
+      "q": "Why is there no note on what a candidate said?",
+      "a": "The charter's election rule: until the 2027 electoral cycle is over, notes cover provenance and voting procedure only. A citizen network that annotated campaign speech would be accused of campaigning, and rightly."
+    },
+    {
+      "group": "Notes and the rule",
+      "q": "How is a professional fact-check different from a note?",
+      "a": "It is shown as its own card, under the publisher's name, and never mixed with citizen notes. A fact-check says what a newsroom found. A note says what citizens who disagree agreed on."
+    },
+    {
+      "group": "Privacy",
+      "q": "Does Concorde know my politics?",
+      "a": "It is designed not to. Your profile is two numbers fitted on your phone, with your explicit consent, and never uploaded. If you refuse, your ratings still count, on neither side."
+    },
+    {
+      "group": "Privacy",
+      "q": "Is my report a denunciation of someone?",
+      "a": "No. A report is about a story: it is stored as a story, an hour and a platform. Nothing about a person is reported, and partner readers receive story-level counts only."
+    },
+    {
+      "group": "Privacy",
+      "q": "How strong is the privacy guarantee today?",
+      "a": "Weak in the formal sense, and we say so. The guarantee grows with the number of members. Below 2,000 active members only each note's outcome is published and the totals are deleted."
+    },
+    {
+      "group": "The network",
+      "q": "Who funds Concorde?",
+      "a": "Members' dues and donations. The statutes refuse money from parties and candidates, and public money is accepted only through open calls with published criteria. Hosting costs tens of euros a month, and the accounts are public."
+    },
+    {
+      "group": "The network",
+      "q": "What stops one political camp from taking over?",
+      "a": "Nobody chooses the panel they sit on, a note needs both sides, half the council is drawn by lot, and notes pause if the pool of raters tilts past 70 to 30. The most likely failure is quieter: one camp never joining. That is a recruiting task, and half of it happens outside campuses."
+    },
+    {
+      "group": "The network",
+      "q": "What do public services receive?",
+      "a": "Story-level signals from the published partner view, strongest on impersonation, copy-paste spread and false voting instructions. No data about members. In return, cards route citizens to the right official page."
+    },
+    {
+      "group": "The network",
+      "q": "How do I start a circle?",
+      "a": "Two members and a room. Write to the nearest circle; an Animateur comes to your first evening, and the training day for Animateurs is open to anyone about to start one."
+    }
+  ],
+
+  "footer": {
+    "columns": [
+      {
+        "heading": "Concorde",
+        "links": [
+          { "label": "Stories", "href": "/" },
+          { "label": "Watchlist", "href": "/watchlist" },
+          { "label": "Rate a note", "href": "/rate" },
+          { "label": "Check a post", "href": "/card" },
+          { "label": "Notifications", "href": "/notifications" }
+        ]
+      },
+      {
+        "heading": "The network",
+        "links": [
+          { "label": "Circles", "href": "/circles" },
+          { "label": "Talks and evenings", "href": "/events" },
+          { "label": "The charter", "href": "/charter" },
+          { "label": "Roles and council", "href": "/about#roles" },
+          { "label": "Partner view", "href": "/partners" }
+        ]
+      },
+      {
+        "heading": "About",
+        "links": [
+          { "label": "How Concorde works", "href": "/about" },
+          { "label": "Privacy by design", "href": "/about#privacy" },
+          { "label": "What an observer sees", "href": "/privacy" },
+          { "label": "Questions and answers", "href": "/faq" },
+          { "label": "Source code", "href": "https://github.com/Prakhar-Tiwari-1/Democratic-Revelation" }
+        ]
+      }
+    ],
+    "small": "Concorde is an association of its members. No party, no government and no platform owns it. Code, rules and accounts are open."
+  }
+}

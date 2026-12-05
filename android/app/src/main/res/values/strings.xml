@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Concorde</string>
+    <string name="share_shortcut">Check this post</string>
+    <string name="share_label">Concorde</string>
+    <string name="bubble_channel">Concorde bubble</string>
+    <string name="bubble_running">Bubble is on. Copy a post\'s link, then tap the bubble.</string>
+    <string name="bubble_hide">Hide bubble</string>
+</resources>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circles · Concorde</title><link rel="icon" href="/brand/favicon.svg"><link rel="stylesheet" href="/static/site.css"><script src="/static/concorde.js"></script></head>
+<body>
+<main>
+<h1 id="title">Circles</h1>
+<p class="lead" id="lead"></p>
+<p class="stats" id="stats"></p>
+<div class="tabs" id="tabs"></div>
+<div id="list" aria-live="polite"><p class="small">Loading…</p></div>
+<h2 class="sect" id="start-title"></h2>
+<p id="start-text"></p>
+<p><a class="btn" href="/events">See talks and evenings</a></p>
+</main>
+<script>
+const day = (d, opts) => new Date(d).toLocaleDateString("en-GB", opts || { day: "numeric", month: "long", year: "numeric" });
+const f = n => n.toLocaleString("en");
+let circles = [], events = {}, region = "All";
+function tabs() { const regions = ["All", ...new Set(circles.map(c => c.region))];
+  document.getElementById("tabs").replaceChildren(...regions.map(r => el("button", { type: "button", class: r === region ? "on" : "", "aria-pressed": String(r === region), onclick: () => { region = r; tabs(); draw(); } }, r))); }
+function draw() {
+  const shown = circles.filter(c => region === "All" || c.region === region);
+  document.getElementById("list").replaceChildren(...shown.map(c => { const next = events[c.next_event_id];
+    return el("article", { class: "card", id: c.id },
+      el("h2", {}, c.name), el("div", { class: "small" }, `${c.city} · ${c.region} · since ${day(c.founded, { month: "long", year: "numeric" })}`),
+      el("p", {}, c.blurb),
+      el("div", { class: "chips" }, el("span", { class: "chip" }, c.kind), el("span", { class: "count" }, `${f(c.members)} members · ${f(c.active_raters)} rated this month`)),
+      el("p", { class: "small" }, `Meets: ${c.meets} · ${c.venue}`), el("p", { class: "small" }, "Animateurs: " + c.hosts.join(" and ")),
+      next ? el("div", { class: "extra" }, el("b", {}, "Next · " + day(next.starts, { weekday: "long", day: "numeric", month: "long" })), el("a", { href: "/events#" + next.id }, next.title)) : null); }));
+}
+async function load() {
+  const [s, list, evs] = await Promise.all(["/v1/site", "/v1/circles", "/v1/events"].map(u => fetch(u).then(r => r.json())));
+  const page = s.pages["/circles"]; circles = list.sort((a, b) => b.members - a.members); events = Object.fromEntries(evs.map(e => [e.id, e]));
+  document.getElementById("title").textContent = page.title; document.getElementById("lead").textContent = page.lead;
+  document.getElementById("start-title").textContent = page.start_title; document.getElementById("start-text").textContent = page.start_text;
+  const sum = k => circles.reduce((t, c) => t + c[k], 0);
+  document.getElementById("stats").replaceChildren(...[[circles.length, "circles"], [new Set(circles.map(c => c.region)).size, "regions"], [sum("members"), "members"], [sum("active_raters"), "rated this month"]].map(([n, label]) => el("span", {}, el("b", {}, f(n)), " " + label)));
+  tabs(); draw();
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+chrome("/circles"); load();
+</script>
+</body></html>

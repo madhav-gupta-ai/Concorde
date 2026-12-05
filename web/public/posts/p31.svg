@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<rect width="600" height="600" fill="#fff1e6"/>
+<circle cx="60" cy="60" r="29" fill="#a8dadc"/>
+<rect x="148" y="28" width="64" height="64" fill="#e63946"/>
+<circle cx="300" cy="60" r="34" fill="#457b9d"/>
+<rect x="379" y="19" width="82" height="82" fill="#a8dadc"/>
+<rect x="512" y="32" width="56" height="56" fill="#e63946"/>
+<polygon points="60,141 99,219 21,219" fill="#e63946"/>
+<circle cx="180" cy="180" r="39" fill="#457b9d"/>
+<rect x="268" y="148" width="64" height="64" fill="#457b9d"/>
+<polygon points="420,139 461,221 379,221" fill="#a8dadc"/>
+<circle cx="540" cy="180" r="26" fill="#457b9d"/>
+<circle cx="60" cy="300" r="34" fill="#a8dadc"/>
+<rect x="151" y="271" width="58" height="58" fill="#a8dadc"/>
+<rect x="265" y="265" width="70" height="70" fill="#457b9d"/>
+<polygon points="420,267 453,333 387,333" fill="#1d3557"/>
+<rect x="516" y="276" width="48" height="48" fill="#457b9d"/>
+<polygon points="60,396 84,444 36,444" fill="#e63946"/>
+<polygon points="180,376 224,464 136,464" fill="#1d3557"/>
+<polygon points="300,393 327,447 273,447" fill="#a8dadc"/>
+<circle cx="420" cy="420" r="23" fill="#a8dadc"/>
+<circle cx="540" cy="420" r="24" fill="#457b9d"/>
+<polygon points="60,506 94,574 26,574" fill="#457b9d"/>
+<polygon points="180,511 209,569 151,569" fill="#e63946"/>
+<polygon points="300,511 329,569 271,569" fill="#457b9d"/>
+<circle cx="420" cy="540" r="32" fill="#e63946"/>
+<circle cx="540" cy="540" r="29" fill="#e63946"/>
+<text x="586" y="586" text-anchor="end" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" stroke="#000000" stroke-width="3" paint-order="stroke" opacity="0.7">placeholder image</text>
+</svg>

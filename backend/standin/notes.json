@@ -1,0 +1,884 @@
+[
+  {
+    "id": "n01",
+    "story_id": "s01",
+    "text": "The address quoted in the posts is not that of the newspaper Le Courrier du Rhône, whose official site is different. The Lyon metropolitan water service had published no restriction on consumption as of 2 December. The site contains a single article and was registered a few days earlier.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Statement from the Lyon metropolitan water service, 2 December",
+        "url": "/source?story=s01&note=n01&i=1"
+      },
+      {
+        "title": "Official home page of Le Courrier du Rhône",
+        "url": "/source?story=s01&note=n01&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 144,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n02",
+    "story_id": "s01",
+    "text": "It seems the site is not the real newspaper. Better to check with your town hall.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Observation by the editors of a local blog",
+        "url": "/source?story=s01&note=n02&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 133,
+      "yes_a": 0.48,
+      "yes_b": 0.42
+    }
+  },
+  {
+    "id": "n03",
+    "story_id": "s02",
+    "text": "The site quoted imitates the look of a health insurance fund but uses an address unrelated to it and asks for bank details, which a fund never does for a refund. The national support service for cybercrime victims describes this scheme as phishing. If you entered any data, it recommends cancelling your card.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Practical guide on phishing, victim support platform",
+        "url": "/source?story=s02&note=n03&i=1"
+      },
+      {
+        "title": "Health insurance fund alert, 25 November",
+        "url": "/source?story=s02&note=n03&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 138,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n04",
+    "story_id": "s03",
+    "text": "No election date has been changed: the official calendar is set by decree and remains unchanged. Polling stations open on Sunday at the usual times, according to the official elections site. The message circulates in identical form on several platforms, which is typical of chain messages.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Electoral calendar published by the Ministry of the Interior",
+        "url": "/source?story=s03&note=n04&i=1"
+      },
+      {
+        "title": "Statement from the Villeurbanne town hall, 1 December",
+        "url": "/source?story=s03&note=n04&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 118,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n05",
+    "story_id": "s04",
+    "text": "To vote, you must be on the electoral roll and show ID; the voter card is not mandatory at a polling station. No new card to request before the election has been announced. You can check your registration on the official public service website.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Practical guide \"Voting\", official government website",
+        "url": "/source?story=s04&note=n05&i=1"
+      },
+      {
+        "title": "Besançon town hall page on registrations, November",
+        "url": "/source?story=s04&note=n05&i=2"
+      }
+    ]
+  },
+  {
+    "id": "n06",
+    "story_id": "s06",
+    "text": "The photo has been circulating since at least 2018 and was taken during a flood in another town, as shown by the visible sign and a reverse image search. The flood forecasting service reports no red alert level in Bordeaux this week. Water levels of rivers can be checked live on the official site.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Regional daily newspaper archives, 2018 gallery",
+        "url": "/source?story=s06&note=n06&i=1"
+      },
+      {
+        "title": "Flood forecasting service bulletin, 2 December",
+        "url": "/source?story=s06&note=n06&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 150,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n07",
+    "story_id": "s07",
+    "text": "The text attributes a sentence to \"a prefect\" without naming them or giving a date or department. The prefecture concerned has published no order closing schools, according to its statement of 30 November. Schools remain open according to the usual calendar.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Prefecture statement, 30 November",
+        "url": "/source?story=s07&note=n07&i=1"
+      },
+      {
+        "title": "Official school calendar of the education authority",
+        "url": "/source?story=s07&note=n07&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 99,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n08",
+    "story_id": "s07",
+    "text": "Local authorities are often accused of communicating badly and letting false rumours spread for lack of clear information. This text is an example, as no decision has been announced.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Observations of a parents' collective",
+        "url": "/source?story=s07&note=n08&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 148,
+      "yes_a": 0.9,
+      "yes_b": 0.22
+    }
+  },
+  {
+    "id": "n09",
+    "story_id": "s08",
+    "text": "The image shows anomalies typical of AI generation (extra fingers, unreadable text on vehicles). The prefecture and the Rouen metropolitan authority say all the bridges in the area are open to traffic. No incident has been reported by the emergency services.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Statement from the Rouen metropolitan authority, 1 December",
+        "url": "/source?story=s08&note=n09&i=1"
+      },
+      {
+        "title": "Image analysis by the Décrypte verification team",
+        "url": "/source?story=s08&note=n09&i=2"
+      }
+    ]
+  },
+  {
+    "id": "n10",
+    "story_id": "s08",
+    "text": "Probably a doctored image, not to be shared.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Comment on a forum",
+        "url": "/source?story=s08&note=n10&i=1"
+      }
+    ]
+  },
+  {
+    "id": "n11",
+    "story_id": "s09",
+    "text": "No official text sets the invalidity of paper ID cards on this date. The validity rules are detailed on the government website, where you can also check the status of your document. If in doubt, the town hall can advise on the procedures.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Page \"ID card: validity\", official government website",
+        "url": "/source?story=s09&note=n11&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 119,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n12",
+    "story_id": "s11",
+    "text": "The video matches footage of a fireworks display filmed at a harbour festival two years earlier, based on a reverse video search. The port authority said no incident occurred at the facility. Local fire services recorded no emergency calls linked to an explosion that night.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Statement from the harbour authority, 28 November",
+        "url": "/source?story=s11&note=n12&i=1"
+      },
+      {
+        "title": "Reverse-search archive of a regional festival video",
+        "url": "/source?story=s11&note=n12&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 108,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n13",
+    "story_id": "s12",
+    "text": "Garlic has been studied for possible mild effects on cold symptoms, but the evidence is limited and no research shows it prevents all colds. Health authorities recommend hand hygiene and vaccination where advised. Claims that doctors hide a cure are not supported by any published source.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Review of garlic and respiratory infections, summary by an independent health library",
+        "url": "/source?story=s12&note=n13&i=1"
+      },
+      {
+        "title": "Public health agency winter illness guidance, 2025",
+        "url": "/source?story=s12&note=n13&i=2"
+      }
+    ]
+  },
+  {
+    "id": "n14",
+    "story_id": "s14",
+    "text": "The graphic cites a spokesperson without a name, date or press release, and the ministry's official statements contain no mention of withdrawal limits. The central bank said there is no plan to restrict access to cash. The image's font and layout do not match the ministry's real communications.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Ministry press office statement, 1 December",
+        "url": "/source?story=s14&note=n14&i=1"
+      },
+      {
+        "title": "Central bank notice on cash access",
+        "url": "/source?story=s14&note=n14&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 157,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n15",
+    "story_id": "s14",
+    "text": "Governments often announce unpopular measures at the last minute, so people are right to be suspicious, though this specific graphic has no named source and no confirmation.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Opinion column in a financial weekly",
+        "url": "/source?story=s14&note=n15&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 129,
+      "yes_a": 0.9,
+      "yes_b": 0.22
+    }
+  },
+  {
+    "id": "n16",
+    "story_id": "s15",
+    "text": "The photo has been circulating for several years and appears in an archive report on a storm in 2014. No flood warning is in effect in Marseille this weekend according to the marine weather bulletin. Nothing allows it to be dated to this week.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Archives of the Journal du Littoral, 12 December 2014",
+        "url": "/source?story=s15&note=n16&i=1"
+      },
+      {
+        "title": "Regional marine weather bulletin, 2 December 2026",
+        "url": "/source?story=s15&note=n16&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 137,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n17",
+    "story_id": "s15",
+    "text": "I was on the Vieux-Port on Saturday and saw nothing like this. Probably an old picture.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Account of a resident, 3 December 2026",
+        "url": "/source?story=s15&note=n17&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 126,
+      "yes_a": 0.48,
+      "yes_b": 0.42
+    }
+  },
+  {
+    "id": "n18",
+    "story_id": "s17",
+    "text": "No product recall for this flour appears on the official list of consumer recalls as of 3 December 2026. The message cites neither a batch number nor a best-before date. A real recall always mentions this information.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "List of food product recalls, consulted on 3 December 2026",
+        "url": "/source?story=s17&note=n18&i=1"
+      },
+      {
+        "title": "Statement from the Consommateurs du Sud-Ouest association, 28 November 2026",
+        "url": "/source?story=s17&note=n18&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 100,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n19",
+    "story_id": "s18",
+    "text": "Changes of polling station are notified by post on the voter card and by the town hall, never by unsolicited email. The message gives no verifiable address. Each voter's polling station can be looked up on the official online service.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Practical guide \"Find your polling station\", 1 December 2026",
+        "url": "/source?story=s18&note=n19&i=1"
+      },
+      {
+        "title": "Statement from the Strasbourg town hall, 2 December 2026",
+        "url": "/source?story=s18&note=n19&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 149,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n20",
+    "story_id": "s18",
+    "text": "My town hall has never sent me an email, so this must be a fake. Ask your neighbours before you believe it.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Account of a voter, 3 December 2026",
+        "url": "/source?story=s18&note=n20&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 151,
+      "yes_a": 0.48,
+      "yes_b": 0.42
+    }
+  },
+  {
+    "id": "n21",
+    "story_id": "s19",
+    "text": "The site looks like a local newspaper but its domain name is not that of the real regional daily and it was created a few days ago. No city council resolution provides for a bicycle tax. The town hall has denied the information.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Denial from the Rennes metropolitan authority, 29 November 2026",
+        "url": "/source?story=s19&note=n21&i=1"
+      },
+      {
+        "title": "Domain name check, 30 November 2026",
+        "url": "/source?story=s19&note=n21&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 104,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n22",
+    "story_id": "s21",
+    "text": "This text follows a known phishing pattern: a small amount to harvest bank card data. Delivery companies do not ask for payment through a link in an unsolicited text message. It is advised not to click and to report the message to 33700.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Page \"Phishing by text message\", 15 November 2026",
+        "url": "/source?story=s21&note=n22&i=1"
+      },
+      {
+        "title": "Alert from the Burgundy consumer association, 1 December 2026",
+        "url": "/source?story=s21&note=n22&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 103,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n23",
+    "story_id": "s22",
+    "text": "The figure comes from a comparison between 2 and 8 incidents in a single neighbourhood, not the whole city. Across the whole municipality, the prefecture's annual report shows a change of a few percent. A percentage on very small numbers can look spectacular.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Annual security report of the Puy-de-Dôme prefecture, 20 November 2026",
+        "url": "/source?story=s22&note=n23&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 125,
+      "yes_a": 0.9,
+      "yes_b": 0.22
+    }
+  },
+  {
+    "id": "n24",
+    "story_id": "s23",
+    "text": "Internet voting is not open for this election for voters residing in France. A link received by message asking for a voter number can be used to harvest personal data. Voting is done at the polling station or by proxy.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Page \"Voting in an election\", 1 December 2026",
+        "url": "/source?story=s23&note=n24&i=1"
+      },
+      {
+        "title": "Warning from the Hérault prefecture, 2 December 2026",
+        "url": "/source?story=s23&note=n24&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 96,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n25",
+    "story_id": "s23",
+    "text": "This is what happens when the authorities refuse to modernise voting: people click the first link that promises it. The link itself is not an official one.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Post on a civic technology blog, 2 December 2026",
+        "url": "/source?story=s23&note=n25&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 102,
+      "yes_a": 0.9,
+      "yes_b": 0.22
+    }
+  },
+  {
+    "id": "n26",
+    "story_id": "s24",
+    "text": "The image shows the typical flaws of artificial intelligence generation: the shadows don't match and the passers-by's hands are deformed. No report or beach closure has been recorded in Nice. A giant jellyfish of this size is unknown on French coasts.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Image analysis by the Pixel Vérité laboratory, 2 December 2026",
+        "url": "/source?story=s24&note=n26&i=1"
+      },
+      {
+        "title": "Municipal bathing order, Nice, 1 December 2026",
+        "url": "/source?story=s24&note=n26&i=2"
+      }
+    ]
+  },
+  {
+    "id": "n27",
+    "story_id": "s24",
+    "text": "Seaside towns have every reason to stay quiet about anything that frightens tourists, so the absence of an official report proves little. The image should still be treated with caution.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Comment thread in a local group, 3 December 2026",
+        "url": "/source?story=s24&note=n27&i=1"
+      }
+    ]
+  },
+  {
+    "id": "n28",
+    "story_id": "s26",
+    "text": "No measure ending reimbursement of paracetamol has been announced by the health insurance system. Medicine reimbursement rules are published in the Official Journal before taking effect. The message cites no precise source.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Health insurance information page, consulted on 3 December 2026",
+        "url": "/source?story=s26&note=n28&i=1"
+      },
+      {
+        "title": "\"Reimbursements\" section, 1 December 2026",
+        "url": "/source?story=s26&note=n28&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 92,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n29",
+    "story_id": "s28",
+    "text": "The video was first published more than two years ago and shows a storm in another region. The style of the number plates and signs doesn't match Limoges. No hail episode has been reported in the city this week.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "County weather bulletin, 2 December 2026",
+        "url": "/source?story=s28&note=n29&i=1"
+      },
+      {
+        "title": "Video archive, original publication, 4 June 2024",
+        "url": "/source?story=s28&note=n29&i=2"
+      }
+    ]
+  },
+  {
+    "id": "n30",
+    "story_id": "s30",
+    "text": "A registered proxy remains valid for the election indicated and is cancelled only at the request of the person who gave it. No additional step is required. If in doubt, the proxy can be checked with the police station, gendarmerie or town hall.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Page \"Voting by proxy\", 1 December 2026",
+        "url": "/source?story=s30&note=n30&i=1"
+      },
+      {
+        "title": "Clarifications from the Paris prefecture, 2 December 2026",
+        "url": "/source?story=s30&note=n30&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 102,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n31",
+    "story_id": "s30",
+    "text": "Proxy rules change so often that this confusion is the administration's own doing. Nothing shows that this particular cancellation is real.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Post by a voters' collective, 2 December 2026",
+        "url": "/source?story=s30&note=n31&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 107,
+      "yes_a": 0.9,
+      "yes_b": 0.22
+    }
+  },
+  {
+    "id": "n32",
+    "story_id": "s31",
+    "text": "The site quoted is not linked to any known media outlet and its address was registered recently. The city's water service has announced no prolonged cut. Scheduled interruptions are published on the operator's website.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Statement from the Perpignan water service, 3 December 2026",
+        "url": "/source?story=s31&note=n32&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 106,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n33",
+    "story_id": "s32",
+    "text": "The institution cited does not exist in the official lists of benefit bodies. The form asks for bank details and the social security number, typical of a phishing attempt. Official benefits are never offered by text message with a data entry link.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Report from the anti-scam platform, 30 November 2026",
+        "url": "/source?story=s32&note=n33&i=1"
+      },
+      {
+        "title": "Page \"Phishing\", 20 November 2026",
+        "url": "/source?story=s32&note=n33&i=2"
+      }
+    ]
+  },
+  {
+    "id": "n34",
+    "story_id": "s34",
+    "text": "The video shows the collapse of a hydraulic structure that happened abroad several years ago. No dam serves the area described near Caen. The situation of rivers on alert can be checked live on the official flood site.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Video archive of the Presse Delta agency, 14 September 2021",
+        "url": "/source?story=s34&note=n34&i=1"
+      },
+      {
+        "title": "Flood alert bulletin, 3 December 2026",
+        "url": "/source?story=s34&note=n34&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 154,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n35",
+    "story_id": "s34",
+    "text": "As far as I know there is no dam there. Someone who lives nearby should confirm.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Comment in a regional group, 3 December 2026",
+        "url": "/source?story=s34&note=n35&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 143,
+      "yes_a": 0.48,
+      "yes_b": 0.42
+    }
+  },
+  {
+    "id": "n36",
+    "story_id": "s35",
+    "text": "The message cites a brand and a danger without giving a batch, a date or a link to an official notice. It copies the form of chain messages about fake food recalls. No matching recall notice was published on 3 December 2026.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Product recall list, consulted on 3 December 2026",
+        "url": "/source?story=s35&note=n36&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 97,
+      "yes_a": 0.9,
+      "yes_b": 0.22
+    }
+  },
+  {
+    "id": "n37",
+    "story_id": "s36",
+    "text": "The image is AI-generated: the street signs contain unreadable letters and the animal's paw is deformed. The prefecture's services have received no report of a bear in this area. The photo has no identifiable original source.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Image analysis by the Image Claire collective, 1 December 2026",
+        "url": "/source?story=s36&note=n37&i=1"
+      }
+    ]
+  },
+  {
+    "id": "n38",
+    "story_id": "s37",
+    "text": "The 40% figure corresponds to the rise in registrations in a single category over one month, not the annual unemployment rate. The area's unemployment rate changed by less than one point over the year. The percentage was confused with the rate.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Economic outlook note from the Loire employment observatory, 25 November 2026",
+        "url": "/source?story=s37&note=n38&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 140,
+      "yes_a": 0.48,
+      "yes_b": 0.42
+    }
+  },
+  {
+    "id": "n39",
+    "story_id": "s38",
+    "text": "The quote is not attributed to any identifiable person or document. The validity rules for the driving licence are published on the official portal for administrative procedures. No text under discussion provides for annual renewal.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Page \"Driving licence: period of validity\", 1 December 2026",
+        "url": "/source?story=s38&note=n39&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 125,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n40",
+    "story_id": "s39",
+    "text": "The footage first appeared online several years ago and was filmed in a different country. The station signage does not match the capital named in the posts. Local transport authorities report normal service this week.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Archive of the Harbor Wire agency, 9 July 2020",
+        "url": "/source?story=s39&note=n40&i=1"
+      },
+      {
+        "title": "Transit authority service status, 2 December 2026",
+        "url": "/source?story=s39&note=n40&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 110,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n41",
+    "story_id": "s39",
+    "text": "The trains ran normally for me all week, so the video is probably from somewhere else.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Account of a commuter, 3 December 2026",
+        "url": "/source?story=s39&note=n41&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 123,
+      "yes_a": 0.48,
+      "yes_b": 0.42
+    }
+  },
+  {
+    "id": "n42",
+    "story_id": "s40",
+    "text": "The image shows typical signs of AI generation, including repeated building patterns and inconsistent shadows. No volcanic monitoring service has reported an eruption near any major city. The picture has no verifiable original source.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Monitoring bulletin, Global Volcano Watch, 2 December 2026",
+        "url": "/source?story=s40&note=n42&i=1"
+      },
+      {
+        "title": "Image analysis note, The Proof Desk, 2 December 2026",
+        "url": "/source?story=s40&note=n42&i=2"
+      }
+    ]
+  },
+  {
+    "id": "n43",
+    "story_id": "s40",
+    "text": "Large outlets ignore events like this until they can no longer be hidden, so look at independent channels first. No monitoring service has confirmed an eruption so far.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Post on an independent news forum, 3 December 2026",
+        "url": "/source?story=s40&note=n43&i=1"
+      }
+    ]
+  },
+  {
+    "id": "n44",
+    "story_id": "s41",
+    "text": "The site copies the layout of a news outlet but uses a different domain registered days ago. The airline's own status page shows scheduled operations. No official statement about a grounding exists.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Airline operations status, 3 December 2026",
+        "url": "/source?story=s41&note=n44&i=1"
+      },
+      {
+        "title": "Domain registration check, 3 December 2026",
+        "url": "/source?story=s41&note=n44&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 96,
+      "yes_a": 0.9,
+      "yes_b": 0.22
+    }
+  },
+  {
+    "id": "n45",
+    "story_id": "s42",
+    "text": "The article comes from a humour site that labels its pieces as satire, and no government has announced such a ban. The joke was shared without its original context. Real policy changes are published in official gazettes.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "About page of The Weekly Wobble, 2 December 2026",
+        "url": "/source?story=s42&note=n45&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 106,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n46",
+    "story_id": "s46",
+    "text": "The 50 percent figure refers to winter losses in a small share of managed hives, not to all bees nationally. Wild bee populations were not measured in the study. Overall, managed colony counts changed by a few percent over the year.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Annual hive survey, Beekeepers Union, 12 November 2026",
+        "url": "/source?story=s46&note=n46&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 101,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n47",
+    "story_id": "s47",
+    "text": "The quote is attributed to no named person or document. Current hand-luggage rules are published by the aviation authority and have not been changed. No consultation or announcement about a total liquid ban has been issued.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Aviation authority passenger guidance, updated 1 December 2026",
+        "url": "/source?story=s47&note=n47&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 122,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  },
+  {
+    "id": "n48",
+    "story_id": "s49",
+    "text": "The photo was published in a news archive several years ago and shows a different event. The vehicles and street signs date it to an earlier period. No march of that size has been reported this week.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Archive of the Harbor Wire agency, 21 March 2019",
+        "url": "/source?story=s49&note=n48&i=1"
+      }
+    ],
+    "simulate": {
+      "n": 96,
+      "yes_a": 0.48,
+      "yes_b": 0.42
+    }
+  },
+  {
+    "id": "n49",
+    "story_id": "s50",
+    "text": "The image shows features typical of AI generation, such as warped text on the bus and uneven lighting. No emergency service has reported such an accident. The picture has no identifiable original source.",
+    "author": "citizen",
+    "sources": [
+      {
+        "title": "Image analysis note, The Proof Desk, 1 December 2026",
+        "url": "/source?story=s50&note=n49&i=1"
+      },
+      {
+        "title": "Emergency services daily log, 1 December 2026",
+        "url": "/source?story=s50&note=n49&i=2"
+      }
+    ],
+    "simulate": {
+      "n": 94,
+      "yes_a": 0.86,
+      "yes_b": 0.8
+    }
+  }
+]

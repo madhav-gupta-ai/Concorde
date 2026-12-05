@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<rect width="600" height="600" fill="#f7f8fa"/>
+<rect width="600" height="118" fill="#1d3557"/>
+<circle cx="70" cy="59" r="34" fill="none" stroke="#ffffff" stroke-width="4"/><circle cx="70" cy="59" r="24" fill="#ffffff" opacity="0.92"/>
+<polygon points="70,43 75,54 87,55 78,63 81,75 70,68 59,75 62,63 53,55 65,54" fill="#1d3557"/>
+<text text-anchor="start" font-size="34" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" fill="#ffffff"><tspan x="124" y="70">National Electoral Board</tspan></text>
+<text text-anchor="start" font-size="15" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" fill="#1d3557" letter-spacing="2"><tspan x="44" y="166">OFFICIAL NOTICE</tspan></text>
+<text text-anchor="start" font-size="34" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" fill="#1c2430"><tspan x="44" y="218">The yearly register audit is</tspan><tspan x="44" y="262">complete. 40,112 entries were</tspan><tspan x="44" y="306">removed: 31,870 deceased</tspan><tspan x="44" y="350">persons and 8,242 duplicates.</tspan><tspan x="44" y="394">You can check your</tspan><tspan x="44" y="438">registration at your town hall</tspan><tspan x="44" y="482">until 27 November.</tspan></text>
+<text x="520" y="536" font-size="70" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" >🗳️</text>
+<rect y="556" width="600" height="44" fill="#e6e9ef"/><text text-anchor="start" font-size="17" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#56606e"><tspan x="44" y="584">electoral-board.example</tspan></text>
+</svg>

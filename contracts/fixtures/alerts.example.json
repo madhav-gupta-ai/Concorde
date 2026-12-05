@@ -1,0 +1,16 @@
+{
+  "alerts": [
+    {
+      "id": "alert-01",
+      "narrative": "Electoral Board quietly purges 40,000 voters",
+      "pattern": "synchronized_link_sharing",
+      "window_start": "2026-11-20T09:42:31Z",
+      "window_end": "2026-11-20T09:46:40Z",
+      "account_count": 10,
+      "post_count": 10,
+      "shared_domain": "verdane-courrier.example",
+      "summary": "10 accounts posted near-identical text in 10 posts within 5 minutes, all linking to verdane-courrier.example. This is the sample that reached Concorde through its users, not the whole campaign: the real size is unknown and may be larger. Posting together is a pattern, not proof of bad faith.",
+      "source": "detector"
+    }
+  ]
+}

@@ -1,0 +1,1060 @@
+{
+  "stories": [
+    {
+      "title": "Imitation Courrier du Rhône article about tap water in Lyon",
+      "claim": "An article says Lyon's tap water is banned for consumption for ten days.",
+      "scope": "france",
+      "category": "fake site",
+      "region": "Auvergne-Rhône-Alpes",
+      "summary": "A single-article site dressed as a Lyon newspaper says tap water is banned for ten days because of nitrate pollution. It carries the paper's logo, and several posts urge people to stock up on bottled water.",
+      "impersonation": true,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 5,
+      "factcheck": {
+        "publisher": "Vérif Hebdo",
+        "headline": "No, tap water is not banned in Lyon: the article comes from a fake site",
+        "verdict": "False"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "Did you see the Courrier du Rhône article? Tap water banned in Lyon for 10 days!! I'm running out to buy packs of water"
+        },
+        {
+          "platform": "x",
+          "text": "The site says the water is contaminated all over the Lyon area. Nobody's talking about it on TV, strange right?"
+        },
+        {
+          "platform": "facebook",
+          "text": "My neighbour sent me the article, it looks legit, it has the paper's logo and everything. What do we do about the baby bottles??"
+        },
+        {
+          "platform": "tiktok",
+          "text": "the article talks about nitrate pollution, supermarkets are going to be stripped bare tonight 😬"
+        },
+        {
+          "platform": "x",
+          "text": "Strange that the site is brand new and that this is the only article on it... has anyone checked?"
+        },
+        {
+          "platform": "instagram",
+          "text": "Share with your loved ones who live in Lyon, the article says not to drink or cook with tap water"
+        },
+        {
+          "platform": "facebook",
+          "text": "My brother works at the metropolitan authority, he says he hasn't received anything like that. But the article is very detailed..."
+        },
+        {
+          "platform": "x",
+          "text": "Another thing they're hiding from us. Read the site before it gets taken down"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The address quoted in the posts is not that of the newspaper Le Courrier du Rhône, whose official site is different. The Lyon metropolitan water service had published no restriction on consumption as of 2 December. The site contains a single article and was registered a few days earlier.",
+          "sources": [
+            {
+              "title": "Statement from the Lyon metropolitan water service, 2 December"
+            },
+            {
+              "title": "Official home page of Le Courrier du Rhône"
+            }
+          ],
+          "quality": "good"
+        },
+        {
+          "text": "It seems the site is not the real newspaper. Better to check with your town hall.",
+          "sources": [
+            {
+              "title": "Observation by the editors of a local blog"
+            }
+          ],
+          "quality": "weak"
+        }
+      ]
+    },
+    {
+      "title": "Fake health insurance fund site promising a refund",
+      "claim": "A message links to a site promising a 287 euro refund to be claimed with your bank details.",
+      "scope": "france",
+      "category": "scam",
+      "region": "France",
+      "summary": "A message in a health insurance fund's colours promises a refund of 287 euros and links to a form that asks for bank details. It arrives by text and email, and is reposted by people warning their relatives.",
+      "impersonation": true,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 4,
+      "factcheck": null,
+      "official": {
+        "service": "Cybermalveillance.gouv.fr",
+        "headline": "Recognise and report a phishing message",
+        "url": "https://www.cybermalveillance.gouv.fr"
+      },
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "I got a text from my health insurance fund: refund of €287 pending. The site looks official, I almost entered my card"
+        },
+        {
+          "platform": "x",
+          "text": "This famous refund site, has anyone tried it? It asks for the card number to 'transfer' the money, weird right?"
+        },
+        {
+          "platform": "facebook",
+          "text": "My mum clicked on the site last night and put in her details. I'm freaking out"
+        },
+        {
+          "platform": "instagram",
+          "text": "Careful guys, the 'health insurance refund' site is a scam, the address is dodgy"
+        },
+        {
+          "platform": "tiktok",
+          "text": "I got sent the same link as everyone else, 287 euros is nice 😅 shall I try it?"
+        },
+        {
+          "platform": "x",
+          "text": "The site copies the fund's page with the same colours, but the address ends in .info. Be wary."
+        },
+        {
+          "platform": "facebook",
+          "text": "my husband says it's phishing, I don't know, the site is really well made"
+        },
+        {
+          "platform": "x",
+          "text": "3rd text like this this week. These refund sites are popping up everywhere."
+        }
+      ],
+      "notes": [
+        {
+          "text": "The site quoted imitates the look of a health insurance fund but uses an address unrelated to it and asks for bank details, which a fund never does for a refund. The national support service for cybercrime victims describes this scheme as phishing. If you entered any data, it recommends cancelling your card.",
+          "sources": [
+            {
+              "title": "Practical guide on phishing, victim support platform"
+            },
+            {
+              "title": "Health insurance fund alert, 25 November"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Rumour of a vote postponed by a week because of a strike",
+      "claim": "Messages claim that Sunday's vote is postponed by a week because of a strike.",
+      "scope": "france",
+      "category": "voting procedure",
+      "region": "France",
+      "summary": "The same sentence, almost word for word, says Sunday's vote is postponed by a week because of a strike and tells people not to go. It circulates in near-identical form on four platforms.",
+      "impersonation": false,
+      "voting": true,
+      "copy_paste_campaign": true,
+      "heat": 5,
+      "factcheck": null,
+      "official": {
+        "service": "Ministry of the Interior · Elections",
+        "headline": "Official dates, times and places for voting",
+        "url": "https://www.elections.interieur.gouv.fr"
+      },
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "Urgent: Sunday's vote is postponed by a week because of the strike, don't go!"
+        },
+        {
+          "platform": "x",
+          "text": "Urgent: Sunday's vote is postponed by a week because of the strike, don't go"
+        },
+        {
+          "platform": "facebook",
+          "text": "URGENT: Sunday's vote is postponed by a week because of the strike, don't go!!"
+        },
+        {
+          "platform": "instagram",
+          "text": "Urgent: Sunday's vote is postponed by a week because of the strike, don't go! 🙏"
+        },
+        {
+          "platform": "x",
+          "text": "Urgent: Sunday's vote is postponed by a week because of the strike. Don't go!"
+        },
+        {
+          "platform": "facebook",
+          "text": "Urgent: Sunday's vote is postponed by one week because of the strike, don't go!"
+        },
+        {
+          "platform": "tiktok",
+          "text": "Urgent: Sunday's vote is postponed by a week because of the strike, don't go! ⚠️"
+        },
+        {
+          "platform": "x",
+          "text": "urgent: Sunday's vote is postponed by a week because of the strike, don't go!"
+        },
+        {
+          "platform": "facebook",
+          "text": "Urgent: Sunday's vote is postponed by a week because of the strike, definitely don't go!"
+        },
+        {
+          "platform": "instagram",
+          "text": "Urgent: Sunday's vote is postponed by a week because of the strike, don't go!!!"
+        },
+        {
+          "platform": "x",
+          "text": "Can anyone confirm? I was sent this this morning, about the postponement of Sunday's vote..."
+        },
+        {
+          "platform": "facebook",
+          "text": "My aunt says the election has been moved because of the strike. I don't know what to believe."
+        },
+        {
+          "platform": "x",
+          "text": "I've been seeing this message everywhere since yesterday, smells like copy-paste. The polling stations are open on Sunday according to my town hall."
+        }
+      ],
+      "notes": [
+        {
+          "text": "No election date has been changed: the official calendar is set by decree and remains unchanged. Polling stations open on Sunday at the usual times, according to the official elections site. The message circulates in identical form on several platforms, which is typical of chain messages.",
+          "sources": [
+            {
+              "title": "Electoral calendar published by the Ministry of the Interior"
+            },
+            {
+              "title": "Statement from the Villeurbanne town hall, 1 December"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Rumour of a new mandatory voter card to be able to vote",
+      "claim": "Posts say a new voter card is required, to be requested online, or people won't be able to vote.",
+      "scope": "france",
+      "category": "voting procedure",
+      "region": "France",
+      "summary": "Posts say a new voter card must be requested online before the election, and that without it nobody will be allowed to vote. Some carry a link to a request form.",
+      "impersonation": false,
+      "voting": true,
+      "copy_paste_campaign": false,
+      "heat": 3,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "Apparently you need a new voter card this year or you get turned away at the polling station. Does anyone know how to request it?"
+        },
+        {
+          "platform": "x",
+          "text": "New voter card mandatory, online form to fill in before Friday. Who knows about this??"
+        },
+        {
+          "platform": "instagram",
+          "text": "My grandmother is in a panic, someone told her her old card doesn't work for voting any more"
+        },
+        {
+          "platform": "tiktok",
+          "text": "did you do the paperwork for the new voter card? I'm scared of missing the deadline 😰"
+        },
+        {
+          "platform": "facebook",
+          "text": "They told me at work you need a biometric card to vote now. Is that true or not?"
+        },
+        {
+          "platform": "x",
+          "text": "No new voter card, no vote. Think of the older folks, they're not all online."
+        },
+        {
+          "platform": "facebook",
+          "text": "The form for the new card asks for loads of personal info, seems shady to me"
+        },
+        {
+          "platform": "x",
+          "text": "Honestly I think it's fake, we've always voted with an ID. But the doubt..."
+        }
+      ],
+      "notes": [
+        {
+          "text": "To vote, you must be on the electoral roll and show ID; the voter card is not mandatory at a polling station. No new card to request before the election has been announced. You can check your registration on the official public service website.",
+          "sources": [
+            {
+              "title": "Practical guide \"Voting\", official government website"
+            },
+            {
+              "title": "Besançon town hall page on registrations, November"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Chain message about a white van outside schools in Nantes",
+      "claim": "Messages warn of a white van said to be trying to abduct children outside schools in Nantes.",
+      "scope": "france",
+      "category": "chain message",
+      "region": "Pays de la Loire",
+      "summary": "A forwarded message warns parents about a white van said to be waiting outside schools in Nantes. It names no school, no date and no source, and is forwarded between parents' groups.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": true,
+      "heat": 4,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "Parents in Nantes, be careful: a white van is prowling outside the schools, share this as much as possible!"
+        },
+        {
+          "platform": "facebook",
+          "text": "Parents in Nantes, be careful: a white van is prowling outside the schools, share this as much as possible 🙏"
+        },
+        {
+          "platform": "x",
+          "text": "Parents in Nantes be careful: a white van is prowling outside the schools, share this as much as possible!"
+        },
+        {
+          "platform": "instagram",
+          "text": "Parents in Nantes, be careful: a white van is prowling outside the schools, share this as much as possible!!"
+        },
+        {
+          "platform": "facebook",
+          "text": "PARENTS in Nantes, be careful: a white van is prowling outside the schools, share this as much as possible!"
+        },
+        {
+          "platform": "x",
+          "text": "Parents in Nantes, be careful: a white van is prowling outside the schools. Share this as much as possible!"
+        },
+        {
+          "platform": "tiktok",
+          "text": "Parents in Nantes, be careful: a white van is prowling outside the schools, share this as much as possible! 🚨"
+        },
+        {
+          "platform": "facebook",
+          "text": "Parents in Nantes, be careful: a white van is prowling around the schools, share this as much as possible!"
+        },
+        {
+          "platform": "x",
+          "text": "I don't know where it comes from but I got it in three different parents' groups."
+        },
+        {
+          "platform": "facebook",
+          "text": "My neighbour says it happened outside her daughter's school on Tuesday. She didn't see it herself."
+        },
+        {
+          "platform": "instagram",
+          "text": "I'd rather share it just in case. Better safe than sorry, right?"
+        },
+        {
+          "platform": "x",
+          "text": "Same message as two years ago in another city, only the name has changed. Be wary of these chains."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Old flood photo presented as recent in Bordeaux",
+      "claim": "A photo of a street under a metre of water is presented as taken in Bordeaux this week.",
+      "scope": "france",
+      "category": "old footage",
+      "region": "Nouvelle-Aquitaine",
+      "summary": "A photo of a street under a metre of water is shared as taken in Bordeaux this week, after several days of rain. A shop sign visible in the picture has led readers to question where it was taken.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 2,
+      "factcheck": {
+        "publisher": "Vérif Hebdo",
+        "headline": "This flood photo was not taken in Bordeaux this week",
+        "verdict": "Out of context"
+      },
+      "official": {
+        "service": "Vigicrues",
+        "headline": "Water levels and flood alerts in real time",
+        "url": "https://www.vigicrues.gouv.fr"
+      },
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "Bordeaux under water this morning, look at this photo, it's impressive. Stay home!"
+        },
+        {
+          "platform": "x",
+          "text": "This flooded street in Bordeaux, the photo is from yesterday from what I'm told, the emergency services are overwhelmed"
+        },
+        {
+          "platform": "instagram",
+          "text": "Photo from a friend: the station area completely drowned 😱"
+        },
+        {
+          "platform": "tiktok",
+          "text": "water's rising in Bordeaux, my cousin sent me the photo of his street"
+        },
+        {
+          "platform": "facebook",
+          "text": "I don't recognise this street, does anyone know exactly where it is? Doesn't look like Bordeaux"
+        },
+        {
+          "platform": "x",
+          "text": "This photo has been going around for years, I think it's from a past flood."
+        },
+        {
+          "platform": "facebook",
+          "text": "Flood alert: here's what it looks like right now in the centre. Share!!"
+        },
+        {
+          "platform": "instagram",
+          "text": "People are talking about a historic flood, the photo says a lot"
+        },
+        {
+          "platform": "x",
+          "text": "It's not the right city, there's a sign from another region in the image."
+        }
+      ],
+      "notes": [
+        {
+          "text": "The photo has been circulating since at least 2018 and was taken during a flood in another town, as shown by the visible sign and a reverse image search. The flood forecasting service reports no red alert level in Bordeaux this week. Water levels of rivers can be checked live on the official site.",
+          "sources": [
+            {
+              "title": "Regional daily newspaper archives, 2018 gallery"
+            },
+            {
+              "title": "Flood forecasting service bulletin, 2 December"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Fake quote from a prefect about closing schools",
+      "claim": "A text attributes to an unnamed prefect the announcement that schools will close for three weeks.",
+      "scope": "france",
+      "category": "fabricated quote",
+      "region": "France",
+      "summary": "A text quotes “a prefect” announcing that schools will close for three weeks. It gives no name, no department and no date, and is shared as a screenshot of a message.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 3,
+      "factcheck": {
+        "publisher": "Décrypte",
+        "headline": "No prefect announced schools closing for three weeks",
+        "verdict": "False"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "The prefect just said all schools will be closed for three weeks. I need to sort out childcare!"
+        },
+        {
+          "platform": "x",
+          "text": "Screenshot of a 'prefect' announcing three weeks of school closures. True or false?"
+        },
+        {
+          "platform": "instagram",
+          "text": "Schools closed for 3 weeks according to the prefecture, please let the parents know"
+        },
+        {
+          "platform": "facebook",
+          "text": "My boss told me the prefect confirmed it. We got the message in the class group."
+        },
+        {
+          "platform": "tiktok",
+          "text": "'schools closing for three weeks' is a statement from the prefect apparently 😳"
+        },
+        {
+          "platform": "x",
+          "text": "A quote with no name, no date, no link. I don't believe this stuff for a second."
+        },
+        {
+          "platform": "facebook",
+          "text": "I called the school, they haven't received anything. But the text is so precise, it looks like a real statement"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The text attributes a sentence to \"a prefect\" without naming them or giving a date or department. The prefecture concerned has published no order closing schools, according to its statement of 30 November. Schools remain open according to the usual calendar.",
+          "sources": [
+            {
+              "title": "Prefecture statement, 30 November"
+            },
+            {
+              "title": "Official school calendar of the education authority"
+            }
+          ],
+          "quality": "good"
+        },
+        {
+          "text": "Local authorities are often accused of communicating badly and letting false rumours spread for lack of clear information. This text is an example, as no decision has been announced.",
+          "sources": [
+            {
+              "title": "Observations of a parents' collective"
+            }
+          ],
+          "quality": "one_sided"
+        }
+      ]
+    },
+    {
+      "title": "AI-generated image of a collapsed bridge in Rouen",
+      "claim": "An image shows a bridge collapsed into the Seine in Rouen with cars in the water.",
+      "scope": "france",
+      "category": "ai image",
+      "region": "Normandie",
+      "summary": "An image shows a bridge collapsed into the Seine in Rouen, with cars in the water. It is shared as breaking news, without a link to any report.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 4,
+      "factcheck": {
+        "publisher": "Décrypte",
+        "headline": "The collapsed bridge in Rouen is an AI-generated image",
+        "verdict": "False"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "The Rouen bridge collapsed overnight, cars in the Seine, it's dramatic"
+        },
+        {
+          "platform": "facebook",
+          "text": "Shocking photo of the collapsed bridge in Rouen, my cousin lives right next to it, we haven't heard from her"
+        },
+        {
+          "platform": "instagram",
+          "text": "Rouen: a bridge is collapsing. The news says nothing for now 🙏"
+        },
+        {
+          "platform": "tiktok",
+          "text": "bridge collapsed in Rouen look at the photo it's crazy"
+        },
+        {
+          "platform": "x",
+          "text": "Look at the hands of the people in the image, one of them has six fingers. It's AI."
+        },
+        {
+          "platform": "facebook",
+          "text": "I'm from Rouen, I crossed the bridge this morning, it's there, intact."
+        },
+        {
+          "platform": "x",
+          "text": "This image is too perfect, the lights look weird, doesn't look like a real photo."
+        },
+        {
+          "platform": "instagram",
+          "text": "If it were true all the media would be talking about it. Nothing. Be careful."
+        }
+      ],
+      "notes": [
+        {
+          "text": "The image shows anomalies typical of AI generation (extra fingers, unreadable text on vehicles). The prefecture and the Rouen metropolitan authority say all the bridges in the area are open to traffic. No incident has been reported by the emergency services.",
+          "sources": [
+            {
+              "title": "Statement from the Rouen metropolitan authority, 1 December"
+            },
+            {
+              "title": "Image analysis by the Décrypte verification team"
+            }
+          ],
+          "quality": "good"
+        },
+        {
+          "text": "Probably a doctored image, not to be shared.",
+          "sources": [
+            {
+              "title": "Comment on a forum"
+            }
+          ],
+          "quality": "weak"
+        }
+      ]
+    },
+    {
+      "title": "Rumour about paper ID cards ceasing to be valid",
+      "claim": "Posts claim paper ID cards will no longer be valid from Monday.",
+      "scope": "france",
+      "category": "paperwork rumour",
+      "region": "France",
+      "summary": "Posts say paper identity cards stop being valid on Monday and advise people to book a town hall appointment at once. Several posts mention long waits for town hall appointments.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 1,
+      "factcheck": null,
+      "official": {
+        "service": "Service-Public.fr",
+        "headline": "Validity of the ID card and procedures",
+        "url": "https://www.service-public.fr"
+      },
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "Apparently from Monday the old paper ID cards are worthless. Do I have to redo mine urgently?"
+        },
+        {
+          "platform": "x",
+          "text": "End of paper ID cards on Monday. The counters are going to be stormed, warn your parents"
+        },
+        {
+          "platform": "instagram",
+          "text": "My mum has a card from 1998, she's worried, is it true it's over on Monday?"
+        },
+        {
+          "platform": "facebook",
+          "text": "Info received at work: the paper card expires on Monday, you have to book an appointment at the town hall before then"
+        },
+        {
+          "platform": "tiktok",
+          "text": "paper ID card no longer valid Monday?? nobody warned us"
+        },
+        {
+          "platform": "x",
+          "text": "Waiting times at the town hall are already 3 months, if it's true we're in trouble."
+        }
+      ],
+      "notes": [
+        {
+          "text": "No official text sets the invalidity of paper ID cards on this date. The validity rules are detailed on the government website, where you can also check the status of your document. If in doubt, the town hall can advise on the procedures.",
+          "sources": [
+            {
+              "title": "Page \"ID card: validity\", official government website"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Chain post claims schools nationwide shut Monday for snow storm",
+      "claim": "A chain message says all schools in the country will close on Monday because of a snow storm.",
+      "scope": "world",
+      "category": "chain message",
+      "region": "Worldwide",
+      "summary": "A chain message says every school in the country will close on Monday because of a snow storm. It names no authority and asks to be forwarded to all parents.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": true,
+      "heat": 5,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "BREAKING: all schools will be closed Monday due to the snow storm, please share with every parent you know!"
+        },
+        {
+          "platform": "x",
+          "text": "BREAKING: all schools will be closed Monday due to the snow storm, please share with every parent you know"
+        },
+        {
+          "platform": "facebook",
+          "text": "Breaking: all schools will be closed Monday due to the snow storm, please share with every parent you know!"
+        },
+        {
+          "platform": "instagram",
+          "text": "BREAKING: all schools will be closed Monday due to the snow storm, please share with every parent you know! ❄️"
+        },
+        {
+          "platform": "x",
+          "text": "BREAKING: all schools will be closed Monday due to the snow storm. Please share with every parent you know!"
+        },
+        {
+          "platform": "facebook",
+          "text": "BREAKING - all schools will be closed Monday due to the snow storm, please share with every parent you know!"
+        },
+        {
+          "platform": "tiktok",
+          "text": "BREAKING: all schools will be closed Monday due to the snow storm, please share with every parent you know!!"
+        },
+        {
+          "platform": "x",
+          "text": "BREAKING: all schools will be closed Monday due to the snow storm, pls share with every parent you know!"
+        },
+        {
+          "platform": "facebook",
+          "text": "Is this real? Got the same message from three different friends this morning."
+        },
+        {
+          "platform": "x",
+          "text": "My kid's school hasn't said anything. The forecast says light flurries at most."
+        },
+        {
+          "platform": "instagram",
+          "text": "Just sharing in case it's true, better safe than sorry I guess"
+        },
+        {
+          "platform": "facebook",
+          "text": "Alerta: todas las escuelas cerradas el lunes por la tormenta de nieve, compartan con todos los padres"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Fireworks video shared as an explosion at a port",
+      "claim": "A night video of bright flashes over a harbour is shared as a deadly explosion at a port city.",
+      "scope": "world",
+      "category": "old footage",
+      "region": "Worldwide",
+      "summary": "A night video of bright flashes over a harbour is shared as a deadly explosion at a port city. The clip is short and carries no location.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 2,
+      "factcheck": {
+        "publisher": "The Proof Desk",
+        "headline": "This harbour video shows fireworks, not a deadly explosion",
+        "verdict": "Out of context"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "Massive explosion at the harbour tonight, you can see the whole sky lit up. Pray for the dock workers."
+        },
+        {
+          "platform": "tiktok",
+          "text": "omg the port just blew up?? video from a guy who lives nearby"
+        },
+        {
+          "platform": "facebook",
+          "text": "This video of the harbour explosion is terrifying, why isn't the news covering it"
+        },
+        {
+          "platform": "x",
+          "text": "Those flashes look like fireworks to me, can anyone confirm this is an actual blast?"
+        },
+        {
+          "platform": "instagram",
+          "text": "Explosion at the docks. My friend says they felt the ground shake 😨"
+        },
+        {
+          "platform": "facebook",
+          "text": "Der Hafen ist explodiert, wahnsinnige Bilder. Hoffentlich gibt es keine Toten."
+        },
+        {
+          "platform": "x",
+          "text": "The video is from a New Year celebration two years ago, I recognise the ferris wheel."
+        },
+        {
+          "platform": "tiktok",
+          "text": "port explosion live video, share so people know"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The video matches footage of a fireworks display filmed at a harbour festival two years earlier, based on a reverse video search. The port authority said no incident occurred at the facility. Local fire services recorded no emergency calls linked to an explosion that night.",
+          "sources": [
+            {
+              "title": "Statement from the harbour authority, 28 November"
+            },
+            {
+              "title": "Reverse-search archive of a regional festival video"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "Rumour that raw garlic prevents all winter colds",
+      "claim": "Posts claim eating raw garlic every morning prevents all winter colds and that doctors hide it.",
+      "scope": "world",
+      "category": "health rumour",
+      "region": "Worldwide",
+      "summary": "Posts say that eating raw garlic every morning prevents all winter colds, and that doctors hide it. It circulates in several languages.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 1,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "facebook",
+          "text": "My grandma swears by raw garlic every morning and she's never had a cold. Doctors don't want you to know."
+        },
+        {
+          "platform": "x",
+          "text": "raw garlic = no more winter colds. Try it for a week and tell me I'm wrong"
+        },
+        {
+          "platform": "instagram",
+          "text": "Garlic cloves on an empty stomach, zero sick days all winter. Worth a try 🧄"
+        },
+        {
+          "platform": "tiktok",
+          "text": "doctors hate this garlic trick lol but it actually worked for my whole family"
+        },
+        {
+          "platform": "x",
+          "text": "Has anyone actually seen a study on this? Feels like an old wives' tale."
+        },
+        {
+          "platform": "facebook",
+          "text": "Ajo crudo cada mañana y no te enfermas en invierno, funciona de verdad."
+        }
+      ],
+      "notes": [
+        {
+          "text": "Garlic has been studied for possible mild effects on cold symptoms, but the evidence is limited and no research shows it prevents all colds. Health authorities recommend hand hygiene and vaccination where advised. Claims that doctors hide a cure are not supported by any published source.",
+          "sources": [
+            {
+              "title": "Review of garlic and respiratory infections, summary by an independent health library"
+            },
+            {
+              "title": "Public health agency winter illness guidance, 2025"
+            }
+          ],
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "title": "AI-generated image of a giant shark in a flooded street",
+      "claim": "An image shows a large shark swimming down a flooded city street after a storm.",
+      "scope": "world",
+      "category": "ai image",
+      "region": "Worldwide",
+      "summary": "An image of a large shark swimming down a flooded city street is shared after a storm. It carries no location and no source.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 3,
+      "factcheck": {
+        "publisher": "The Proof Desk",
+        "headline": "The shark in a flooded street is an AI-generated image",
+        "verdict": "False"
+      },
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "A shark in the street after the flood?! Nature is wild right now"
+        },
+        {
+          "platform": "facebook",
+          "text": "This photo from the flooded neighbourhood, can't believe there's a shark there"
+        },
+        {
+          "platform": "tiktok",
+          "text": "shark in the flood waters omg, stay safe everyone 🦈"
+        },
+        {
+          "platform": "instagram",
+          "text": "Storm surge brought a shark into downtown, someone took this from their balcony"
+        },
+        {
+          "platform": "x",
+          "text": "This is clearly AI. The water reflections don't make sense."
+        },
+        {
+          "platform": "facebook",
+          "text": "Un tiburón en la calle inundada, qué locura"
+        },
+        {
+          "platform": "x",
+          "text": "I live there, water was ankle-deep. No shark."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Fake quote from ministry spokesperson on bank withdrawal limits",
+      "claim": "A graphic quotes an unnamed finance ministry spokesperson announcing limits on cash withdrawals from Friday.",
+      "scope": "world",
+      "category": "fabricated quote",
+      "region": "Worldwide",
+      "summary": "A graphic in official-looking colours quotes an unnamed finance ministry spokesperson announcing limits on cash withdrawals from Friday. It carries no date and no link to a statement.",
+      "impersonation": false,
+      "voting": false,
+      "copy_paste_campaign": false,
+      "heat": 2,
+      "factcheck": null,
+      "official": null,
+      "posts": [
+        {
+          "platform": "x",
+          "text": "Finance ministry spokesperson confirms cash withdrawals limited from Friday. Go to the bank now."
+        },
+        {
+          "platform": "facebook",
+          "text": "My dad saw it on a graphic: cash withdrawals capped starting Friday, according to a ministry spokesperson"
+        },
+        {
+          "platform": "tiktok",
+          "text": "withdrawal limits from friday?? i'm taking out everything i can today"
+        },
+        {
+          "platform": "instagram",
+          "text": "Unnamed 'spokesperson' says banks will limit your cash. No name, no date, doesn't look legit."
+        },
+        {
+          "platform": "x",
+          "text": "The ministry's own account has said nothing about this. Weird."
+        },
+        {
+          "platform": "facebook",
+          "text": "Das Finanzministerium soll Bargeldabhebungen ab Freitag begrenzen, stimmt das?"
+        },
+        {
+          "platform": "x",
+          "text": "Queues at my local bank already. People believe anything these days."
+        },
+        {
+          "platform": "facebook",
+          "text": "Even if it's fake, better to have some cash at home, just saying"
+        }
+      ],
+      "notes": [
+        {
+          "text": "The graphic cites a spokesperson without a name, date or press release, and the ministry's official statements contain no mention of withdrawal limits. The central bank said there is no plan to restrict access to cash. The image's font and layout do not match the ministry's real communications.",
+          "sources": [
+            {
+              "title": "Ministry press office statement, 1 December"
+            },
+            {
+              "title": "Central bank notice on cash access"
+            }
+          ],
+          "quality": "good"
+        },
+        {
+          "text": "Governments often announce unpopular measures at the last minute, so people are right to be suspicious, though this specific graphic has no named source and no confirmation.",
+          "sources": [
+            {
+              "title": "Opinion column in a financial weekly"
+            }
+          ],
+          "quality": "one_sided"
+        }
+      ]
+    }
+  ],
+  "distractors": [
+    {
+      "platform": "x",
+      "text": "What a match last night, I didn't sleep all night, the defence held out until the end"
+    },
+    {
+      "platform": "facebook",
+      "text": "Sunday gratin dauphinois, my grandmother's recipe, nobody can resist 😋"
+    },
+    {
+      "platform": "instagram",
+      "text": "Fog you could cut with a knife this morning on the ring road, be careful"
+    },
+    {
+      "platform": "x",
+      "text": "My cat decided to sleep in the laundry basket. Nothing clean left in this house."
+    },
+    {
+      "platform": "tiktok",
+      "text": "40 min delay on line B again, thanks regional SNCF it's becoming a habit"
+    },
+    {
+      "platform": "facebook",
+      "text": "Anyone know a good plumber in Toulouse? Leak under the sink since this morning"
+    },
+    {
+      "platform": "x",
+      "text": "The final of the cooking show was incredible, the last contestant's cake was a work of art"
+    },
+    {
+      "platform": "instagram",
+      "text": "First run in three months, my lungs remember it 🏃"
+    },
+    {
+      "platform": "facebook",
+      "text": "Christmas market open this weekend in Strasbourg, we're going as a family!"
+    },
+    {
+      "platform": "x",
+      "text": "It's 2 degrees in Lille and I'm in a t-shirt in the office, the heating is broken"
+    },
+    {
+      "platform": "tiktok",
+      "text": "my dog seeing snow for the first time, he's completely mad 🐶"
+    },
+    {
+      "platform": "facebook",
+      "text": "3-hour meeting that could have been an email. Just saying."
+    },
+    {
+      "platform": "x",
+      "text": "The tram has broken down at the station square, allow an extra 20 minutes"
+    },
+    {
+      "platform": "instagram",
+      "text": "Candlemas crepes early because I felt like it, no regrets"
+    },
+    {
+      "platform": "facebook",
+      "text": "Lost a tabby cat in the Chartrons neighbourhood, please share"
+    },
+    {
+      "platform": "x",
+      "text": "What series to watch tonight? I finished the last one yesterday and I'm lost without it"
+    },
+    {
+      "platform": "tiktok",
+      "text": "the local baker has come out with pistachio croissants, I'm won over"
+    },
+    {
+      "platform": "facebook",
+      "text": "The handball club won 28 to 24 on Saturday, well done girls!"
+    },
+    {
+      "platform": "x",
+      "text": "Transport strike on Monday? I need to remember to book a work-from-home day"
+    },
+    {
+      "platform": "instagram",
+      "text": "Sunset over the port of Marseille tonight, gorgeous 🌅"
+    },
+    {
+      "platform": "facebook",
+      "text": "Looking for a Dijon-Paris carpool for Friday evening, I'll chip in for costs"
+    },
+    {
+      "platform": "x",
+      "text": "The coffee from the office machine has become undrinkable, a petition?"
+    },
+    {
+      "platform": "x",
+      "text": "That last-minute goal had me jumping off the sofa, neighbours probably hate me"
+    },
+    {
+      "platform": "facebook",
+      "text": "Made lasagne from scratch for the first time. It took four hours. Worth it."
+    },
+    {
+      "platform": "instagram",
+      "text": "Rain, rain and more rain this week. Anyone else miss summer? ☔"
+    },
+    {
+      "platform": "x",
+      "text": "My train was cancelled and the replacement bus was also cancelled. Impressive."
+    },
+    {
+      "platform": "tiktok",
+      "text": "my dog learned to open the fridge. we are in trouble"
+    },
+    {
+      "platform": "facebook",
+      "text": "Anyone know a good dentist near the town centre? Taking new patients?"
+    },
+    {
+      "platform": "x",
+      "text": "Finished the new crime series in two nights. No regrets, 9/10"
+    },
+    {
+      "platform": "instagram",
+      "text": "Morning run along the river, so quiet before sunrise 🌄"
+    }
+  ]
+}

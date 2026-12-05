@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+numpy
+matplotlib  # figures of sim/sweep_n.py only
+scipy  # sim/fft_walk.py only
+# tests
+pytest
+jsonschema
+httpx

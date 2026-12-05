@@ -1,0 +1,37 @@
+{
+ "story": {
+  "id": "p17",
+  "title": "Electoral Board quietly purges 40,000 voters",
+  "claim": "BREAKING: the Electoral Board secretly removed 40,000 voters from the register. Read it before it is deleted.",
+  "status": "noted",
+  "first_seen": "2026-11-20T10:30:35Z",
+  "reports": 4,
+  "signals": {
+   "impersonation": false,
+   "copy_paste": false,
+   "voting": false,
+   "burst": 0.0,
+   "coordinated": false
+  }
+ },
+ "match": {
+  "method": "link",
+  "score": 1.0
+ },
+ "cards": [
+  {
+   "type": "note",
+   "note_id": "seed-n12",
+   "text": "The Electoral Board's published audit says the removals were 31,870 deceased persons and 8,242 duplicate entries. The list of removal reasons is public.",
+   "sources": [
+    {
+     "title": "Register audit 2026",
+     "url": "https://electoral-board.example/audit-2026"
+    }
+   ],
+   "badge": "cross_side",
+   "meta": "rated by 526 people"
+  }
+ ],
+ "similar": []
+}

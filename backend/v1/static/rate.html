@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rate · Concorde</title><link rel="icon" href="/brand/favicon.svg"><link rel="stylesheet" href="/static/site.css"><script src="/static/concorde.js"></script></head>
+<body>
+<main>
+<h1>Is this note helpful?</h1>
+<p class="lead">Read the post, then the note someone wrote about it. Nobody asks or records your politics.</p>
+<div id="one"></div>
+</main>
+<script>
+let queue = [], done = 0, total = 0;
+function show() {
+  const box = document.getElementById("one"), q = queue.shift();
+  if (!q) return box.replaceChildren(el("div", { class: "card empty" }, el("h2", {}, done ? "That was the last one. Thank you." : "Nothing to rate right now."),
+    el("p", {}, done ? `You rated ${count(done, "note")}.` : "New notes arrive through the day."), el("p", {}, el("a", { class: "btn", href: "/" }, "Back to the stories"))));
+  box.replaceChildren(el("div", { class: "card" },
+    el("div", { class: "row", style: "margin-top:0" }, el("span", { class: "small" }, `Note ${total - queue.length} of ${total}`), el("button", { class: "btn quiet", onclick: show }, "Skip", ico("arrow"))),
+    el("h2", { style: "margin-top:10px" }, q.story_title),
+    el("div", { class: "post" }, el("span", { class: "small" }, "The post"), q.post_text),
+    el("div", { class: "note open" }, el("div", { class: "label" }, el("span", { class: "chip wait" }, "Proposed note")), el("p", {}, q.note_text), sources(q.sources),
+      rateRow(q.note_id, true, () => { done++; setTimeout(show, 700); }))));
+}
+chrome("/rate");
+api("/v1/queue?n=50").then(r => { queue = r.notes; total = queue.length; show(); });
+</script>
+</body></html>

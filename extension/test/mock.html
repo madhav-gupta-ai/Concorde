@@ -1,0 +1,104 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Concorde extension: mock host page</title>
+<!-- A stand-in for the host page, to try the content script without an account or the extension
+     installed. It copies the two structures the script relies on: Instagram's <article> and
+     Facebook's nested role="article". Everything on it is invented. -->
+<style>
+  body { margin: 0; background: #fafafa; font: 14px system-ui, sans-serif; }
+  main { max-width: 470px; margin: 24px auto; display: grid; gap: 24px; }
+  article, [role="article"], .unit { background: #fff; border: 1px solid #dbdbdb; border-radius: 8px; padding: 12px; }
+  .img { height: 200px; background: #e7e5e4; border-radius: 4px; margin: 8px 0; }
+  .comment { margin-top: 8px; background: #f0f2f5; }
+  a { color: #737373; font-size: 12px; }
+</style>
+<main>
+  <article>
+    <b>@mock_account</b> <a href="https://www.instagram.com/p/MOCKbound1/">2 h</a>
+    <div class="img"></div>
+    <p>Instagram-style post, bound to a seeded post.</p>
+  </article>
+  <article>
+    <b>@mock_other</b> <a href="https://www.instagram.com/p/MOCKunbound/">3 h</a>
+    <div class="img"></div>
+    <p>Instagram-style post with no binding: nothing may appear under it.</p>
+  </article>
+  <div role="article">
+    <b>Mock Page</b> <a href="https://www.facebook.com/mockpage/posts/pfbid0MOCKbound2?__cft__[0]=x">1 h</a>
+    <p>Facebook-style post, bound to a seeded post.</p>
+    <div role="article" class="comment">
+      A comment. <a href="https://www.facebook.com/mockpage/posts/pfbid0MOCKbound2?comment_id=5">1 h</a>
+    </div>
+  </div>
+  <div role="article">
+    <b>Mock Page</b> <a href="#">2 h</a>
+    <a href="https://www.facebook.com/photo/?fbid=1000002&set=a.1"><div class="img" style="height:420px"></div></a>
+    <p>Facebook-style photo post, bound to another seeded post through its photo address.</p>
+  </div>
+  <div role="article">
+    <b>Mock Page</b> <a href="https://www.facebook.com/mockpage/posts/pfbid0MOCKunbound">3 h</a>
+    <div class="img" style="height:520px"></div>
+    <p>Facebook-style post with no binding: the docked panel goes away while this one is in view.</p>
+  </div>
+  <div aria-posinset="4" class="unit">
+    <b>Mock Page</b> <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid0MOCKbound3&id=1&__cft__[0]=x">5 h</a>
+    <div class="img" style="height:420px"></div>
+    <p>Facebook profile-style post (aria-posinset, permalink.php, no role), bound to a third seeded post.</p>
+  </div>
+</main>
+<script>
+  // Minimal stand-in for the extension's storage, kept in memory.
+  const store = {}
+  const listeners = []
+  globalThis.chrome = {
+    runtime: { getURL: (path) => `../${path}` },
+    storage: {
+      local: {
+        get: async (defaults) => ({ ...defaults, ...store }),
+        set: async (patch) => {
+          Object.assign(store, patch)
+          const changes = Object.fromEntries(Object.entries(patch).map(([k, v]) => [k, { newValue: v }]))
+          listeners.forEach((fn) => fn(changes))
+        },
+      },
+      onChanged: { addListener: (fn) => listeners.push(fn) },
+    },
+  }
+  // ?page=<post address> pretends the tab is on that post's own page (the docked panel).
+  const page = new URLSearchParams(location.search).get('page')
+  if (page) globalThis.CONCORDE_PAGE_URL = page
+  // ?posts=instagram keeps only the Instagram-style posts, so no docked panel covers them.
+  if (new URLSearchParams(location.search).get('posts') === 'instagram') document.querySelectorAll('main > :not(article)').forEach((el) => el.remove())
+</script>
+<script src="../data/noted-posts.js"></script>
+<script>
+  globalThis.CONCORDE_BINDINGS = { 'instagram:MOCKbound1': 'p17', 'facebook:pfbid0MOCKbound2': 'p17', 'facebook:1000002': 'p29', 'facebook:pfbid0MOCKbound3': 'p12', 'instagram:MOCKdock': 'p17' }
+</script>
+<script src="../src/urls.js"></script>
+<script src="../src/server.js"></script>
+<script>
+  // ?server=http://localhost:8100 downloads that server's list, as src/background.js does in the installed extension.
+  const server = new URLSearchParams(location.search).get('server')
+  if (server) {
+    fetch(`${server.replace(/\/+$/, '')}/v1/noted-posts`, { cache: 'no-store' })
+      .then((res) => res.json())
+      .then((posts) => chrome.storage.local.set({ server: { url: server, posts } }))
+      .catch((err) => console.warn('[Concorde] no server list', err))
+  }
+</script>
+<script src="../src/content.js"></script>
+<script>
+  // ?state=open shows the other states at once: the score explained, the other notes opened, the first
+  // note rated helpful, the second not helpful, and one note written here.
+  if (new URLSearchParams(location.search).get('state') === 'open') {
+    setTimeout(async () => {
+      const host = document.querySelector('[data-concorde-key]')
+      const root = host.shadowRoot
+      root.querySelector('[data-info]').click()
+      root.querySelector('[data-more-toggle]').click()
+      root.querySelectorAll('[data-rate="helpful"]')[0].click()
+      root.querySelectorAll('[data-rate="not"]')[1]?.click()
+      await chrome.storage.local.set({ myNotes: { [host.dataset.concordeKey]: [{ text: 'The board publishes the list every quarter. The last one is from October.', at: '2026-12-03T09:12:00Z', files: [] }] } })
+    }, 300)
+  }
+</script>

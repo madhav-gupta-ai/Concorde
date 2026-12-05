@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The floating logo: a disc of slightly see-through paper, with a soft glow around it. 68dp in all, 48dp for the disc. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="34dp"
+                android:startColor="#FF8B7CFF"
+                android:centerColor="#FFFF3B2F"
+                android:endColor="#00FF5A7C" />
+        </shape>
+    </item>
+    <item android:left="10dp" android:top="10dp" android:right="10dp" android:bottom="10dp">
+        <shape android:shape="oval">
+            <solid android:color="#EBFFFFFF" />
+            <stroke android:width="1dp" android:color="#99FF3B2F" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ic_concorde_symbol"
+        android:left="15dp" android:top="15dp" android:right="15dp" android:bottom="15dp" />
+</layer-list>

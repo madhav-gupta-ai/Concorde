@@ -1,0 +1,35 @@
+{
+  "story": {
+    "id": "s00",
+    "title": "Placeholder story (offline demo data)",
+    "claim": "Placeholder claim until the real stories are in data/stories.json.",
+    "status": "noted",
+    "first_seen": "2026-12-01T09:12:00Z",
+    "reports": 42,
+    "signals": {"impersonation": false, "copy_paste": true, "voting": true, "burst": 3.4}
+  },
+  "match": {"method": "link", "score": 1.0},
+  "cards": [
+    {
+      "type": "note",
+      "note_id": "n00",
+      "text": "Placeholder note. The real notes are written by the team from professional fact-checks and will replace this text.",
+      "sources": [{"title": "Example source (placeholder)", "url": "https://example.org/source"}],
+      "badge": "early",
+      "meta": "Offline demo data: no one has rated this note."
+    },
+    {
+      "type": "factcheck",
+      "publisher": "Example fact-checker",
+      "headline": "Placeholder fact-check headline",
+      "url": "https://example.org/factcheck",
+      "verdict": "Placeholder"
+    },
+    {
+      "type": "official",
+      "service": "Example public service",
+      "headline": "Placeholder: where to find the official information",
+      "url": "https://example.org/official"
+    }
+  ]
+}

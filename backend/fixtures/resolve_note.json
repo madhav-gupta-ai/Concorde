@@ -1,0 +1,48 @@
+{
+  "story": {
+    "id": "s01",
+    "title": "FIXTURE: flood photo said to be from this week",
+    "claim": "FIXTURE: a photo shared as this week's flood was taken in 2016.",
+    "status": "noted",
+    "first_seen": "2026-12-01T09:12:00Z",
+    "reports": 42,
+    "signals": {
+      "impersonation": false,
+      "copy_paste": true,
+      "voting": false,
+      "burst": 3.4
+    }
+  },
+  "match": {
+    "method": "link",
+    "score": 1.0
+  },
+  "cards": [
+    {
+      "type": "note",
+      "note_id": "n01",
+      "text": "FIXTURE: this photo was published in June 2016. The city's press release for this week shows different streets.",
+      "sources": [
+        {
+          "title": "FIXTURE source: city press release",
+          "url": "https://example.org/fixture/press-release"
+        }
+      ],
+      "badge": "soiree",
+      "meta": "rated by 27 people at the Soirée zéro; leanings not measured"
+    },
+    {
+      "type": "factcheck",
+      "publisher": "FIXTURE Fact-check Desk",
+      "headline": "FIXTURE: no, this photo does not show this week's flood",
+      "url": "https://example.org/fixture/factcheck",
+      "verdict": "Faux"
+    },
+    {
+      "type": "official",
+      "service": "FIXTURE public service",
+      "headline": "FIXTURE: official flood information",
+      "url": "https://example.org/fixture/official"
+    }
+  ]
+}

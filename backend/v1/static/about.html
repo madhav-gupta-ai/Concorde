@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Concorde works · Concorde</title><link rel="icon" href="/brand/favicon.svg"><link rel="stylesheet" href="/static/site.css"><script src="/static/concorde.js"></script></head>
+<body>
+<main>
+<h1 id="title">How Concorde works</h1>
+<p class="lead" id="lead"></p>
+<p class="small" id="toc"></p>
+<div id="out" aria-live="polite"><p class="small">Loading…</p></div>
+</main>
+<script>
+const day = d => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+const sect = (id, heading, ...kids) => el("section", { id }, el("h2", { class: "sect" }, heading), kids);
+const paras = list => list.map(t => el("p", {}, t));
+const cards = list => list.map(i => el("div", { class: "card" }, el("h2", {}, i.title), el("p", {}, i.text)));
+const table = (heads, rows) => el("div", { class: "scroll", tabindex: "0", role: "region" }, el("table", {}, el("thead", {}, el("tr", {}, heads.map(h => el("th", {}, h)))), el("tbody", {}, rows.map(r => el("tr", {}, r.map((c, i) => el("td", {}, i ? c : el("b", {}, c))))))));
+const list = items => el("ul", {}, items.map(t => el("li", {}, t)));
+async function load() {
+  const s = await (await fetch("/v1/site")).json(), page = s.pages["/about"], about = Object.fromEntries(s.about.map(a => [a.id, a]));
+  document.getElementById("title").textContent = page.title; document.getElementById("lead").textContent = page.lead;
+  const parts = [
+    sect("mission", about.mission.heading, paras(about.mission.paragraphs)),
+    sect("how", "From a doubt to a note, in four steps", s.how_it_works.map(h => el("div", { class: "card" }, el("h2", {}, h.step + ". " + h.title), el("p", {}, h.text)))),
+    sect("bodies", about["three-bodies"].heading, cards(about["three-bodies"].items)),
+    sect("rule", s.rule.heading, el("p", { class: "lead" }, s.rule.summary), list(s.rule.points),
+      table(["Status", "What it means"], s.rule.statuses.map(x => [x.label, x.text])),
+      table(["Signal", "What it means"], s.rule.signals.map(x => [x.label, x.text]))),
+    sect("notes", s.notes_scope.heading, el("p", {}, s.notes_scope.text),
+      el("div", { class: "chips" }, s.notes_scope.allowed.map(a => el("span", { class: "chip noted" }, a)), s.notes_scope.refused.map(a => el("span", { class: "chip" }, "Not: " + a))),
+      el("div", { class: "card" }, el("h2", {}, "The election rule"), el("p", {}, s.notes_scope.election_rule), el("p", { class: "small" }, el("a", { href: "/charter" }, "Read the charter")))),
+    sect("network", about.keywords.heading, table(["Built to be", "How"], about.keywords.items.map(x => [x.title, x.text]))),
+    sect("roles", "Roles", table(["Role", "Who", "Can"], s.roles.map(r => [r.name, r.who, r.can]))),
+    sect("governance", s.governance.heading, paras(s.governance.paragraphs)),
+    sect("infiltration", s.infiltration.heading, table(["Attack", "What stops it"], s.infiltration.rows.map(r => [r.attack, r.defence])), el("p", { class: "small" }, s.infiltration.limit)),
+    sect("privacy", s.privacy.heading, el("p", { class: "lead" }, s.privacy.summary), cards(s.privacy.points),
+      el("p", {}, el("a", { class: "btn", href: s.privacy.observer_link.href }, s.privacy.observer_link.label))),
+    sect("limits", s.limits.heading, list(s.limits.items)),
+    sect("receivers", s.receivers.heading, table(["Receiver", "What", "When"], s.receivers.rows.map(r => [r.who, r.what, r.when])), el("p", { class: "small" }, s.receivers.note)),
+    sect("partners", s.partner_readers.heading, el("p", {}, s.partner_readers.lead),
+      table(["Partner reader", "Kind", "Where", "Since"], s.partner_readers.groups.flatMap(g => g.members.map(m => [m.name, g.type, m.place, day(m.since)]))),
+      el("p", { class: "small" }, s.partner_readers.how_to_join + " ", el("a", { href: "/partners" }, "Open the partner view"))),
+    sect("official", s.official_services.heading, el("p", {}, s.official_services.lead),
+      s.official_services.items.map(o => el("div", { class: "extra" }, el("b", {}, "Official information · " + o.service), el("a", { href: o.url, target: "_blank", rel: "noopener" }, o.for)))),
+    sect("milestones", "The first year", table(["Date", "What happened"], s.milestones.map(m => [day(m.date), m.text]))),
+    sect("changelog", "What changed lately", table(["Version", "Date", "Change"], s.changelog.map(c => [c.version, day(c.date), c.text]))),
+  ];
+  const toc = [["mission", "Why"], ["how", "Four steps"], ["rule", "The rule"], ["roles", "Roles"], ["infiltration", "Infiltration"], ["privacy", "Privacy"], ["limits", "Limits"], ["partners", "Partner readers"], ["milestones", "First year"]];
+  document.getElementById("toc").replaceChildren(...toc.flatMap(([id, label], i) => [i ? " · " : "On this page: ", el("a", { href: "#" + id }, label)]));
+  document.getElementById("out").replaceChildren(...parts);
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+chrome("/about"); load();
+</script>
+</body></html>

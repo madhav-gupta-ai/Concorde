@@ -1,0 +1,6 @@
+# grouping/ (Sarah). Without these the backend runs on its stub grouper.
+# On a machine without a GPU, install torch first from https://download.pytorch.org/whl/cpu (much smaller).
+sentence-transformers  # MiniLM embeddings; brings torch and threadpoolctl
+rapidfuzz              # Levenshtein similarity
+py3langid              # language detection
+threadpoolctl

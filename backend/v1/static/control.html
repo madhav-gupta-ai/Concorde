@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo controls · Concorde</title><link rel="icon" href="/brand/favicon.svg"><link rel="stylesheet" href="/static/site.css"><script src="/static/concorde.js"></script></head>
+<body>
+<main>
+<h1>Demo controls</h1>
+<p class="lead">For the laptop running the demo. These controls do not answer through the public address.</p>
+<div class="card"><h2>Post a note now</h2><p class="small">Shows the note on the post without waiting for the ratings. The card says the team posted it.</p>
+<select id="topost"></select> <button class="btn" onclick="fetch('/v1/admin/post/'+topost.value,{method:'POST'}).then(load)">Post</button></div>
+<div class="card"><h2>Members</h2><p class="small">When invitation only is on, rating and writing notes need a member, and only members' reports count. Each code works once and is shown once.</p>
+<label><input type="checkbox" id="monly" onchange="fetch('/v1/admin/members-only?on='+this.checked,{method:'POST'}).then(load)"> Invitation only</label>
+<button class="btn" onclick="fetch('/v1/admin/invites?n=5',{method:'POST'}).then(r=>r.json()).then(r=>codes.textContent=r.codes.join('\n'))">Make 5 invitation codes</button><pre id="codes"></pre></div>
+<div class="card"><h2>Add raters to a note</h2>
+<label>Note <select id="note"></select></label>
+<label>Number of raters <input id="n" type="number" value="100"></label>
+<label>Share on side A <input id="share_a" type="number" step="0.05" value="0.5"></label>
+<label>Side A finds it helpful <input id="yes_a" type="number" step="0.05" value="0.8"></label>
+<label>Side B finds it helpful <input id="yes_b" type="number" step="0.05" value="0.8"></label>
+<button class="btn" onclick="simulate()">Add raters and close the note</button> <span id="out" class="small"></span></div>
+<div class="card"><h2>Make a story surge</h2><p class="small">Adds reports to a story over the last hours. Past the threshold it appears under "High risk now" and everyone gets a notification, once per story.</p>
+<label>Story <select id="story"></select></label>
+<label>Reports to add <input id="sn" type="number" value="1000"></label>
+<label>Spread over the last hours <input id="sh" type="number" step="0.5" value="2"></label>
+<button class="btn" onclick="post('/v1/admin/surge',{story_id:v('story'),n:+v('sn'),hours:+v('sh')})">Add reports</button></div>
+<div class="card"><h2>Send a notification to everyone</h2>
+<label>Title <input id="nt" size="40" value="Your rating is needed"></label>
+<label>Text <input id="nb" size="60" value="Three notes are waiting. It takes two minutes."></label>
+<button class="btn" onclick="post('/v1/admin/notify',{title:v('nt'),body:v('nb')})">Send</button></div>
+<div class="card"><h2>Panel size</h2><p class="small">A note closes when this many ratings have arrived.</p>
+<input id="panel" type="number" value="1000"> <button class="btn" onclick="fetch('/v1/admin/panel?size='+panel.value,{method:'POST'}).then(load)">Set</button></div>
+<div class="card"><h2>Reset</h2><p class="small">Reloads the seed data and forgets every report and rating.</p>
+<button class="btn" onclick="if(confirm('Reset everything?'))fetch('/v1/admin/reset',{method:'POST'}).then(load)">Reset</button></div>
+<p><a href="/partners">Partner view</a> · <a href="/privacy">What an observer sees</a></p>
+</main>
+<script>
+const v = id => document.getElementById(id).value;
+async function load() { const q = await api("/v1/feed?scope=all&n=100"); const h = await (await fetch("/v1/health")).json(); panel.value = h.panel_size; monly.checked = h.members_only;
+  story.replaceChildren(...q.map(it => el("option", { value: it.story.id }, `${it.story.id} · ${it.story.title}`)));
+  for (const list of [note, topost]) list.replaceChildren(...q.flatMap(it => it.notes.filter(n => n.status === "open").map(n => el("option", { value: n.note_id }, `${n.note_id} · ${it.story.title}`)))); }
+async function post(path, body) { const r = await fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); out.textContent = r.ok ? "Done." : "Refused: " + r.status; }
+async function simulate() { const r = await fetch("/v1/admin/simulate", { method: "POST", headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ note_id: v("note"), n: +v("n"), share_a: +v("share_a"), yes_a: +v("yes_a"), yes_b: +v("yes_b") }) });
+  out.textContent = JSON.stringify(await r.json()); load(); }
+chrome(""); load();
+</script>
+</body></html>

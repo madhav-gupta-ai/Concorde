@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><pattern id="hazard" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="20" height="40" fill="#ff3d3d"/><rect x="20" width="20" height="40" fill="#111111"/></pattern><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="600" height="600" fill="#1b1b3a"/>
+<rect width="600" height="34" fill="url(#hazard)"/><rect y="566" width="600" height="34" fill="url(#hazard)"/>
+<text x="92" y="132" font-size="72" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" filter="url(#glow)">🚨</text>
+<text x="508" y="132" font-size="72" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" filter="url(#glow)">🚨</text>
+<text text-anchor="middle" font-size="64" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Black', sans-serif" fill="#ffffff" letter-spacing="3"><tspan x="300" y="128">URGENT</tspan></text>
+<text text-anchor="middle" font-size="46" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Black', sans-serif" fill="#ffffff"><tspan x="300" y="253">THE ELECTORAL BOARD</tspan><tspan x="300" y="306">SECRETLY REMOVED</tspan><tspan x="300" y="359">40,000 VOTERS FROM THE</tspan><tspan x="300" y="412">REGISTER!! READ IT</tspan><tspan x="300" y="465">BEFORE IT IS DELETED.</tspan></text>
+<text x="300" y="554" font-size="40" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" >🗳️</text>
+</svg>

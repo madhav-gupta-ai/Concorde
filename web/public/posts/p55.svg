@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4252"/><stop offset="0.55" stop-color="#8d99ae"/><stop offset="1" stop-color="#d9dde4"/></linearGradient><radialGradient id="sun"><stop offset="0" stop-color="#ffffff"/><stop offset="0.25" stop-color="#f4f4f4"/><stop offset="1" stop-color="#f4f4f4" stop-opacity="0"/></radialGradient><radialGradient id="vig" cx="0.5" cy="0.45" r="0.75"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.6"/></radialGradient><filter id="paint" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="2" seed="864" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="34" xChannelSelector="R" yChannelSelector="G"/><feColorMatrix type="saturate" values="1.7"/></filter><filter id="clouds" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.006 0.017" numOctaves="4" seed="871"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 2.2 -0.95"/></filter><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="6"/><feComponentTransfer><feFuncA type="linear" slope="0.45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g filter="url(#paint)">
+<rect x="-40" y="-40" width="680" height="680" fill="url(#sky)"/>
+<rect width="600" height="408" filter="url(#clouds)" opacity="0.6"/>
+<polygon points="337,220 1333,130 1335,283" fill="#ffffff" opacity="0.16"/>
+<polygon points="337,220 1309,456 1260,604" fill="#ffffff" opacity="0.12"/>
+<polygon points="337,220 1100,866 1039,932" fill="#ffffff" opacity="0.14"/>
+<polygon points="337,220 769,1122 636,1174" fill="#ffffff" opacity="0.11"/>
+<polygon points="337,220 455,1213 363,1220" fill="#ffffff" opacity="0.15"/>
+<polygon points="337,220 55,1180 -56,1139" fill="#ffffff" opacity="0.07"/>
+<polygon points="337,220 -343,954 -435,856" fill="#ffffff" opacity="0.06"/>
+<polygon points="337,220 -587,602 -614,529" fill="#ffffff" opacity="0.13"/>
+<polygon points="337,220 -661,163 -653,80" fill="#ffffff" opacity="0.06"/>
+<polygon points="337,220 -591,-152 -556,-230" fill="#ffffff" opacity="0.06"/>
+<polygon points="337,220 -331,-525 -280,-567" fill="#ffffff" opacity="0.11"/>
+<polygon points="337,220 -103,-678 -14,-716" fill="#ffffff" opacity="0.08"/>
+<polygon points="337,220 181,-768 301,-779" fill="#ffffff" opacity="0.14"/>
+<polygon points="337,220 708,-709 844,-642" fill="#ffffff" opacity="0.15"/>
+<polygon points="337,220 978,-548 1044,-488" fill="#ffffff" opacity="0.12"/>
+<polygon points="337,220 1190,-302 1257,-173" fill="#ffffff" opacity="0.13"/>
+<circle cx="337" cy="220" r="230" fill="url(#sun)" opacity="0.9"/>
+<circle cx="337" cy="220" r="48" fill="#ffffff" opacity="0.95"/>
+<polygon points="-40,640 -40,401 40,431 120,393 200,380 280,428 360,397 440,425 520,385 600,377 680,393 640,640" fill="#6c757d" opacity="0.85"/>
+<polygon points="-40,640 -40,448 40,448 120,434 200,435 280,494 360,461 440,440 520,437 600,448 680,484 640,640" fill="#2b2d42" opacity="1"/>
+<ellipse cx="337" cy="498" rx="150" ry="26" fill="#f4f4f4" opacity="0.35"/>
+<circle cx="385" cy="282" r="27" fill="#d9dde4" opacity="0.20"/>
+<circle cx="188" cy="525" r="18" fill="#ffffff" opacity="0.17"/>
+<circle cx="145" cy="431" r="15" fill="#ffffff" opacity="0.16"/>
+<circle cx="282" cy="302" r="5" fill="#f4f4f4" opacity="0.19"/>
+<circle cx="519" cy="64" r="6" fill="#d9dde4" opacity="0.20"/>
+<circle cx="127" cy="320" r="14" fill="#f4f4f4" opacity="0.20"/>
+<circle cx="19" cy="598" r="12" fill="#ffffff" opacity="0.23"/>
+<circle cx="463" cy="304" r="27" fill="#d9dde4" opacity="0.24"/>
+<circle cx="179" cy="345" r="5" fill="#f4f4f4" opacity="0.14"/>
+<circle cx="82" cy="190" r="26" fill="#f4f4f4" opacity="0.09"/>
+<circle cx="80" cy="61" r="22" fill="#f4f4f4" opacity="0.18"/>
+<circle cx="411" cy="2" r="7" fill="#d9dde4" opacity="0.29"/>
+<circle cx="268" cy="477" r="9" fill="#f4f4f4" opacity="0.14"/>
+<circle cx="95" cy="494" r="30" fill="#d9dde4" opacity="0.09"/>
+<circle cx="147" cy="247" r="30" fill="#ffffff" opacity="0.20"/>
+<circle cx="220" cy="374" r="22" fill="#f4f4f4" opacity="0.22"/>
+<circle cx="459" cy="345" r="6" fill="#d9dde4" opacity="0.19"/>
+<circle cx="216" cy="3" r="23" fill="#d9dde4" opacity="0.19"/>
+<circle cx="166" cy="546" r="20" fill="#ffffff" opacity="0.23"/>
+<circle cx="442" cy="503" r="22" fill="#f4f4f4" opacity="0.28"/>
+<circle cx="590" cy="469" r="14" fill="#ffffff" opacity="0.27"/>
+<circle cx="160" cy="395" r="30" fill="#d9dde4" opacity="0.26"/>
+</g>
+<path d="M529,243 Q529,259 545,259 Q529,259 529,275 Q529,259 513,259 Q529,259 529,243Z" fill="#ffffff" opacity="0.94"/>
+<path d="M483,464 Q483,478 497,478 Q483,478 483,492 Q483,478 469,478 Q483,478 483,464Z" fill="#ffffff" opacity="0.76"/>
+<path d="M108,330 Q108,345 123,345 Q108,345 108,360 Q108,345 93,345 Q108,345 108,330Z" fill="#ffffff" opacity="0.64"/>
+<path d="M219,24 Q219,31 226,31 Q219,31 219,38 Q219,31 212,31 Q219,31 219,24Z" fill="#ffffff" opacity="0.63"/>
+<path d="M557,166 Q557,178 569,178 Q557,178 557,190 Q557,178 545,178 Q557,178 557,166Z" fill="#ffffff" opacity="0.91"/>
+<path d="M392,46 Q392,54 400,54 Q392,54 392,62 Q392,54 384,54 Q392,54 392,46Z" fill="#ffffff" opacity="0.72"/>
+<path d="M213,483 Q213,492 222,492 Q213,492 213,501 Q213,492 204,492 Q213,492 213,483Z" fill="#ffffff" opacity="0.91"/>
+<path d="M289,241 Q289,259 307,259 Q289,259 289,277 Q289,259 271,259 Q289,259 289,241Z" fill="#ffffff" opacity="0.98"/>
+<path d="M92,348 Q92,358 102,358 Q92,358 92,368 Q92,358 82,358 Q92,358 92,348Z" fill="#ffffff" opacity="0.66"/>
+<path d="M388,107 Q388,117 398,117 Q388,117 388,127 Q388,117 378,117 Q388,117 388,107Z" fill="#ffffff" opacity="0.94"/>
+<path d="M537,277 Q537,287 547,287 Q537,287 537,297 Q537,287 527,287 Q537,287 537,277Z" fill="#ffffff" opacity="0.99"/>
+<rect width="600" height="600" fill="url(#vig)"/>
+<text x="300" y="395" font-size="230" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" filter="url(#glow)">🪑</text>
+<g transform="rotate(-17 95 300)"><text x="95" y="300" font-size="80" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" filter="url(#shadow)">💀</text></g>
+<g transform="rotate(5 505 290)"><text x="505" y="290" font-size="65" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" filter="url(#shadow)">😂</text></g>
+<g transform="rotate(2 120 470)"><text x="120" y="470" font-size="59" text-anchor="middle" font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" filter="url(#shadow)">🦗</text></g>
+<text text-anchor="middle" font-size="62" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Black', sans-serif" fill="#fff200" stroke="#000000" stroke-width="9" paint-order="stroke" stroke-linejoin="round"><tspan x="300" y="88">VERRIK'S “HUGE”</tspan><tspan x="300" y="157">RALLY</tspan></text>
+<text text-anchor="middle" font-size="56" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Black', sans-serif" fill="#ffffff" stroke="#000000" stroke-width="8" paint-order="stroke" stroke-linejoin="round"><tspan x="300" y="570">LITERALLY EMPTY 💀</tspan></text>
+<text x="588" y="590" text-anchor="end" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#ffffff" opacity="0.6">@horizon_girlies</text>
+</svg>

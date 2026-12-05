@@ -1,0 +1,1877 @@
+{
+ "settings": {
+  "eps": 8.0,
+  "delta": 1e-06,
+  "variant": "network",
+  "noise_seeds": [
+   0,
+   1,
+   2
+  ],
+  "reference": {
+   "K": 150,
+   "C": 3.0,
+   "noise": "none"
+  },
+  "source": "Polis openData, CC BY 4.0, https://github.com/compdemocracy/openData",
+  "note": "votes on opinion statements, an analogue of note ratings; resampled rows draw real participants with replacement and are not a bigger real dataset"
+ },
+ "rows": [
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 25,
+   "C": 1.0,
+   "sigma": 0.73,
+   "noise_to_clip": 0.73,
+   "reference_shown": 5,
+   "drift": 5,
+   "kept": [
+    0,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 25,
+   "C": 2.0,
+   "sigma": 1.46,
+   "noise_to_clip": 0.73,
+   "reference_shown": 5,
+   "drift": 2,
+   "kept": [
+    0,
+    2,
+    2
+   ],
+   "wrongly_shown": [
+    2,
+    2,
+    2
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 25,
+   "C": 3.0,
+   "sigma": 2.191,
+   "noise_to_clip": 0.73,
+   "reference_shown": 5,
+   "drift": 3,
+   "kept": [
+    2,
+    3,
+    2
+   ],
+   "wrongly_shown": [
+    6,
+    10,
+    8
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 25,
+   "C": 6.0,
+   "sigma": 4.381,
+   "noise_to_clip": 0.73,
+   "reference_shown": 5,
+   "drift": 3,
+   "kept": [
+    1,
+    2,
+    2
+   ],
+   "wrongly_shown": [
+    7,
+    10,
+    7
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 50,
+   "C": 1.0,
+   "sigma": 0.798,
+   "noise_to_clip": 0.798,
+   "reference_shown": 5,
+   "drift": 5,
+   "kept": [
+    0,
+    1,
+    1
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 50,
+   "C": 2.0,
+   "sigma": 1.596,
+   "noise_to_clip": 0.798,
+   "reference_shown": 5,
+   "drift": 2,
+   "kept": [
+    2,
+    2,
+    2
+   ],
+   "wrongly_shown": [
+    5,
+    4,
+    5
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 50,
+   "C": 3.0,
+   "sigma": 2.394,
+   "noise_to_clip": 0.798,
+   "reference_shown": 5,
+   "drift": 2,
+   "kept": [
+    2,
+    3,
+    2
+   ],
+   "wrongly_shown": [
+    11,
+    8,
+    9
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 50,
+   "C": 6.0,
+   "sigma": 4.789,
+   "noise_to_clip": 0.798,
+   "reference_shown": 5,
+   "drift": 3,
+   "kept": [
+    2,
+    1,
+    1
+   ],
+   "wrongly_shown": [
+    8,
+    11,
+    5
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 100,
+   "C": 1.0,
+   "sigma": 0.881,
+   "noise_to_clip": 0.881,
+   "reference_shown": 5,
+   "drift": 5,
+   "kept": [
+    1,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 100,
+   "C": 2.0,
+   "sigma": 1.762,
+   "noise_to_clip": 0.881,
+   "reference_shown": 5,
+   "drift": 2,
+   "kept": [
+    1,
+    2,
+    3
+   ],
+   "wrongly_shown": [
+    4,
+    6,
+    3
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 100,
+   "C": 3.0,
+   "sigma": 2.644,
+   "noise_to_clip": 0.881,
+   "reference_shown": 5,
+   "drift": 2,
+   "kept": [
+    2,
+    3,
+    1
+   ],
+   "wrongly_shown": [
+    5,
+    12,
+    5
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 100,
+   "C": 6.0,
+   "sigma": 5.287,
+   "noise_to_clip": 0.881,
+   "reference_shown": 5,
+   "drift": 1,
+   "kept": [
+    1,
+    1,
+    0
+   ],
+   "wrongly_shown": [
+    4,
+    11,
+    5
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 150,
+   "C": 1.0,
+   "sigma": 0.943,
+   "noise_to_clip": 0.943,
+   "reference_shown": 5,
+   "drift": 5,
+   "kept": [
+    2,
+    1,
+    0
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 150,
+   "C": 2.0,
+   "sigma": 1.887,
+   "noise_to_clip": 0.943,
+   "reference_shown": 5,
+   "drift": 2,
+   "kept": [
+    3,
+    4,
+    1
+   ],
+   "wrongly_shown": [
+    8,
+    6,
+    5
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 150,
+   "C": 3.0,
+   "sigma": 2.83,
+   "noise_to_clip": 0.943,
+   "reference_shown": 5,
+   "drift": 0,
+   "kept": [
+    3,
+    2,
+    1
+   ],
+   "wrongly_shown": [
+    15,
+    10,
+    6
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": false,
+   "n": 1797,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 150,
+   "C": 6.0,
+   "sigma": 5.66,
+   "noise_to_clip": 0.943,
+   "reference_shown": 5,
+   "drift": 1,
+   "kept": [
+    2,
+    1,
+    0
+   ],
+   "wrongly_shown": [
+    13,
+    13,
+    10
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.38,
+    3.63,
+    5.11
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 25,
+   "C": 1.0,
+   "sigma": 0.455,
+   "noise_to_clip": 0.455,
+   "reference_shown": 4,
+   "drift": 4,
+   "kept": [
+    0,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 25,
+   "C": 2.0,
+   "sigma": 0.91,
+   "noise_to_clip": 0.455,
+   "reference_shown": 4,
+   "drift": 2,
+   "kept": [
+    1,
+    3,
+    2
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 25,
+   "C": 3.0,
+   "sigma": 1.365,
+   "noise_to_clip": 0.455,
+   "reference_shown": 4,
+   "drift": 4,
+   "kept": [
+    2,
+    3,
+    3
+   ],
+   "wrongly_shown": [
+    2,
+    3,
+    4
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 25,
+   "C": 6.0,
+   "sigma": 2.73,
+   "noise_to_clip": 0.455,
+   "reference_shown": 4,
+   "drift": 6,
+   "kept": [
+    2,
+    4,
+    2
+   ],
+   "wrongly_shown": [
+    4,
+    6,
+    6
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 50,
+   "C": 1.0,
+   "sigma": 0.525,
+   "noise_to_clip": 0.525,
+   "reference_shown": 4,
+   "drift": 4,
+   "kept": [
+    0,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 50,
+   "C": 2.0,
+   "sigma": 1.05,
+   "noise_to_clip": 0.525,
+   "reference_shown": 4,
+   "drift": 1,
+   "kept": [
+    3,
+    2,
+    2
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 50,
+   "C": 3.0,
+   "sigma": 1.575,
+   "noise_to_clip": 0.525,
+   "reference_shown": 4,
+   "drift": 3,
+   "kept": [
+    4,
+    4,
+    2
+   ],
+   "wrongly_shown": [
+    2,
+    4,
+    3
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 50,
+   "C": 6.0,
+   "sigma": 3.15,
+   "noise_to_clip": 0.525,
+   "reference_shown": 4,
+   "drift": 3,
+   "kept": [
+    4,
+    3,
+    2
+   ],
+   "wrongly_shown": [
+    3,
+    8,
+    6
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 100,
+   "C": 1.0,
+   "sigma": 0.595,
+   "noise_to_clip": 0.595,
+   "reference_shown": 4,
+   "drift": 4,
+   "kept": [
+    0,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 100,
+   "C": 2.0,
+   "sigma": 1.191,
+   "noise_to_clip": 0.595,
+   "reference_shown": 4,
+   "drift": 1,
+   "kept": [
+    3,
+    3,
+    3
+   ],
+   "wrongly_shown": [
+    1,
+    0,
+    1
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 100,
+   "C": 3.0,
+   "sigma": 1.786,
+   "noise_to_clip": 0.595,
+   "reference_shown": 4,
+   "drift": 1,
+   "kept": [
+    4,
+    3,
+    3
+   ],
+   "wrongly_shown": [
+    4,
+    2,
+    3
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 100,
+   "C": 6.0,
+   "sigma": 3.572,
+   "noise_to_clip": 0.595,
+   "reference_shown": 4,
+   "drift": 1,
+   "kept": [
+    4,
+    3,
+    3
+   ],
+   "wrongly_shown": [
+    10,
+    6,
+    9
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 150,
+   "C": 1.0,
+   "sigma": 0.637,
+   "noise_to_clip": 0.637,
+   "reference_shown": 4,
+   "drift": 4,
+   "kept": [
+    0,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 150,
+   "C": 2.0,
+   "sigma": 1.275,
+   "noise_to_clip": 0.637,
+   "reference_shown": 4,
+   "drift": 1,
+   "kept": [
+    3,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    2,
+    1,
+    1
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 150,
+   "C": 3.0,
+   "sigma": 1.912,
+   "noise_to_clip": 0.637,
+   "reference_shown": 4,
+   "drift": 0,
+   "kept": [
+    4,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    6,
+    4,
+    4
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "vtaiwan.uberx",
+   "resampled": true,
+   "n": 8000,
+   "statements": 99,
+   "eps": 8.0,
+   "K": 150,
+   "C": 6.0,
+   "sigma": 3.824,
+   "noise_to_clip": 0.637,
+   "reference_shown": 4,
+   "drift": 2,
+   "kept": [
+    4,
+    4,
+    1
+   ],
+   "wrongly_shown": [
+    10,
+    6,
+    11
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.06,
+    1.37,
+    3.64,
+    5.16
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 25,
+   "C": 1.0,
+   "sigma": 0.719,
+   "noise_to_clip": 0.719,
+   "reference_shown": 14,
+   "drift": 14,
+   "kept": [
+    1,
+    1,
+    0
+   ],
+   "wrongly_shown": [
+    5,
+    7,
+    6
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 25,
+   "C": 2.0,
+   "sigma": 1.438,
+   "noise_to_clip": 0.719,
+   "reference_shown": 14,
+   "drift": 14,
+   "kept": [
+    5,
+    5,
+    1
+   ],
+   "wrongly_shown": [
+    49,
+    46,
+    38
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 25,
+   "C": 3.0,
+   "sigma": 2.157,
+   "noise_to_clip": 0.719,
+   "reference_shown": 14,
+   "drift": 10,
+   "kept": [
+    5,
+    4,
+    3
+   ],
+   "wrongly_shown": [
+    59,
+    58,
+    57
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 25,
+   "C": 6.0,
+   "sigma": 4.314,
+   "noise_to_clip": 0.719,
+   "reference_shown": 14,
+   "drift": 13,
+   "kept": [
+    3,
+    4,
+    0
+   ],
+   "wrongly_shown": [
+    72,
+    59,
+    48
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 50,
+   "C": 1.0,
+   "sigma": 0.786,
+   "noise_to_clip": 0.786,
+   "reference_shown": 14,
+   "drift": 14,
+   "kept": [
+    4,
+    2,
+    0
+   ],
+   "wrongly_shown": [
+    9,
+    8,
+    11
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 50,
+   "C": 2.0,
+   "sigma": 1.572,
+   "noise_to_clip": 0.786,
+   "reference_shown": 14,
+   "drift": 14,
+   "kept": [
+    5,
+    3,
+    0
+   ],
+   "wrongly_shown": [
+    54,
+    42,
+    44
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 50,
+   "C": 3.0,
+   "sigma": 2.359,
+   "noise_to_clip": 0.786,
+   "reference_shown": 14,
+   "drift": 6,
+   "kept": [
+    3,
+    5,
+    2
+   ],
+   "wrongly_shown": [
+    51,
+    53,
+    50
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 50,
+   "C": 6.0,
+   "sigma": 4.717,
+   "noise_to_clip": 0.786,
+   "reference_shown": 14,
+   "drift": 16,
+   "kept": [
+    3,
+    3,
+    0
+   ],
+   "wrongly_shown": [
+    65,
+    49,
+    59
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 100,
+   "C": 1.0,
+   "sigma": 0.867,
+   "noise_to_clip": 0.867,
+   "reference_shown": 14,
+   "drift": 14,
+   "kept": [
+    2,
+    1,
+    2
+   ],
+   "wrongly_shown": [
+    10,
+    14,
+    15
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 100,
+   "C": 2.0,
+   "sigma": 1.734,
+   "noise_to_clip": 0.867,
+   "reference_shown": 14,
+   "drift": 14,
+   "kept": [
+    1,
+    3,
+    3
+   ],
+   "wrongly_shown": [
+    38,
+    37,
+    51
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 100,
+   "C": 3.0,
+   "sigma": 2.602,
+   "noise_to_clip": 0.867,
+   "reference_shown": 14,
+   "drift": 5,
+   "kept": [
+    0,
+    2,
+    2
+   ],
+   "wrongly_shown": [
+    47,
+    49,
+    58
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 100,
+   "C": 6.0,
+   "sigma": 5.203,
+   "noise_to_clip": 0.867,
+   "reference_shown": 14,
+   "drift": 15,
+   "kept": [
+    2,
+    1,
+    1
+   ],
+   "wrongly_shown": [
+    58,
+    48,
+    60
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 150,
+   "C": 1.0,
+   "sigma": 0.927,
+   "noise_to_clip": 0.927,
+   "reference_shown": 14,
+   "drift": 14,
+   "kept": [
+    1,
+    1,
+    2
+   ],
+   "wrongly_shown": [
+    20,
+    11,
+    10
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 150,
+   "C": 2.0,
+   "sigma": 1.855,
+   "noise_to_clip": 0.927,
+   "reference_shown": 14,
+   "drift": 14,
+   "kept": [
+    4,
+    1,
+    2
+   ],
+   "wrongly_shown": [
+    58,
+    40,
+    45
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 150,
+   "C": 3.0,
+   "sigma": 2.782,
+   "noise_to_clip": 0.927,
+   "reference_shown": 14,
+   "drift": 0,
+   "kept": [
+    4,
+    1,
+    0
+   ],
+   "wrongly_shown": [
+    59,
+    47,
+    45
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": false,
+   "n": 1920,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 150,
+   "C": 6.0,
+   "sigma": 5.564,
+   "noise_to_clip": 0.927,
+   "reference_shown": 14,
+   "drift": 18,
+   "kept": [
+    1,
+    0,
+    3
+   ],
+   "wrongly_shown": [
+    61,
+    58,
+    49
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.23,
+    12.31,
+    30.74
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 25,
+   "C": 1.0,
+   "sigma": 0.455,
+   "noise_to_clip": 0.455,
+   "reference_shown": 12,
+   "drift": 12,
+   "kept": [
+    0,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 25,
+   "C": 2.0,
+   "sigma": 0.91,
+   "noise_to_clip": 0.455,
+   "reference_shown": 12,
+   "drift": 12,
+   "kept": [
+    4,
+    3,
+    1
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 25,
+   "C": 3.0,
+   "sigma": 1.365,
+   "noise_to_clip": 0.455,
+   "reference_shown": 12,
+   "drift": 8,
+   "kept": [
+    8,
+    5,
+    5
+   ],
+   "wrongly_shown": [
+    12,
+    16,
+    11
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 25,
+   "C": 6.0,
+   "sigma": 2.73,
+   "noise_to_clip": 0.455,
+   "reference_shown": 12,
+   "drift": 15,
+   "kept": [
+    8,
+    7,
+    5
+   ],
+   "wrongly_shown": [
+    68,
+    61,
+    55
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 50,
+   "C": 1.0,
+   "sigma": 0.525,
+   "noise_to_clip": 0.525,
+   "reference_shown": 12,
+   "drift": 12,
+   "kept": [
+    0,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 50,
+   "C": 2.0,
+   "sigma": 1.05,
+   "noise_to_clip": 0.525,
+   "reference_shown": 12,
+   "drift": 12,
+   "kept": [
+    4,
+    5,
+    0
+   ],
+   "wrongly_shown": [
+    2,
+    2,
+    2
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 50,
+   "C": 3.0,
+   "sigma": 1.575,
+   "noise_to_clip": 0.525,
+   "reference_shown": 12,
+   "drift": 5,
+   "kept": [
+    8,
+    6,
+    3
+   ],
+   "wrongly_shown": [
+    17,
+    20,
+    25
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 50,
+   "C": 6.0,
+   "sigma": 3.15,
+   "noise_to_clip": 0.525,
+   "reference_shown": 12,
+   "drift": 19,
+   "kept": [
+    6,
+    6,
+    3
+   ],
+   "wrongly_shown": [
+    60,
+    50,
+    61
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 100,
+   "C": 1.0,
+   "sigma": 0.595,
+   "noise_to_clip": 0.595,
+   "reference_shown": 12,
+   "drift": 12,
+   "kept": [
+    0,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 100,
+   "C": 2.0,
+   "sigma": 1.191,
+   "noise_to_clip": 0.595,
+   "reference_shown": 12,
+   "drift": 12,
+   "kept": [
+    5,
+    2,
+    4
+   ],
+   "wrongly_shown": [
+    3,
+    8,
+    5
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 100,
+   "C": 3.0,
+   "sigma": 1.786,
+   "noise_to_clip": 0.595,
+   "reference_shown": 12,
+   "drift": 1,
+   "kept": [
+    4,
+    3,
+    4
+   ],
+   "wrongly_shown": [
+    23,
+    28,
+    32
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 100,
+   "C": 6.0,
+   "sigma": 3.572,
+   "noise_to_clip": 0.595,
+   "reference_shown": 12,
+   "drift": 19,
+   "kept": [
+    1,
+    3,
+    4
+   ],
+   "wrongly_shown": [
+    60,
+    53,
+    55
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 150,
+   "C": 1.0,
+   "sigma": 0.637,
+   "noise_to_clip": 0.637,
+   "reference_shown": 12,
+   "drift": 12,
+   "kept": [
+    0,
+    0,
+    0
+   ],
+   "wrongly_shown": [
+    0,
+    0,
+    0
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 150,
+   "C": 2.0,
+   "sigma": 1.275,
+   "noise_to_clip": 0.637,
+   "reference_shown": 12,
+   "drift": 11,
+   "kept": [
+    5,
+    4,
+    5
+   ],
+   "wrongly_shown": [
+    11,
+    3,
+    1
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 150,
+   "C": 3.0,
+   "sigma": 1.912,
+   "noise_to_clip": 0.637,
+   "reference_shown": 12,
+   "drift": 0,
+   "kept": [
+    6,
+    3,
+    4
+   ],
+   "wrongly_shown": [
+    37,
+    28,
+    22
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  },
+  {
+   "dataset": "american-assembly.bowling-green",
+   "resampled": true,
+   "n": 8000,
+   "statements": 609,
+   "eps": 8.0,
+   "K": 150,
+   "C": 6.0,
+   "sigma": 3.824,
+   "noise_to_clip": 0.637,
+   "reference_shown": 12,
+   "drift": 19,
+   "kept": [
+    4,
+    2,
+    0
+   ],
+   "wrongly_shown": [
+    61,
+    50,
+    60
+   ],
+   "norm_percentiles_10_50_90_99": [
+    0.1,
+    3.2,
+    12.45,
+    30.55
+   ]
+  }
+ ]
+}
